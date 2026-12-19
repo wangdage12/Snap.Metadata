@@ -1,0 +1,1435 @@
+{
+  "Id": 10000147,
+  "PromoteId": 147,
+  "Sort": 125,
+  "Body": 3,
+  "Icon": "UI_AvatarIcon_Danica",
+  "SideIcon": "UI_AvatarIcon_Side_Danica",
+  "Name": "Dánica",
+  "Description": "La jefa de las sirvientas de la corte del Palacio Zapoliarni, de proceder riguroso y poder de combate formidable.",
+  "BeginTime": "2026-12-15T00:00:00+08:00",
+  "Quality": 5,
+  "Weapon": 11,
+  "BaseValue": {
+    "HpBase": 1015.2858,
+    "AttackBase": 26.2542,
+    "DefenseBase": 60.4283
+  },
+  "GrowCurves": [
+    {
+      "Type": 1,
+      "Value": 21
+    },
+    {
+      "Type": 4,
+      "Value": 31
+    },
+    {
+      "Type": 7,
+      "Value": 21
+    }
+  ],
+  "SkillDepot": {
+    "Arkhe": 0,
+    "Skills": [
+      {
+        "GroupId": 14731,
+        "Proud": {
+          "Descriptions": [
+            "Daño de 1er golpe|{param1:F1P}",
+            "Daño de 2.º golpe|{param2:F1P}",
+            "#Daño de 3er golpe|{param3:F1P}{NON_BREAK_SPACE}×2",
+            "Daño de 4.º golpe|{param4:F1P}",
+            "Daño de ATQ Cargado en ciclo|{param5:F1P}",
+            "Daño final de Ataque Cargado|{param6:P}",
+            "Coste de Aguante de ATQ Cargado|{param7:F1} pts./s",
+            "Duración máx.|{param8:F1} s",
+            "Daño de Caída|{param9:F1P}",
+            "Daño de impacto de caída baja/alta|{param10:P}/{param11:P}"
+          ],
+          "Parameters": [
+            {
+              "Id": 1473101,
+              "Level": 1,
+              "Parameters": [
+                0.635007,
+                0.580896,
+                0.378817,
+                0.928293,
+                0.62522,
+                1.1309,
+                40,
+                5,
+                0.745878,
+                1.49144,
+                1.862889
+              ]
+            },
+            {
+              "Id": 1473102,
+              "Level": 2,
+              "Parameters": [
+                0.686693,
+                0.628178,
+                0.409651,
+                1.003851,
+                0.67611,
+                1.22295,
+                40,
+                5,
+                0.806589,
+                1.612836,
+                2.01452
+              ]
+            },
+            {
+              "Id": 1473103,
+              "Level": 3,
+              "Parameters": [
+                0.73838,
+                0.67546,
+                0.440485,
+                1.07941,
+                0.727,
+                1.315,
+                40,
+                5,
+                0.8673,
+                1.734233,
+                2.16615
+              ]
+            },
+            {
+              "Id": 1473104,
+              "Level": 4,
+              "Parameters": [
+                0.812218,
+                0.743006,
+                0.484534,
+                1.187351,
+                0.7997,
+                1.4465,
+                40,
+                5,
+                0.95403,
+                1.907656,
+                2.382765
+              ]
+            },
+            {
+              "Id": 1473105,
+              "Level": 5,
+              "Parameters": [
+                0.863905,
+                0.790288,
+                0.515367,
+                1.26291,
+                0.85059,
+                1.53855,
+                40,
+                5,
+                1.014741,
+                2.029052,
+                2.534396
+              ]
+            },
+            {
+              "Id": 1473106,
+              "Level": 6,
+              "Parameters": [
+                0.922975,
+                0.844325,
+                0.550606,
+                1.349263,
+                0.90875,
+                1.64375,
+                40,
+                5,
+                1.084125,
+                2.167791,
+                2.707688
+              ]
+            },
+            {
+              "Id": 1473107,
+              "Level": 7,
+              "Parameters": [
+                1.004197,
+                0.918626,
+                0.59906,
+                1.467998,
+                0.98872,
+                1.7884,
+                40,
+                5,
+                1.179528,
+                2.358556,
+                2.945964
+              ]
+            },
+            {
+              "Id": 1473108,
+              "Level": 8,
+              "Parameters": [
+                1.085419,
+                0.992926,
+                0.647513,
+                1.586733,
+                1.06869,
+                1.93305,
+                40,
+                5,
+                1.274931,
+                2.549322,
+                3.184241
+              ]
+            },
+            {
+              "Id": 1473109,
+              "Level": 9,
+              "Parameters": [
+                1.16664,
+                1.067227,
+                0.695966,
+                1.705468,
+                1.14866,
+                2.0777,
+                40,
+                5,
+                1.370334,
+                2.740087,
+                3.422517
+              ]
+            },
+            {
+              "Id": 1473110,
+              "Level": 10,
+              "Parameters": [
+                1.255246,
+                1.148282,
+                0.748825,
+                1.834997,
+                1.2359,
+                2.2355,
+                40,
+                5,
+                1.47441,
+                2.948195,
+                3.682455
+              ]
+            },
+            {
+              "Id": 1473111,
+              "Level": 11,
+              "Parameters": [
+                1.343852,
+                1.229337,
+                0.801683,
+                1.964526,
+                1.32314,
+                2.3933,
+                40,
+                5,
+                1.578486,
+                3.156303,
+                3.942393
+              ]
+            },
+            {
+              "Id": 1473112,
+              "Level": 12,
+              "Parameters": [
+                1.432457,
+                1.310392,
+                0.854541,
+                2.094055,
+                1.41038,
+                2.5511,
+                40,
+                5,
+                1.682562,
+                3.364411,
+                4.202331
+              ]
+            },
+            {
+              "Id": 1473113,
+              "Level": 13,
+              "Parameters": [
+                1.521063,
+                1.391448,
+                0.907399,
+                2.223585,
+                1.49762,
+                2.7089,
+                40,
+                5,
+                1.786638,
+                3.572519,
+                4.462269
+              ]
+            },
+            {
+              "Id": 1473114,
+              "Level": 14,
+              "Parameters": [
+                1.609668,
+                1.472503,
+                0.960257,
+                2.353114,
+                1.58486,
+                2.8667,
+                40,
+                5,
+                1.890714,
+                3.780627,
+                4.722207
+              ]
+            },
+            {
+              "Id": 1473115,
+              "Level": 15,
+              "Parameters": [
+                1.698274,
+                1.553558,
+                1.013116,
+                2.482643,
+                1.6721,
+                3.0245,
+                40,
+                5,
+                1.99479,
+                3.988735,
+                4.982145
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 11471,
+        "Name": "Canon de limpieza",
+        "Description": "<color=#FFD780FF>Ataque Normal</color>\nRealiza hasta 4 tajos consecutivos.\n\n<color=#FFD780FF>Ataque Cargado</color>\nConsume Aguante de manera constante para realizar golpes de mandoble continuos.\nCuando termine el Ataque Cargado, realizará un tajo aún más poderoso.\n\n<color=#FFD780FF>Ataque Descendente</color>\nSe lanza desde el aire para golpear el suelo, atacando a los enemigos que encuentre en su trayecto e infligiendo Daño en el AdE en el momento del impacto.",
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
+      },
+      {
+        "GroupId": 14732,
+        "Proud": {
+          "Descriptions": [
+            "Daño de habilidad|{param1:F1P}",
+            "Daño de Superconductor Estelar de Voluntad protectora|{param2:F1P}",
+            "Daño de Superconductor Estelar de Voluntad aniquiladora|{param3:F1P}",
+            "Daño de ATQ coordinado de ancla truenopreciso|{param4:F1P}",
+            "#Absorción de escudo|{param5:F1P} de ATQ{NON_BREAK_SPACE}+{NON_BREAK_SPACE}{param6:F1}",
+            "Daño Electro de 1er golpe de ATQ Normal de ancla truenopreciso|{param7:F1P}",
+            "Daño Electro de 2.º golpe de ATQ Normal de ancla truenopreciso|{param8:F1P}",
+            "#Daño Electro de 3er golpe de ATQ Normal de ancla truenopreciso|{param9:F1P}{NON_BREAK_SPACE}×2",
+            "Daño Electro de 4.º golpe de ATQ Normal de ancla truenopreciso|{param10:F1P}",
+            "Duración de ancla truenopreciso|{param11:F1} s",
+            "TdE de Voluntad protectora|{param12:F1} s",
+            "#TdE de la habilidad|{param13:F1}{NON_BREAK_SPACE}s"
+          ],
+          "Parameters": [
+            {
+              "Id": 1473201,
+              "Level": 1,
+              "Parameters": [
+                0.42752,
+                0.6784,
+                0.79808,
+                0.3808,
+                2.33472,
+                1463.7135,
+                0.73672,
+                0.673944,
+                0.439492,
+                1.076984,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473202,
+              "Level": 2,
+              "Parameters": [
+                0.459584,
+                0.72928,
+                0.857936,
+                0.40936,
+                2.509824,
+                1610.1051,
+                0.791974,
+                0.72449,
+                0.472454,
+                1.157758,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473203,
+              "Level": 3,
+              "Parameters": [
+                0.491648,
+                0.78016,
+                0.917792,
+                0.43792,
+                2.684928,
+                1768.6962,
+                0.847228,
+                0.775036,
+                0.505416,
+                1.238532,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473204,
+              "Level": 4,
+              "Parameters": [
+                0.5344,
+                0.848,
+                0.9976,
+                0.476,
+                2.9184,
+                1939.4865,
+                0.9209,
+                0.84243,
+                0.549365,
+                1.34623,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473205,
+              "Level": 5,
+              "Parameters": [
+                0.566464,
+                0.89888,
+                1.057456,
+                0.50456,
+                3.093504,
+                2122.476,
+                0.976154,
+                0.892976,
+                0.582327,
+                1.427004,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473206,
+              "Level": 6,
+              "Parameters": [
+                0.598528,
+                0.94976,
+                1.117312,
+                0.53312,
+                3.268608,
+                2317.665,
+                1.031408,
+                0.943522,
+                0.615289,
+                1.507778,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473207,
+              "Level": 7,
+              "Parameters": [
+                0.64128,
+                1.0176,
+                1.19712,
+                0.5712,
+                3.50208,
+                2525.0532,
+                1.10508,
+                1.010916,
+                0.659238,
+                1.615476,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473208,
+              "Level": 8,
+              "Parameters": [
+                0.684032,
+                1.08544,
+                1.276928,
+                0.60928,
+                3.735552,
+                2744.6406,
+                1.178752,
+                1.07831,
+                0.703187,
+                1.723174,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473209,
+              "Level": 9,
+              "Parameters": [
+                0.726784,
+                1.15328,
+                1.356736,
+                0.64736,
+                3.969024,
+                2976.4275,
+                1.252424,
+                1.145705,
+                0.747136,
+                1.830873,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473210,
+              "Level": 10,
+              "Parameters": [
+                0.769536,
+                1.22112,
+                1.436544,
+                0.68544,
+                4.202496,
+                3220.4138,
+                1.326096,
+                1.213099,
+                0.791086,
+                1.938571,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473211,
+              "Level": 11,
+              "Parameters": [
+                0.812288,
+                1.28896,
+                1.516352,
+                0.72352,
+                4.435968,
+                3476.599,
+                1.399768,
+                1.280494,
+                0.835035,
+                2.04627,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473212,
+              "Level": 12,
+              "Parameters": [
+                0.85504,
+                1.3568,
+                1.59616,
+                0.7616,
+                4.66944,
+                3744.984,
+                1.47344,
+                1.347888,
+                0.878984,
+                2.153968,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473213,
+              "Level": 13,
+              "Parameters": [
+                0.90848,
+                1.4416,
+                1.69592,
+                0.8092,
+                4.96128,
+                4025.568,
+                1.56553,
+                1.432131,
+                0.93392,
+                2.288591,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473214,
+              "Level": 14,
+              "Parameters": [
+                0.96192,
+                1.5264,
+                1.79568,
+                0.8568,
+                5.25312,
+                4318.3516,
+                1.65762,
+                1.516374,
+                0.988857,
+                2.423214,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473215,
+              "Level": 15,
+              "Parameters": [
+                1.01536,
+                1.6112,
+                1.89544,
+                0.9044,
+                5.54496,
+                4623.334,
+                1.74971,
+                1.600617,
+                1.043794,
+                2.557837,
+                25,
+                16,
+                18
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 11472,
+        "Name": "Ancla purificadora",
+        "Description": "#Blande su cadena y ancla para infligir <color=#FFACFFFF>Daño Electro en el AdE</color> a los enemigos cercanos e invoca el <color=#FFD780FF>ancla truenopreciso</color>, esencial para toda sirvienta que se precie.\nEl <color=#FFD780FF>ancla truenopreciso</color> seguirá a tus personajes del equipo y asistirá en combate de diferentes formas dependiendo de si Dánica se encuentra o no en el campo de batalla. Si Dánica:\n·<color=#FFD780FF>Está en el equipo pero no en uso</color>: el <color=#FFD780FF>ancla truenopreciso</color> realizará un ataque coordinado que inflige <color=#FFACFFFF>Daño Electro en el AdE</color> cuando el personaje en uso del equipo golpee a un enemigo con un ataque <color=#FFACFFFF>Electro</color> o <color=#99FFFFFF>Cryo</color>. Este efecto solo puede ocurrir una vez cada 1.5{NON_BREAK_SPACE}s.\n·<color=#FFD780FF>Está en uso</color>: blandirá el <color=#FFD780FF>ancla truenopreciso</color> para realizar Ataques Normales que infligirán <color=#FFACFFFF>Daño Electro</color>, el cual no puede sustituirse imbuyéndose de otro elemento. Dánica tampoco podrá realizar Ataques Cargados o Descendentes.\n\nAdemás, mientras el <color=#FFD780FF>ancla truenopreciso</color> esté activa, cuando los demás personajes en uso del equipo golpeen a un enemigo con un ataque <color=#FFACFFFF>Electro</color> o <color=#99FFFFFF>Cryo</color> o cuando Dánica blanda la propia <color=#FFD780FF>ancla truenopreciso</color> para golpear a un enemigo con un Ataque Normal, Dánica acumulará el recurso especial de {LINK#N11470001}<color=#FFD780FF>determinación purificadora</color>{/LINK}.\nCuando la <color=#FFD780FF>determinación purificadora</color> alcance el límite máximo, Dánica podrá consumirla toda para usar la Habilidad Elemental especial correspondiente dependiendo de si se encuentra o no en el campo de batalla. Si Dánica:\n·<color=#FFD780FF>Está en el equipo pero no en uso</color>: al cambiar a Dánica, esta desatará la Habilidad Elemental especial {LINK#N11470002}<color=#FFD780FF>Voluntad protectora</color>{/LINK}, con lo que creará un escudo de guardia imperial y entrará en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: guardia imperial</color>{/LINK}.\n·<color=#FFD780FF>Está en uso</color>: podrá usar la Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK} y entrará en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: purgadora</color>{/LINK}.\n\nMientras el <color=#FFD780FF>ancla truenopreciso</color> esté activa, su duración no se reiniciará al volver a usar la Habilidad Elemental.",
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 18
+      }
+    ],
+    "EnergySkill": {
+      "GroupId": 14739,
+      "Proud": {
+        "Descriptions": [
+          "Daño Electro/Daño de Superconductor Estelar de 1er golpe|{param1:F1P}/{param2:F1P}",
+          "Daño Electro de 2.º/3er/4.º golpe|{param3:F1P}",
+          "Daño Electro/Daño de Superconductor Estelar de 5.º golpe|{param4:F1P}/{param5:F1P}",
+          "Proporción de Bono de ATQ|{param6:F1P}",
+          "#Bono de ATQ máximo|{param7:F1}{NON_BREAK_SPACE}pts.",
+          "Aumento de daño de Voluntad aniquiladora|{param8:F1P}",
+          "#Duración de efecto de fortalecimiento|{param9:F1}{NON_BREAK_SPACE}s",
+          "TdE|{param10:F1} s",
+          "Energía Elemental|{param11:I}"
+        ],
+        "Parameters": [
+          {
+            "Id": 1473901,
+            "Level": 1,
+            "Parameters": [
+              0.74784,
+              0.44216,
+              0.11808,
+              0.86592,
+              0.66296,
+              0.055,
+              220,
+              0.3904,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473902,
+            "Level": 2,
+            "Parameters": [
+              0.803928,
+              0.475322,
+              0.126936,
+              0.930864,
+              0.712682,
+              0.06,
+              240,
+              0.41968,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473903,
+            "Level": 3,
+            "Parameters": [
+              0.860016,
+              0.508484,
+              0.135792,
+              0.995808,
+              0.762404,
+              0.065,
+              260,
+              0.44896,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473904,
+            "Level": 4,
+            "Parameters": [
+              0.9348,
+              0.5527,
+              0.1476,
+              1.0824,
+              0.8287,
+              0.07,
+              280,
+              0.488,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473905,
+            "Level": 5,
+            "Parameters": [
+              0.990888,
+              0.585862,
+              0.156456,
+              1.147344,
+              0.878422,
+              0.075,
+              300,
+              0.51728,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473906,
+            "Level": 6,
+            "Parameters": [
+              1.046976,
+              0.619024,
+              0.165312,
+              1.212288,
+              0.928144,
+              0.08,
+              320,
+              0.54656,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473907,
+            "Level": 7,
+            "Parameters": [
+              1.12176,
+              0.66324,
+              0.17712,
+              1.29888,
+              0.99444,
+              0.085,
+              340,
+              0.5856,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473908,
+            "Level": 8,
+            "Parameters": [
+              1.196544,
+              0.707456,
+              0.188928,
+              1.385472,
+              1.060736,
+              0.09,
+              360,
+              0.62464,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473909,
+            "Level": 9,
+            "Parameters": [
+              1.271328,
+              0.751672,
+              0.200736,
+              1.472064,
+              1.127032,
+              0.095,
+              380,
+              0.66368,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473910,
+            "Level": 10,
+            "Parameters": [
+              1.346112,
+              0.795888,
+              0.212544,
+              1.558656,
+              1.193328,
+              0.1,
+              400,
+              0.70272,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473911,
+            "Level": 11,
+            "Parameters": [
+              1.420896,
+              0.840104,
+              0.224352,
+              1.645248,
+              1.259624,
+              0.106,
+              424,
+              0.74176,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473912,
+            "Level": 12,
+            "Parameters": [
+              1.49568,
+              0.88432,
+              0.23616,
+              1.73184,
+              1.32592,
+              0.112,
+              448,
+              0.7808,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473913,
+            "Level": 13,
+            "Parameters": [
+              1.58916,
+              0.93959,
+              0.25092,
+              1.84008,
+              1.40879,
+              0.118,
+              472,
+              0.8296,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473914,
+            "Level": 14,
+            "Parameters": [
+              1.68264,
+              0.99486,
+              0.26568,
+              1.94832,
+              1.49166,
+              0.124,
+              496,
+              0.8784,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473915,
+            "Level": 15,
+            "Parameters": [
+              1.77612,
+              1.05013,
+              0.28044,
+              2.05656,
+              1.57453,
+              0.13,
+              520,
+              0.9272,
+              20,
+              18,
+              60
+            ]
+          }
+        ],
+        "Display": 0
+      },
+      "Id": 11475,
+      "Name": "Ceremonia purgadora",
+      "Description": "#Como sierva de confianza de la Zarina, Dánica toma el control del campo de batalla, desatando 5 ataques consecutivos que infligen <color=#FFACFFFF>Daño Electro en el AdE</color>.\n\n<color=#FFD780FF>Esplendor: Superconductor Estelar</color>\n·El primer y quinto ataque infligirán <color=#FFACFFFF>Daño Electro en el AdE</color> adicional considerado como daño de Superconductor Estelar.\n·Tras usar su Habilidad Definitiva, si Dánica se encuentra en un {LINK#N11470004}<color=#FFD780FF>estado de sirvienta</color>{/LINK}, obtendrá el fortalecimiento correspondiente durante 20{NON_BREAK_SPACE}s. Si Dánica se encuentra en el:\n- Estado de <color=#FFD780FF>sirvienta: guardia imperial</color>\nEl ATQ de todos los miembros del equipo aumentará según el ATQ de Dánica.\n- Estado de <color=#FFD780FF>sirvienta: purgadora</color>\nLa {LINK#N11470001}<color=#FFD780FF>determinación purificadora</color>{/LINK} de Dánica alcanzará el máximo y su Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK} infligirá más daño.\nCuando salga de cualquier <color=#FFD780FF>estado de sirvienta</color>, perderá el fortalecimiento correspondiente.",
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 18
+    },
+    "Inherents": [
+      {
+        "GroupId": 14721,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472101,
+              "Level": 1,
+              "Parameters": [
+                0.15,
+                0.15,
+                0.3
+              ]
+            }
+          ],
+          "Display": 1
+        },
+        "Id": 1472101,
+        "Name": "Cantar de las antiguas olas",
+        "Description": "El <color=#FFD780FF>ancla truenopreciso</color> también reducirá la <color=#FFACFFFF>RES Electro</color> de los enemigos cercanos en un 15%.\n<color=#FFD780FF>Esplendor: Superconductor Estelar</color>\nLa <color=#FFACFFFF>RES Electro</color> de los enemigos cercanos al <color=#FFD780FF>ancla truenopreciso</color> se reducirá en un 15% adicional, y su <color=#99FFFFFF>RES Cryo</color> en un 30%.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_05"
+      },
+      {
+        "GroupId": 14722,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472201,
+              "Level": 1,
+              "Parameters": [
+                0.2
+              ]
+            }
+          ],
+          "Display": 1
+        },
+        "Id": 1472201,
+        "Name": "Día de la limpieza",
+        "Description": "#Tras usar {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK}, la Vel. de Ataque de Dánica aumentará en un 20% y, al golpear a un enemigo con un Ataque Normal usando el <color=#FFD780FF>ancla truenopreciso</color>, obtendrá 25{NON_BREAK_SPACE}pts. adicionales de {LINK#N11470001}<color=#FFD780FF>determinación purificadora</color>{/LINK}. Estos efectos pueden acumularse hasta 3 veces.\nTras usar {LINK#N11470002}<color=#FFD780FF>Voluntad protectora</color>{/LINK}, el ATQ de Dánica aumentará en un 20%.\nCada uno de estos efectos durará hasta que el {LINK#N11470004}<color=#FFD780FF>estado de sirvienta</color>{/LINK} correspondiente termine.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_06"
+      },
+      {
+        "GroupId": 14723,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472301,
+              "Level": 1,
+              "Parameters": [
+                0.007,
+                0.14
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 1472301,
+        "Name": "Bendición fulgorestelar: Ni una sola mancha",
+        "Description": "#Cuando un personaje del equipo cause una reacción de Superconductor, esta se transformará en una reacción de Superconductor Estelar. El daño base de las reacciones de Superconductor Estelar de los personajes del equipo aumentará en un 0.7% por cada 100{NON_BREAK_SPACE}pts. de ATQ que tenga Dánica. Como máximo, dicho daño puede aumentar en un 14% de esta manera.\nAdemás, Dánica entrará en el estado de <color=#FFD780FF>esplendor: Superconductor Estelar</color> mientras se encuentre dentro de un {LINK#N11330003}<color=#FFD780FF>campo estrellapolar</color>{/LINK}.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_07"
+      },
+      {
+        "GroupId": 14725,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472501,
+              "Level": 1,
+              "Parameters": [
+                0.1,
+                0.1
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 1472501,
+        "Name": "Impasible ante el hielo y la nieve",
+        "Description": "Tus personajes del equipo obtienen el efecto de “paso ligero” en las zonas de frío extremo, de manera que su Vel. Movimiento aumenta en un 10% y el Coste de Aguante se reduce en un 10%. Este efecto no se activará en dominios, Dominios de la cruzada o en la Espiral del Abismo, y no se podrá acumular con otros efectos de paso ligero.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_08"
+      }
+    ],
+    "Talents": [
+      {
+        "Id": 1471,
+        "Name": "Sirvienta del palacio helado",
+        "Description": "#Al usar la Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK} o {LINK#N11470002}<color=#FFD780FF>Voluntad protectora</color>{/LINK}, Dánica también recuperará 20{NON_BREAK_SPACE}pts. de Energía Elemental. Este efecto solo puede ocurrir una vez cada 14{NON_BREAK_SPACE}s.\nAdemás, tras usar la Habilidad Definitiva, {LINK#S11475}<color=#FFD780FF>Ceremonia purgadora</color>{/LINK}, el efecto de fortalecimiento correspondiente al estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: purgadora</color>{/LINK} aumentará en un 120%, y el de {LINK#N11470004}<color=#FFD780FF>sirvienta: guardia imperial</color>{/LINK} aumentará en un 100%.",
+        "Icon": "UI_Talent_S_Danica_01"
+      },
+      {
+        "Id": 1472,
+        "Name": "Serenidad entre arenas ardientes",
+        "Description": "#Cada vez que entre en combate, Dánica podrá usar inmediatamente su Habilidad Elemental especial {LINK#N11470002}<color=#FFD780FF>Voluntad protectora</color>{/LINK}.\nAl usar dicha habilidad de esta forma, Dánica obtendrá el efecto de “edicto de limpieza” durante 6{NON_BREAK_SPACE}s, de manera que podrá mantener pulsado el Ataque Normal para usar la Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK}, que infligirá un 150% del daño original y hará que Dánica entre en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: purgadora</color>{/LINK}. Cuando Dánica abandone el campo de batalla, se eliminará el edicto de limpieza.\nEl efecto anterior no podrá volver a ocurrir mientras el <color=#FFD780FF>ancla truenopreciso</color> esté activa.\n\nAl invocar el <color=#FFD780FF>ancla truenopreciso</color>, Dánica también otorgará a todos los personajes cercanos del equipo 10 cargas de <color=#FFD780FF>himno celebrativo</color>.\nCuando un personaje con este efecto inflija daño de Superconductor Estelar, consumirá una carga de <color=#FFD780FF>himno celebrativo</color> para aumentar el daño infligido en una cantidad equivalente al 80% del ATQ de Dánica.\nAdemás, cuando Dánica inflija daño de Superconductor Estelar en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: purgadora</color>{/LINK}, podrá consumir hasta un máximo de 2 cargas de <color=#FFD780FF>himno celebrativo</color> para aumentar el daño infligido en una cantidad equivalente al 500% de su ATQ.\nAl reiniciar la duración del <color=#FFD780FF>ancla truenopreciso</color> o al usar la Habilidad Elemental especial <color=#FFD780FF>Voluntad aniquiladora</color> manteniendo pulsado el Ataque Normal, también se restablecerán las cargas de <color=#FFD780FF>himno celebrativo</color> que tengan todos los personajes cercanos del equipo.",
+        "Icon": "UI_Talent_S_Danica_02"
+      },
+      {
+        "Id": 1473,
+        "Name": "Sombra del bosque afilado",
+        "Description": "#Aumenta el nivel de habilidad de {LINK#S11475}<color=#FFD780FF>Ceremonia purgadora</color>{/LINK}{NON_BREAK_SPACE}+3.\nPuede ser aumentado hasta Niv.{NON_BREAK_SPACE}15.",
+        "Icon": "UI_Talent_U_Danica_02",
+        "ExtraLevel": {
+          "Index": 9,
+          "Level": 3
+        }
+      },
+      {
+        "Id": 1474,
+        "Name": "Égida de las tierras gélidas",
+        "Description": "#Cuando el personaje en uso inflija daño de Superconductor Estelar a un enemigo mientras cuente con la protección del escudo de guardia imperial, los demás personajes cercanos del equipo recuperarán 3{NON_BREAK_SPACE}pts. de Energía Elemental. Este efecto solo puede ocurrir una vez cada 3.5{NON_BREAK_SPACE}s.\nAdemás, cuando Dánica entre en el estado de {LINK#N11470004}<color=#FFD780FF>sirvienta: purgadora</color>{/LINK}, también creará un escudo de guardia imperial, que durará hasta que Dánica salga de dicho estado o abandone el campo de batalla.",
+        "Icon": "UI_Talent_S_Danica_03"
+      },
+      {
+        "Id": 1475,
+        "Name": "Mediación en la discordia",
+        "Description": "#Aumenta el nivel de habilidad de {LINK#S11472}<color=#FFD780FF>Ancla purificadora</color>{/LINK}{NON_BREAK_SPACE}+3.\nPuede ser aumentado hasta Niv.{NON_BREAK_SPACE}15.",
+        "Icon": "UI_Talent_U_Danica_01",
+        "ExtraLevel": {
+          "Index": 2,
+          "Level": 3
+        }
+      },
+      {
+        "Id": 1476,
+        "Name": "Estrella del despertar del alba",
+        "Description": "Mientras el <color=#FFD780FF>ancla truenopreciso</color> esté activa, el daño de Superconductor Estelar infligido por los personajes cercanos del equipo {LINK#N11190007}<color=#FFD780FF>ascenderá</color>{/LINK} en un 15%.\nAdemás, fortalece el {LINK#N11470004}<color=#FFD780FF>estado de sirvienta</color>{/LINK} de Dánica:\n·Estado de <color=#FFD780FF>sirvienta: guardia imperial</color>\nEl daño de Superconductor Estelar infligido por el personaje en uso del equipo aumentará en un 10% por cada 1000 pts. de ATQ que tenga Dánica, hasta un máximo del 40%.\n·Estado de <color=#FFD780FF>sirvienta: purgadora</color>\nLa Prob. CRIT y el Daño CRIT de la Habilidad Elemental especial {LINK#N11470003}<color=#FFD780FF>Voluntad aniquiladora</color>{/LINK} aumentarán en un 2.5% y un 25% respectivamente por cada 500 pts. de ATQ que tenga Dánica. La Prob. CRIT y el Daño CRIT pueden aumentar hasta un máximo del 10% y el 100% respectivamente de esta forma.\nEstos fortalecimientos durarán hasta que Dánica salga del <color=#FFD780FF>estado de sirvienta</color> correspondiente.",
+        "Icon": "UI_Talent_S_Danica_04"
+      }
+    ]
+  },
+  "FetterInfo": {
+    "Title": "La Sombra del Palacio Invernal",
+    "Detail": "La jefa de las sirvientas de la corte del Palacio Zapoliarni, de proceder riguroso y poder de combate formidable.",
+    "Association": 15,
+    "Native": "Palacio Zapoliarni",
+    "BirthMonth": 4,
+    "BirthDay": 9,
+    "VisionBefore": "Electro",
+    "VisionOverrideLocked": "Cuña Estelar",
+    "VisionOverrideUnlocked": "Visión",
+    "ConstellationBefore": "Orcinus Orca",
+    "CvChinese": "朱婧",
+    "CvJapanese": "原由実",
+    "CvEnglish": "Natalie Van Sistine",
+    "CvKorean": "Yoo Bora",
+    "CookBonus": {
+      "OriginItemId": 132044,
+      "ItemId": 132062,
+      "InputList": [
+        100084,
+        110001,
+        100062,
+        110015
+      ]
+    },
+    "Fetters": [
+      {
+        "Title": "Hola...",
+        "Context": "#Soy Dánica, jefa de las sirvientas del Palacio Zapoliarni. Llevaba bastante tiempo esperando este momento. Durante nuestra estancia junt{F#as}{M#os}, seguiré las órdenes de su majestad y haré todo lo posible por brindarles las mayores comodidades. Si necesita cualquier cosa, no dude en hacérmelo saber."
+      },
+      {
+        "Title": "Charla - Acumulación de polvo",
+        "Context": "Dejar que el polvo se acumule significa invitar a la holgazanería, y limpiar va mucho más allá de quitar el polvo."
+      },
+      {
+        "Title": "Charla - Ser invisible",
+        "Context": "Cuanto más cerca está una sirvienta del centro del poder, mejor debe saber pasar desapercibida y dejar que sus acciones hablen por sí solas."
+      },
+      {
+        "Title": "Charla - Bromas",
+        "Context": "*Ejem*, por favor, absténgase de contar chistes en ocasiones serias."
+      },
+      {
+        "Title": "Cuando llueve...",
+        "Context": "Los caminos están resbaladizos. Tenga cuidado al viajar."
+      },
+      {
+        "Title": "Cuando truena...",
+        "Context": "Una sirvienta bien entrenada no pierde la compostura ante ruidos fuertes, por repentinos que sean."
+      },
+      {
+        "Title": "Cuando nieva...",
+        "Context": "Con tanta nieve, hasta la verdad queda sepultada."
+      },
+      {
+        "Title": "Qué sol hace...",
+        "Context": "Aunque el sol parezca cálido, no le recomiendo tender la ropa al aire libre en Snezhnaya. ¡Solo conseguirá que termine convertida en bloques de hielo!"
+      },
+      {
+        "Title": "Hace mucho viento...",
+        "Context": "No se preocupe, el dobladillo de mi falda está reforzado y tiene peso añadido."
+      },
+      {
+        "Title": "En el desierto...",
+        "Context": "El camino que de verdad me pertenecía comenzó en este vasto mar de arena."
+      },
+      {
+        "Title": "Buenos días...",
+        "Context": "Ventilación matutina completada. Avíseme si hay algún asunto que requiera mi atención."
+      },
+      {
+        "Title": "Buenas tardes...",
+        "Context": "El sol ya está bien alto. ¿Qué le parece una refrescante taza de té negro?"
+      },
+      {
+        "Title": "Buenas noches... (I)",
+        "Context": "Muchos de los preparativos de la corte para el día siguiente deben completarse durante la noche. ¿Eh? Sí, me refiero a las tareas domésticas, por supuesto. Si lo que quieres saber son las labores que requieren cierta discreción... No necesito esperar a que caiga la noche para ocuparme de ellas. Puedo realizarlas a cualquier hora del día."
+      },
+      {
+        "Title": "Buenas noches... (II)",
+        "Context": "No le quitaré más tiempo. Buenas noches."
+      },
+      {
+        "Title": "Sobre Dánica - Instrucción",
+        "Context": "Cuando instruyo a las sirvientas en formación, siempre les digo que la regla de oro para las principiantes es no actuar nunca por iniciativa propia. La consideración excesiva y el entusiasmo pueden llevarlas a cometer imprudencias y sobrepasar sus atribuciones. Incluso las ideas que parecen brillantes y nacen de las mejores intenciones pueden acabar teniendo el efecto contrario."
+      },
+      {
+        "Title": "Sobre Dánica - El ideal supremo",
+        "Context": "El ideal supremo de una sirvienta es convertirse en un pilar de apoyo invisible. Al cumplir con sus deberes, debe ser tan precisa como un reloj, tan silenciosa como una sombra y tan serena como una estatua. Debe respaldar la autoridad de su majestad sin pronunciar una palabra, con una firmeza e inquebrantable entereza que rivalicen con las tierras heladas de esta nación."
+      },
+      {
+        "Title": "#Sobre nosotr{F#a}{M#o}s - Conversación",
+        "Context": "Dada la naturaleza particular de mis funciones, muchas personas intentan aprovechar las conversaciones casuales para indagar en los asuntos de la corte. Naturalmente, pongo fin de inmediato a esos intentos deliberados de sonsacarme información. Sin embargo, usted es una visita muy discreta y considerada, y he disfrutado mucho de nuestras conversaciones. De hecho, no me molestaría prolongar un poco más esta charla."
+      },
+      {
+        "Title": "#Sobre nosotr{F#a}{M#o}s - Respeto",
+        "Context": "Le pido disculpas por la hostilidad de nuestro primer encuentro. Como he podido comprobar una y otra vez, la cuestión de la supervivencia tiene la peculiaridad de revelar la verdadera naturaleza de cada persona. En lo más crudo del invierno, cuando la leña escasea, hay quienes eligen compartir con los demás y quienes eligen quedarse con todo. No hay bien ni mal en eso. Ninguno de nosotros sabe en qué nos convertiremos en los momentos más desesperados. Y, aun así, cuando usted tenía la oportunidad de quedarse a salvo junto al fuego, eligió adentrarse en la ventisca por el bien de los más vulnerables. Por eso tiene todo mi respeto. Aunque la Zarina no me lo pidiera, estaría encantada de permanecer a su lado y hacer frente a cualquier tormenta que nos aguarde."
+      },
+      {
+        "Title": "Sobre la Cuña Estelar...",
+        "Context": "Su majestad contempló mi Cuña Estelar en una ocasión y comentó que era como si un rayo permaneciera oculto bajo su inmaculada superficie. Como enterrado en nieve recién caída, yace dormido en silencio, capaz de irrumpir en cualquier momento e iluminar incluso las noches más largas y oscuras."
+      },
+      {
+        "Title": "¿Algo que decir?",
+        "Context": "Cada vez que pierdo la calma, hago una limpieza a fondo y me aseguro de que cada objeto esté exactamente en su sitio, con una precisión milimétrica. Siempre parece ayudarme a recuperar la tranquilidad."
+      },
+      {
+        "Title": "Un dato curioso...",
+        "Context": "Las orcas aletaescarcha son amigables con los humanos, pero cuando salen de caza, su elegancia letal resulta tan imponente que dominan todo el océano como depredadores supremos por naturaleza. ¿Eh? ¿Dice que mi peinado le recuerda a una orca aletaescarcha? ¿De verdad se parece tanto? Vaya..."
+      },
+      {
+        "Title": "Sobre la Zarina...",
+        "Context": "Ante el resplandor eterno de su majestad, la efímera vida de un mortal no es más que la tenue luz de una vela a punto de apagarse en una noche nevada. Y, sin embargo, en los ojos de su majestad se refleja la luz de cada vida mortal, así como su devoción por las hadas y su solemne deber hacia cada rincón de esta tierra azotada por el frío. En esta vasta y desolada tundra, donde la luz y el calor escasean tanto, el simple hecho de que alguien te vea es, en sí mismo, una forma de amor."
+      },
+      {
+        "Title": "Sobre Vesna - Declaración objetiva",
+        "Context": "Es la comandante de la Druzhna. Su presencia es imponente, su fuerza sobresaliente y su fidelidad a su majestad, indiscutible. Como asistente de la corte, puedo asegurar que esta es una declaración objetiva, sin que medie en ella preferencia personal alguna."
+      },
+      {
+        "Title": "Sobre Vesna - Postura personal",
+        "Context": "Como es bien sabido, las hadas son una especie longeva. Incluso con más de cien años, todavía se las considera jóvenes. Si lo expresáramos en años humanos, diría que las facultades mentales y el comportamiento de Vesna apenas corresponden a los de una niña. Al igual que una cría, sus tonterías suelen ser inofensivas y fáciles de ignorar. Sin embargo, si vuelve a atarme el cabello a escondidas a la pata de un taburete mientras estoy sentada, le cortaré la coleta y la convertiré en un plumero... *Ejem*, disculpe. Esto no es más que una opinión personal."
+      },
+      {
+        "Title": "Sobre El Capitán...",
+        "Context": "Cuando era joven, solía pensar que, si tuviera una vida eterna, solo sería cuestión de tiempo antes de lograr todo lo que deseaba. No fue hasta que descubrí el secreto de mi maestro que comprendí el precio que conllevaba: enfrentarse a la interminable tortura del tiempo en soledad, mientras todo lo que conoces y amas te es arrebatado. Le debo por completo mis habilidades de combate, pero, más importante aún, fue él quien, en una gélida noche de invierno, me enseñó que incluso los mortales pueden mantenerse firmes en sus convicciones y aprender a soportar el peso de la pérdida. Mientras siga recorriendo su camino, la muerte no podrá arrebatármelo, pues siempre lo llevaré en el corazón."
+      },
+      {
+        "Title": "Sobre El Gallo...",
+        "Context": "Después de sus reuniones con su majestad en el palacio, suele traer pequeños pasteles para Vesna. Una vez, cuando pasaba por allí, Vesna me hizo una mueca y me llamó “hermanita” con ese tono burlón tan suyo. Desde entonces, el Sr. Gallo también trae una porción para mí cada vez que viene. Ha demostrado ser un anciano muy amable, además de cumplir con sus funciones de alcalde. Aprecio mucho el gesto, aunque Vesna siempre termina comiéndose mi porción. Je, no es que me importe. Puede quedársela."
+      },
+      {
+        "Title": "Sobre La Títere...",
+        "Context": "Naturalmente, tengo muchas más cosas de las que hablar con Fagio. Por desgracia, Sandrone no le instaló un módulo de lenguaje, así que, por ahora, nos comunicamos principalmente con gestos y movimientos de cabeza."
+      },
+      {
+        "Title": "Sobre Mitya...",
+        "Context": "Incluso en Sumeru, es difícil encontrar investigadores de su calibre."
+      },
+      {
+        "Title": "Sobre Valeri...",
+        "Context": "Eso explica por qué el comandante Valeri tiene tantas dificultades para encontrarlo. *Pfft*..."
+      },
+      {
+        "Title": "Sobre Vodyanitsa...",
+        "Context": "Por el temperamento de la Srta. Vodyanitsa, imagino que ella y Vesna se llevarían de maravilla. Solo espero que no se alíen para hacer travesuras. Al menos, que no lo hagan dentro del palacio ni delante de su majestad. Hay ciertos desastres que preferiría no tener que limpiar."
+      },
+      {
+        "Title": "Sobre Dehya...",
+        "Context": "En el desierto, todo el mundo conoce a “la Leona Ardiente”. Como suele ocurrir entre mercenarios, nuestra amistad nació cuando cruzamos nuestras espadas. Es una persona muy franca y todavía intercambiamos cartas. Entre nosotras no hay formalidades ni palabras cuidadosamente escogidas. Llamarse “hermano” o “hermana” entre sí es la mayor muestra de confianza entre mercenarios."
+      },
+      {
+        "Title": "Sobre Émilie...",
+        "Context": "Una vez me vi involucrada en un caso en el Río Ceniciento de Fontaine en el que las pruebas encontradas en la escena apuntaban claramente en mi contra. La Srta. Émilie, encargada de la limpieza forense, trabajó incansablemente. Descubrió nuevas pruebas y, al final, logró limpiar mi nombre. Después de aquel incidente, quise darle un regalo para agradecérselo, pero lo rechazó amablemente. Dijo que solo estaba haciendo su trabajo y que, si de verdad quería darle las gracias, bastaría con una simple flor. Y así comenzó nuestra amistad, con un lirio lumilago."
+      },
+      {
+        "Title": "Más sobre Dánica (I)",
+        "Context": "Dánica Postelnítskaya, actual jefa de las sirvientas del Palacio Zapoliarni. ¿Hay algo más que desee saber? El deber de una sirvienta no es simplemente servir el té, sino también dar respuesta a las preguntas que nuestros invitados puedan tener. Mientras no se trate de secretos del palacio, estaré encantada de hacerlo."
+      },
+      {
+        "Title": "Más sobre Dánica (II)",
+        "Context": "Los vínculos de la familia Postelnítskaya con su majestad se remontan a la generación de mi abuela. Desde que tengo memoria, tanto ella como mi madre me hablaban una y otra vez de la bondad que su majestad había mostrado hacia nuestra familia. Me enseñaron meticulosamente el protocolo de la corte y me recordaban constantemente lo que se esperaba de mí: que me convirtiera en una sirvienta digna de servir a la Zarina. Sin embargo, sus exigencias tan estrictas terminaron despertando en mí un espíritu rebelde durante mi juventud. Sentía que habían elegido ese camino por mí, así que, por primera vez en mi vida, dejé de obedecerlas y me detuve a reflexionar seriamente sobre lo que de verdad quería."
+      },
+      {
+        "Title": "Más sobre Dánica (III)",
+        "Context": "Durante mi adolescencia temprana, mis horizontes se limitaban a lo que podía ver a través de las ornamentadas ventanas del palacio. Siempre había deseado salir y descubrir cómo era realmente el mundo más allá de la tundra nevada de esta tierra, pero mi familia siempre se opuso rotundamente. De hecho, fue una palabra de aliento de su majestad lo que finalmente hizo que mi obstinada abuela cediera. Mi madre, sin embargo, tenía otros planes. Me inscribió en las pruebas de selección de la Druzhna, convencida de que bastarían unos días de penurias para hacerme volver llorando. Parecía haber olvidado que, antes de convertirse en sirvienta, ella también había desafiado todas las objeciones para convertirse en aventurera. Como era de esperar, no solo superé las pruebas de la Druzhna con creces, sino que también me convertí en discípula de El Capitán."
+      },
+      {
+        "Title": "Más sobre Dánica (IV)",
+        "Context": "La vida de un aventurero consiste en desafiar las inclemencias del tiempo y dormir a la intemperie. Pero mi madre quería que creciera en un entorno estable, así que regresó sola a Snezhnaya. Casi nunca hablaba de mi padre. Era como si estuviera decidida a dejar su nombre enterrado en el pasado. Cuando decidí viajar a Sumeru para trabajar como mercenaria, no me dio ninguna ayuda. Simplemente me indicó dónde podía encontrar al grupo de mercenarios de mi padre. Llegar hasta ellos y demostrar que merecía formar parte de sus filas... Eso ya era asunto mío.\nQuizá mi madre no quería recordar aquellos años de enfrentamientos a espada y tormentas de arena, pero nunca dudó de la valía de mi padre en el campo de batalla. Mi vida en Snezhnaya era segura y resguardada, pero no tenía intención de cambiar un refugio por otro. La banda de mercenarios de mi padre no fue más que el punto de partida de mi travesía por el desierto. Lo que realmente me permitió superar las tormentas fue la fortaleza que había forjado en mi interior."
+      },
+      {
+        "Title": "Más sobre Dánica (V)",
+        "Context": "Durante mis ocho años como mercenaria, recorrí los desiertos y las selvas tropicales de Sumeru, conocí la profecía apocalíptica de Fontaine, escuché hablar del sueño interminable de la divinidad en Liyue y fui testigo de los mares azotados por las tormentas de Inazuma.\nLa gente siempre intenta encontrar una explicación razonable para las catástrofes, tanto las provocadas por el ser humano como las demás, como si comprender sus causas les permitiera evitar que se repitieran en el futuro. Sin embargo, siempre pasan por alto un hecho: las leyes de este mundo emanan de los cielos y, por lo tanto, desafían la razón por naturaleza. Siempre he admirado profundamente a su majestad, pero el camino que he recorrido me permitió entender realmente la importancia de su lucha. Esa es la razón por la que decidí volver a Snezhnaya."
+      },
+      {
+        "Title": "Aficiones de Dánica...",
+        "Context": "Cuando van a pescar sobre el hielo, algunos pescadores, apenas abren un agujero, vierten un poco de aguafuego en él. Creen que los peces solo empezarán a picar si primero le rinden homenaje a la Arconte Hydro. Por lo que he visto en Fontaine, creo que sería mejor echar unos cuantos pastelitos."
+      },
+      {
+        "Title": "Preocupaciones de Dánica...",
+        "Context": "Aprendí una expresión particular durante mis viajes por Liyue: combatir el veneno con veneno. ¿Quizá debería escuchar más chistes para desarrollar mi tolerancia? ¿Conoce a alguien a quien le guste mucho contar chistes? Me gustaría poner esta teoría a prueba."
+      },
+      {
+        "Title": "Comida que más le gusta...",
+        "Context": "Me gustan todos los platos que se preparan con esmero y resaltan el auténtico sabor de sus ingredientes. Desperdiciar ingredientes de primera calidad preparando una comida mediocre es casi un delito. Por eso, el «Manual de Postelnítskaya sobre la gestión doméstica de la corte» contiene una colección tan extensa de recetas. No estoy dispuesta a escatimar esfuerzos en ningún plato."
+      },
+      {
+        "Title": "Comida que menos le gusta...",
+        "Context": "Más que la comida en sí, lo que realmente merece atención es su procedencia. Por experiencia propia, tendría muchísimo cuidado con cualquier plato que haya pasado por las manos de Vesna."
+      },
+      {
+        "Title": "Al recibir un regalo (I)",
+        "Context": "¿Le importaría si añado esta receta al «Manual de Postelnítskaya sobre la gestión doméstica de la corte»?"
+      },
+      {
+        "Title": "Al recibir un regalo (II)",
+        "Context": "Se esforzó mucho al prepararlo. Se nota en el sabor."
+      },
+      {
+        "Title": "Al recibir un regalo (III)",
+        "Context": "Cocinar es una de las obligaciones básicas de una sirvienta. La próxima vez, déjelo en mis manos."
+      },
+      {
+        "Title": "Cumpleaños...",
+        "Context": "¡Feliz cumpleaños! He preparado el menú de hoy teniendo en cuenta sus preferencias alimentarias, así que espero que sea de su agrado. También noté que la nieve había humedecido un poco su ropa y la de su acompañante, por lo que me tomé la libertad de dejar una vestimenta cómoda y holgada en el vestidor. Me encargaré de sus prendas y mañana por la mañana las llevaré de vuelta a su habitación de huéspedes, recién lavadas y planchadas. Por hoy, deje a un lado sus preocupaciones y disfrute de todo el descanso que quiera.\n¿Eh? ¿Y yo? Ah, no se preocupe. Poder pasar un día apacible con usted es algo poco habitual para mí, así que también puedo aprovecharlo para relajarme."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Introducción",
+        "Context": "Debo moverme con rapidez y seguir mi objetivo sin descanso."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Desarrollo",
+        "Context": "Debo tener buen pulso al servir y mantenerme firme ante los cambios."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Nudo",
+        "Context": "Las velas deben arder a la altura exacta, las cortinas deben caer en la medida justa y cada paso debe darse en el momento preciso... Nada puede estar fuera de lugar."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Desenlace",
+        "Context": "Hay cosas que ni siquiera la habilidad por sí sola puede lograr. Pero la determinación puede convertirse en el hacha capaz de partir un iceberg en dos. Y ahora que compartimos esa misma convicción, no tendrá que afrontar en soledad las pruebas que le esperan."
+      },
+      {
+        "Title": "Habilidad Elemental (I)",
+        "Context": "Fuera de mi camino."
+      },
+      {
+        "Title": "Habilidad Elemental (II)",
+        "Context": "En posición."
+      },
+      {
+        "Title": "Habilidad Elemental (III)",
+        "Context": "Impecable."
+      },
+      {
+        "Title": "Habilidad Elemental (IV)",
+        "Context": "Es momento de limpiar."
+      },
+      {
+        "Title": "Habilidad Elemental (V)",
+        "Context": "Hasta la última mota de polvo."
+      },
+      {
+        "Title": "Habilidad Elemental (VI)",
+        "Context": "Qué desagradable."
+      },
+      {
+        "Title": "Habilidad Definitiva (I)",
+        "Context": "El viaje termina aquí."
+      },
+      {
+        "Title": "Habilidad Definitiva (II)",
+        "Context": "¡Esta tierra debe quedar libre de toda mancha!"
+      },
+      {
+        "Title": "Habilidad Definitiva (III)",
+        "Context": "Por orden de su majestad, desaparece."
+      },
+      {
+        "Title": "Al abrir un cofre (I)",
+        "Context": "¿Desea que lo guarde?"
+      },
+      {
+        "Title": "Al abrir un cofre (II)",
+        "Context": "Los objetos tan singulares como estos deben almacenarse y conservarse adecuadamente."
+      },
+      {
+        "Title": "Al abrir un cofre (III)",
+        "Context": "Un momento. Permítame quitarle el polvo primero."
+      },
+      {
+        "Title": "Vida baja (I)",
+        "Context": "*Cof*..."
+      },
+      {
+        "Title": "Vida baja (II)",
+        "Context": "No debo caer."
+      },
+      {
+        "Title": "Vida baja (III)",
+        "Context": "Aún queda trabajo por hacer."
+      },
+      {
+        "Title": "Aliado con vida baja (I)",
+        "Context": "Permítame limpiar este desastre."
+      },
+      {
+        "Title": "Aliado con vida baja (II)",
+        "Context": "Debe descansar. Insisto."
+      },
+      {
+        "Title": "Derrotada (I)",
+        "Context": "Polvo al polvo..."
+      },
+      {
+        "Title": "Derrotada (II)",
+        "Context": "Su majestad..."
+      },
+      {
+        "Title": "Derrotada (III)",
+        "Context": "Y así... el ancla... se hunde..."
+      },
+      {
+        "Title": "Recibiendo un ligero ataque (I)",
+        "Context": "Inmundo."
+      },
+      {
+        "Title": "Recibiendo un ligero ataque (II)",
+        "Context": "¿Eh?"
+      },
+      {
+        "Title": "Recibiendo un fuerte ataque (I)",
+        "Context": "Un esfuerzo aceptable."
+      },
+      {
+        "Title": "Recibiendo un fuerte ataque (II)",
+        "Context": "Bastante indigno."
+      },
+      {
+        "Title": "Unirse al equipo (I)",
+        "Context": "¿Qué desorden hay que arreglar?"
+      },
+      {
+        "Title": "Unirse al equipo (II)",
+        "Context": "Lista para servir."
+      },
+      {
+        "Title": "Unirse al equipo (III)",
+        "Context": "¿Cuáles son sus órdenes?"
+      }
+    ],
+    "FetterStories": [
+      {
+        "Title": "Detalles del personaje",
+        "Context": "Todas las jóvenes sirvientas que llegan a servir en la corte admiran a Dánica, aunque ninguna se imagina que algún día pueda estar a su altura.\nLa jefa de las sirvientas parece capaz de hacer todo sin el menor esfuerzo. Puede encargarse de cientos de tareas en el palacio, conoce hasta el más mínimo detalle de los hábitos de cada visitante extranjero y resuelve incluso las situaciones más complicadas con elegancia y serenidad. Su impecable profesionalismo y fiabilidad se han ganado el respeto incondicional de quienes están bajo sus órdenes y la confianza de su majestad la Zarina.\nSin embargo, en ciertas reuniones privadas de la nobleza y los altos funcionarios, basta con mencionar el nombre de Dánica para que un escalofrío recorra la sala.\nEntre la nobleza y los adinerados de Snezhnaya corre un extraño rumor. Cada vez que una feroz tormenta de nieve azota el país, ciertos problemas aparentemente intocables terminan encontrando su fin. Puede ser un terrateniente cuya codicia no conoce límites o un poderoso contrabandista con un ego desmesurado. Sea quien sea, a la mañana siguiente de que amaine la tormenta, de algún modo han caído en desgracia y quedado completamente arruinados.\nDánica, por su parte, jamás ha confirmado ni desmentido nada al respecto.\nComo la mejor purgadora del Palacio Zapoliarni, Dánica sabe muy bien que cuanto más grandiosos son los salones, más rincones hay donde la luz jamás llega. En esos lugares oscuros, la suciedad no tarda en acumularse y pudrirse. Su deber es eliminarla antes de que se propague, sin dejar rastro alguno."
+      },
+      {
+        "Title": "Historia del personaje (1)",
+        "Context": "A primera hora de la mañana, las lámparas de pared aún seguían encendidas. Una joven sirvienta estaba de puntillas en el largo pasillo, limpiando con esmero un candelabro. En silencio, repasaba mentalmente las instrucciones de la jefa de las sirvientas, decidida a no pasar por alto ni un solo rincón. Sin advertir que alguien se había acercado por detrás, una mano enguantada se extendió por encima de su hombro. La joven se sobresaltó, y el trapo se le cayó de las manos.\n“Deja un espacio de tres dedos entre el candelabro y el borde exterior de la repisa”, dijo Dánica en voz baja mientras lo desplazaba medio dedo hacia la izquierda. Con la otra mano, atrapó el paño antes de que cayera y lo depositó con delicadeza en la palma de la joven sirvienta.\nLa sirvienta se ruborizó e hizo una reverencia. Cuando Dánica finalmente desapareció tras una columna, los susurros no tardaron en hacerse oír por el corredor.\n“¿Han visto eso? ¡La jefa de las sirvientas tiene unas manos rapidísimas!”.\n“¡Eso no es nada! Una vez, en un banquete, un invitado bebió demasiado y lanzó una copa de vino, ¡y ella la atrapó con su bandeja sin derramar ni una sola gota!”.\n“Y, y, ¡puede saber quién viene por el pasillo solo con escuchar sus pasos! Ah... Es increíble”.\n“¿No estás exagerando un poco? Oye, ¿por qué te estás poniendo tan roja?”.\n...\nEn una sala lateral del palacio, varios dignatarios conversaban sentados mientras esperaban audiencia con su majestad. Dánica entró con una bandeja de plata y fue dejando una taza de porcelana fina junto a cada invitado. Un representante de los comerciantes, algo entrado en carnes, tomó la suya y su rostro se iluminó. Era té negro con dos rodajas de limón en conserva, justo como a él le gustaba. Esperó a que hubiera una pausa en la conversación a su lado y bajó la voz:\n“Oí que su majestad tiene en marcha un proyecto de kresnikita. Hace muchísimo frío en las minas. ¿Quién sabe cuánto se desperdiciará en esas condiciones?”.\nEl representante mercader echó un vistazo a su alrededor. Al ver que nadie prestaba atención, tomó su tenedor de postre y, con delicadeza, empujó unas cuantas bayas hacia el borde del plato más cercano a Dánica.\n“Ahora bien, si las cifras llegaran a cuadrar, como estas bayas de aquí...”, golpeó levemente el pequeño montón con la punta del tenedor y luego tosió dos veces a propósito. “*Ejem, ejem*, su majestad no sería la única complacida. Nos sentiríamos muy agradecidos con quien hiciera posible algo así”.\nLa expresión de Dánica no cambió. Levantó la tetera de plata y añadió otro poco de agua hirviendo a la taza de té que él aún no terminaba. La boquilla rozó el borde con un sonido seco y frío.\n“Esa tos debe de ser por el frío, señor. Debí asegurarme de que estuviera lo bastante abrigado”, Dánica observó cómo las rodajas de limón flotaban en su taza, sin alterar el tono de voz. “Abrimos las ventanas todos los días para ventilar, no vaya a ser que algo empiece a oler a podrido. El aire frío es perjudicial para los pulmones. Tenga cuidado con lo que dice, señor. El té frío también cae mal al estómago. Por favor, termine el suyo antes de que se enfríe.”.\nGotas de sudor empezaron a resbalar por la frente del representante. Retiró la mano del tenedor de postre con el que había estado jugueteando, tomó su taza de té y la vació de un solo trago.\n...\nAvanzada la noche, el fuego crepitaba suavemente en los aposentos de la Zarina. Mientras revisaba los documentos oficiales sobre su escritorio, detuvo la pluma sobre el papel, tomó una carta confidencial y se la tendió a quien se encontraba junto a ella.\n“Dánechka”.\n“Sí, su majestad”.\n“Dejaré esto en tus manos”, dijo la Zarina sin levantar la mirada, mientras seguía escribiendo con la pluma.\n“Entendido”. Dánica recorrió la carta con la mirada. “Volveré a informarle dentro de dos días”.\n“La tormenta no ha amainado. Ten cuidado en el camino”. Esta vez, la Zarina hizo una pausa y cruzó la mirada con Dánica.\n“Le agradezco su consideración, su majestad”.\n...\nDánica salió de los aposentos de la Zarina y se dirigió hacia el largo pasillo, con el ceño ligeramente fruncido. Antes de cada misión, repasaba mentalmente cada paso para asegurarse de no dejar nada al azar. Sin embargo, esta vez parecía haber un riesgo que escapaba a su control.\nEn ese preciso instante, una cara sonriente apareció pegada a la ventana desde fuera. Vesna estaba colgada boca abajo del borde, mientras sus rizos dorados se agitaban con el viento gélido. Le hizo un gesto juguetón con las cejas a Dánica y soltó un chiste que habría sacado de quién sabe dónde. Las palabras apenas se entendían a través del cristal.\nDánica sintió que se le tensaban las mejillas. Se llevó rápidamente la mano izquierda a los labios. Inclinó la cabeza, tosió suavemente dos veces y luego se giró para correr las pesadas cortinas de terciopelo.\n...\nY así transcurrió un día completamente normal en la vida de la jefa de las sirvientas."
+      },
+      {
+        "Title": "Historia del personaje (2)",
+        "Context": "En Snezhnogrado, el apellido Postelnítskaya evoca a una familia cuyas hijas han servido como sirvientas del palacio durante tres generaciones. Según cuenta la historia, las jóvenes comienzan a estudiar el protocolo cortesano en cuanto aprenden a caminar, y nada les produce mayor orgullo a lo largo de su vida que servir a la Zarina.\nTodo eso es cierto. Sin embargo, la historia de cómo cada generación siguió los pasos de la anterior es bastante más complicada.\nLa joven Dánica ya había perdido la cuenta de cuántas veces había escuchado a su abuela Puljeria contar aquella historia.\n“Por aquel entonces, el frío era peculiar. El campo entero se congeló por completo, y hasta el hielo del mar permaneció intacto”.\n“¡Ya sé! Si su majestad no hubiera enviado a sus soldados a ahuyentar a los volkodlak que amenazaban nuestros graneros, y luego no hubiera abierto sus propias reservas para alimentarnos, ¿cómo habría sobrevivido la gente corriente como nosotros a esos inviernos?”, Dánica se inclinó sobre el borde de la mesa y terminó la historia imitando la voz de su abuela. “¡Abuelita, me has contado esto mil veces!”.\n“Es la verdad, Dánica. Yo tuve la oportunidad de convertirme en jefa de las sirvientas. Tu madre se está preparando para el examen que le permitirá ocupar mi puesto. Incluso a ti se te ha concedido el privilegio de vivir en palacio y aprender los modales de la corte. Nunca debemos olvidar lo que nuestra familia le debe a su majestad”.\nVirineya entró a la sala de descanso de las sirvientas cargando una pila de servilletas recién planchadas. “Mamá, ¿otra vez contándole historias a Dánica? Ni siquiera sabe doblar las servilletas como nosotras”.\nDejó las servilletas sobre la mesa y miró hacia abajo. Su hija se frotaba los ojos y bostezaba. La voz de Virineya se suavizó. “Está bien, ve a dormir un rato. Tu abuela y yo todavía tenemos mucho que hacer”.\nSu madre la levantó y la acostó en su camita. Dánica cerró los ojos obedientemente, aunque sus pestañas aún temblaban un poco.\nVirineya la arropó bien, permaneció un instante junto a la puerta y después la cerró en silencio. Dánica esperó a que los pasos de su madre se alejaran. Contó en silencio hasta veinte, se destapó y salió sigilosamente rumbo al patio interior.\nEl pasamanos estaba frío y resbaladizo. Dánica pasó una pierna por encima y se deslizó hasta abajo. Sus pies tocaron el suelo, pero perdió el equilibrio y cayó sentada sobre la alfombra con un chillido. El sonido aún resonaba en el aire cuando oyó el pesado taconeo de unas botas al otro extremo del pasillo. Se arrastró a toda prisa y se ocultó detrás de las largas cortinas, que rozaban el suelo. Se aferró a ellas y contuvo la respiración.\nUna figura alta pasó frente a su escondite rumbo a la sala de recepciones, con la pesada capa rozando el suelo. Dánica notó que llevaba una máscara que le cubría todo el rostro.\nLa curiosidad la venció. Dánica se escabulló de detrás de las cortinas, levantó la barbilla y enderezó la espalda. Con una expresión solemne en su pequeño rostro, comenzó a seguirlo con paso decidido. Él daba un paso y ella tenía que dar tres.\nNo habían avanzado mucho cuando el hombre se detuvo. Habló sin darse la vuelta.\n“Pasos demasiado cortos y demasiado ruidosos”.\nDánica pestañeó. Luego, como si hubiera aceptado un desafío, estiró la pierna todo lo que pudo para dar un paso enorme, y estuvo a punto de abrirse de piernas hasta el suelo. Perdió el equilibrio un par de veces, pero logró afirmarse y al instante volvió a alzar la barbilla.\n“¿Es usted uno de Los Once encargado de ir a la guerra, señor?”.\nEl hombre no respondió.\n“Si tuviera que irse muy lejos de casa para luchar, ¿extrañaría su hogar?”.\nLa cabeza enmascarada del hombre giró apenas, como si quisiera mirar hacia atrás. Dánica se puso firme de inmediato... pero él simplemente siguió caminando sin darse la vuelta. Ella aún dudaba si debía seguirlo o no cuando alguien la agarró por el cuello de la ropa.\nVirineya tenía el rostro pálido. Abrió la boca para decir algo, pero se tragó las palabras. Tomó a Dánica en brazos, dio media vuelta y regresó a toda prisa a la sala de descanso de las sirvientas.\nLa puerta apenas se había cerrado cuando Dánica habló. “Mamá, no hice nada malo...”.\nVirineya sentó a su hija en el borde de la pequeña cama, se frotó las sienes y soltó un profundo suspiro.\n“En la última reunión familiar, te aburriste de escuchar hablar a los adultos y convenciste a Morózova de escaparse por la ventana. ¿Y la vez anterior? Te fuiste a escondidas a la estación, tú sola, en medio de una fuerte nevada, y tomaste un tren hasta el puerto para ver cómo descargaban un rompehielos. Tu abuela y yo pasamos horas buscándote. Y ahora te ha dado por recorrer el palacio por tu cuenta... Cariño, ¿podrías darnos un poco menos de preocupaciones?”.\n“La abuela dice que un día simplemente te pusiste un abrigo y te fuiste de casa para convertirte en aventurera. ¡Ella tenía muchos más motivos para preocuparse por ti que tú por mí! Yo también quiero conocer el mundo que hay allá afuera”.\n“Pequeña...”. Virineya aspiró bruscamente y le dio un suave pellizco en la mejilla a Dánica. “¿Qué crees que hay allá afuera que valga la pena ver? ¿De verdad crees que tiene algo de glamuroso ser aventurera y andar de un lado a otro con mercenarios? Duermes a la intemperie, bajo la lluvia y el viento, sin un lugar al que llamar hogar. En el desierto, ni siquiera puedes conseguir un sorbo de agua limpia. ¡Y a una espada le da igual a quién corte! ¡Cualquiera puede perder la vida en un instante! ¿Por qué crees que te traje de vuelta al Palacio Zapoliarni? ¡Para que crecieras sana y salva!”.\nLas palabras habían salido tan deprisa que se quedó sin aliento. Se apoyó con una mano en la mesa y comenzó a toser. Dánica apretó los labios. Sin decir nada más, se levantó y empezó a doblar las servilletas que había sobre la mesa.\nCuando Puljeria por fin logró convencer a Virineya de que descansara en la habitación contigua, la sala de descanso de las sirvientas quedó en silencio. Dánica dobló la servilleta que tenía entre las manos hasta darle la forma de un velero algo torcido y lo empujó hacia una esquina de la mesa. Luego arrastró un banquito hasta la ventana, se subió a él y apoyó las manos contra el cristal empañado por la escarcha para mirar al exterior. Sopló sobre el vidrio y dibujó un espadón en la condensación con la punta del dedo. La hoja le quedó un poco torcida. A su lado, dibujó unas cuantas olas.\nAl oír los pasos de su madre al otro lado de la puerta, Dánica limpió rápidamente el cristal con la manga, bajó de un salto del banquito y volvió a su sitio junto a la mesa, de pie y con la espalda bien recta."
+      },
+      {
+        "Title": "Historia del personaje (3)",
+        "Context": "Parecía que Dánica por fin se había resignado a aprender sus obligaciones como futura sirvienta del palacio. Al menos, así era como lo veían su madre y su abuela.\nDánica sabía que jamás podría ganar una discusión contra ellas dos, así que decidió guardar silencio y esperar su oportunidad. Y si todo lo demás fallaba, bueno, ¡siempre podía seguir el ejemplo de su madre y escaparse de casa!\nDánica aprendió a moverse con discreción. En los ratos libres entre sus tareas, observaba en silencio el vasto palacio que la rodeaba y estudiaba cada rincón. Qué pasillos llevaban a cada lugar, a qué hora llegaba cada dignatario a la corte, qué ventana empezaría a gotear si se acumulaba demasiada nieve en el alero de arriba... Memorizó hasta el último detalle.\nUn día, mientras Dánica estaba de servicio y servía el té, su abuela salió al pasillo para asignarles sus tareas a las demás sirvientas. Dánica reunió todo su valor y habló en voz baja.\n“Su majestad... Usted permite que los humanos trabajen en el Palacio Zapoliarni porque desea ser justa. ¿Es... es así?”.\nLa Zarina dejó de contemplar la nieve que se arremolinaba afuera y miró a Dánica. “¿Eso te lo dijo Puljeria?”.\n“No. Mi abuela solo dice que es usted muy amable al permitirnos trabajar aquí”. Dánica apretó el dobladillo de su falda. “Pero leí en un libro que, hace mucho tiempo, las hadas y los humanos no se llevaban bien... Si solo hubiera hadas a su alrededor, seguirían molestando a los humanos. Por eso también permite que los humanos vengan aquí, para que así nadie vuelva a pelear”.\n“Eres muy perspicaz. Por eso elegí inicialmente a los humanos para que fueran mis asistentes personales”.\n“Así que esa era la única razón...”. La voz de Dánica se fue apagando, dejando entrever su decepción.\n“Ahora, sin embargo, me gusta pensar en el tiempo que paso con los humanos como un rayo de sol en pleno invierno”. El té reflejaba sus dos siluetas, como figuras en un cuadro difuminadas por el vapor que ascendía. “Un invierno eterno es demasiado largo de soportar. Con un frío tan inclemente, hasta la voluntad de los vivos puede congelarse. Puede que un poco de ese calor no derrita un glaciar, pero para quienes aún se abren camino en la larga noche, les ofrece la esperanza suficiente para seguir adelante”.\n“... Su majestad, no lo he entendido muy bien”, admitió Dánica.\n“No te preocupes. Hay muchas verdades que debes descubrir por tu cuenta al salir al mundo. El camino que recorras y las experiencias que vivas les darán sentido a esas palabras. Y eso es tan cierto para las hadas como para los humanos”.\nDánica suspiró y dejó caer los hombros. “Supongo que no tendré esa oportunidad. Mi abuela y mi madre dicen que las ventiscas son demasiado fuertes ahí fuera y que es mejor que me quede aquí”.\nComo si el pensamiento le hubiera traído malos recuerdos, empezó a murmurar: “Pero quiero salir y verlo con mis propios ojos. No le tengo miedo al frío y no me importa si el camino es difícil... Quizá, si recorro suficiente distancia, logre entender lo que quiso decir, su majestad”.\nEntonces bajó la cabeza y esperó escuchar el conocido “No, no puedes”. Había oído esas palabras muchas veces en casa.\n“Si eso es lo que de verdad deseas hacer, no tiene nada de malo intentarlo”.\nDánica levantó la cabeza de golpe. ¿Había escuchado bien?\n“Siempre que demuestres ser una persona valiente y decidida, por quien nadie tenga que preocuparse”.\nY así, la familia Postelnítskaya tuvo una razón más para agradecer a la Zarina. Con la bendición de su majestad, al menos se ahorrarían ver otra cama vacía y a una hija que se marcha sin decir una palabra."
+      },
+      {
+        "Title": "Historia del personaje (4)",
+        "Context": "Con el permiso de la Zarina, la madre y la abuela de Dánica ya no podían mantenerla confinada en un mundo de bandejas de té y manteles. Sin embargo, su madre impuso una última condición: Dánica debía presentarse a la selección de la Druzhna y demostrar que era capaz de valerse por sí misma en el mundo exterior. Virineya estaba segura de que su hija no tenía ni idea de lo que le esperaba. Bastaría con que probara un poco de los agotadores entrenamientos y la férrea disciplina de un campamento militar para que regresara a casa por voluntad propia.\nPero Dánica apretaba los dientes y superaba cada prueba. Destacó entre los reclutas y llamó la atención de Capitano, el miembro de Los Once conocido como “El Capitán”. La eligió personalmente a ella y a Vesna, una joven vila de noble cuna, para que fueran sus aprendices.\nEl venerado miembro de Los Once era un maestro exigente. Sus aprendices debían orientarse en medio de una ventisca, blandir sus espadas con precisión incluso al borde del agotamiento y marchar de noche con pesadas cargas a través de profundos desfiladeros congelados. Por muy peligroso que se volviera el entrenamiento, nunca las dejaba afrontarlo solas. Cada vez que los brazos de Dánica se entumecían y la derrota parecía inevitable, una espada relampagueaba y abatía a la bestia justo a tiempo. Nunca llegaba a ver aparecer a El Capitán, pero al darse la vuelta, ahí se encontraba él, como si hubiera estado velando por ella desde el principio.\nDe todos los vientos que soplaron en la vida de Dánica durante aquellos agotadores años de entrenamiento, Vesna fue, con diferencia, el más ruidoso.\nLas dos siempre encontraban algún motivo para reprocharse cosas. A Vesna le parecía que Dánica se tomaba las prácticas demasiado a pecho. Incluso ordenaba los sacos de arena según su grado de desgaste antes de apilarlos en perfecto orden, y por las noches no podía acostarse sin antes alinear sus botas con las uniones de las baldosas. Dánica, en cambio, pensaba que Vesna se pasaba todo el tiempo riendo y jugando. A cada rato interrumpía los ejercicios para distraerse con los perros de las nieves. Incluso inventaba pequeñas melodías para acompañar las órdenes de marcha y aseguraba que todo formaba parte de una estrategia para debilitar la moral del enemigo.\nEn el campo de entrenamiento, se derribaron tantas veces que ninguna habría podido llevar la cuenta. Después, se aplicaban ungüento en los moretones y se vendaban las heridas mutuamente, mientras discutían sobre cuál de las dos había bajado la guardia primero.\nSiempre que las disputas se salían de control, El Capitán se sentaba cerca a limpiar su arma en silencio. No sabía muy bien cómo lidiar con dos adolescentes que no paraban de discutir. Esperaba a que se agotaran solas y luego, con cierta torpeza, les ofrecía dos pasteles de miel idénticos, uno para cada una.\nCon Vesna charlando sin parar a su lado, Dánica a menudo se quedaba contemplando las llamas parpadeantes de la fogata, perdida en sus pensamientos.\nPero ¿cómo podrían llegar a estar de acuerdo alguna vez?\nVesna podía pasar un año entero practicando una sola técnica de espada, y Dánica también. Pero Vesna tenía otros cien años, quizá incluso doscientos, para perfeccionarla. Podía tomarse su tiempo, cometer errores e intentarlo de nuevo. El campamento estaba lleno de hadas con talentos extraordinarios. Para ellas, la vida de un humano debía parecer un invierno que se prolongaba un poco más de lo habitual.\n“¿Qué puede esperar lograr realmente un humano?”, preguntó Dánica una noche, mientras descansaban.\nCapitano siguió limpiando su espada. Pasó un largo rato antes de que hablara.\n“Una avalancha puede caer en un instante. Y también basta un instante para apartar de su camino a la persona que tienes al lado”.\nMientras el fuego chisporroteaba, Dánica meditó sobre lo que él había dicho. Su vida sería corta, pensó. No podía permitirse desperdiciarla con dudas. Aprendería a reconocer dónde podría caer una avalancha para que, cuando llegara el momento, pudiera actuar sin titubear.\nPara comprobarlo con sus propios ojos, tendría que aventurarse más allá de Snezhnaya. Cuando terminó su entrenamiento, Dánica estaba más segura que nunca de lo que quería. Decidió salir a conocer el mundo.\nVesna siempre había sido muy cuidadosa con su aspecto, pero la mañana de la partida de Dánica, la joven vila llegó corriendo al andén con los rizos completamente revueltos. Refunfuñando, aseguró que no había ido a despedirla. Estaba claro que había cambiado de opinión en el último momento.\nDánica, que ahora le sacaba media cabeza de altura a Vesna, estaba de pie con la mochila a la espalda. Se quedó mirando a su amiga en silencio por un momento. Entonces, de pronto, habló.\n“Vesna, cuando me vaya, deberías hacer amigos entre las hadas”.\n“¿Eh? ¡¿Qué se supone que significa eso?!”.\n“Nada. Solo pensé que perder contra otra hada sería menos duro para tu orgullo que seguir perdiendo siempre contra una humana”.\n“¡Te he dicho mil veces que la última vez me resbalé! Además... Espera un momento. ¿Qué quieres decir con que siempre pierdo contra ti?”.\nVesna hizo una mueca, igual que en tantas otras discusiones.\n“Para mí es diferente, Vesna. No tengo tanto tiempo como tú para tomar el camino largo. Debo encontrar la ruta correcta cuanto antes y seguirla”. Dánica hizo una pausa para acomodarse mejor la mochila sobre el hombro. “Y, además... al menos ellas podrían quedarse a tu lado un poco más de tiempo”.\n“¡Ja! ¡No me importa! ¿No crees que es un poco pronto para echarte tantas flores? ¡Me da igual cuánto tiempo te vayas!”.\nLas delicadas alas translúcidas de la espalda de Vesna dieron un único aleteo brusco. Como si quisiera ocultar lo avergonzada que estaba, apoyó las manos en las caderas y alzó la voz. Pero, a medida que continuaba hablando, sus hermosas alas fueron cayendo poco a poco, y su voz se apagó con ellas.\n“Pero... más te vale volver. Si no lo haces, te perseguiré hasta el fin del mundo y te haré pagar por ello”.\nDánica pestañeó y dejó escapar una risita. Se acercó a Vesna y, por primera vez, levantó la mano para acomodarle los mechones rebeldes del flequillo.\nEl tren se alejó lentamente del andén. Y así, entre el viento y la nieve, comenzó el viaje de Dánica."
+      },
+      {
+        "Title": "Historia del personaje (5)",
+        "Context": "Cuando Dánica se unió por primera vez a la compañía de mercenarios de su padre, los veteranos murmuraban entre ellos sobre quién podría encargarse de cuidarla en combate. Entonces llegó su primera refriega. Al enfrentarse a una bestia del desierto fuera de control, Dánica no titubeó ni un instante. Desenvainó su espada, esquivó el ataque, lo bloqueó y acabó con la criatura de un solo golpe. Mientras sacudía la sangre de su espada sin cambiar de expresión, los veteranos intercambiaron miradas. La habían tomado por una joven que seguía a su padre para lucirse. Ahora la veían tal como era: una espada ya templada en el frío más despiadado y afilada hasta alcanzar un filo impecable.\nEn los años siguientes, batalla tras batalla, Dánica se fue volviendo más feroz y decidida. Varias compañías de mercenarios cuya reputación iba en ascenso intentaron reclutarla, pero mucho antes de que llegaran esas ofertas, su padre ya había empezado a pensar en cómo cederle el mando de su propia compañía. No tardó mucho en convertirse en la persona a la que todos miraban para que los liderara.\nLos mercenarios perseguían las mejores pagas y aceptaban encargos sin importar de qué lado de la ley estuvieran. Pero Dánica tenía por costumbre ayudar primero a quienes menos podían valerse por sí mismos. En ocasiones, se conformaba con recibir una o dos baratijas a cambio. Ahuyentó a los Ladrones de Tesoros para proteger a refugiados que nadie quería acoger, cazó bestias feroces para aldeas remotas del desierto y escoltó caravanas de mercaderes que lo habían perdido todo a través de zonas marchitas. Por un tiempo, la joven Dánica creyó haber encontrado una vocación digna de toda una vida: recorrer Teyvat como mercenaria y poner su espada al servicio de lo que ella consideraba justo.\nEntonces, un día, Dánica aceptó un encargo para acabar con una banda de “saqueadores de oasis”. Fue entonces cuando descubrió lo cruel que podía volverse una historia después de lo que ella había dado por un final feliz.\nLos matones que se habían apoderado de una fuente de agua eran precisamente los refugiados del desierto a quienes había salvado de unos monstruos dos años atrás y escoltado hasta un nuevo oasis.\nCuando Dánica derribó al líder de los saqueadores, reconoció al hombre que se arrodillaba ante ella sobre la arena. Dos años atrás, aquel hombre de buen corazón apenas encontraba palabras para agradecerle. Ahora le rogaba que acabara con su vida. Llorando, le explicó que una tribu que vivía río arriba había cortado el flujo del río subterráneo. Desesperados por evitar que su gente muriera de sed, habían tomado las armas para arrebatarle el oasis a una tribu vecina.\nLo que él no sabía era que, apenas unos días antes, la propia Dánica había ayudado a aquella tribu río arriba a expulsar a otra banda de saqueadores que había ido tras su agua. La amarga ironía era que quienes habían cortado el curso del río también se estaban muriendo de sed. Tenían tan poco que apenas podían ofrecerle un cuenco de agua. Tanto por aquel trabajo como por este, Dánica solo había recibido unas pocas raciones secas a cambio.\n¿En qué momento las víctimas habían empezado a victimizar a otros? ¿Cuándo un acto de bondad la había convertido en cómplice? ¿Cuándo la lucha por sobrevivir los había atrapado a todos en un ciclo del que nadie podía escapar?\nDánica se quedó inmóvil con su espada en alto. Pasó un largo tiempo, y aun así la espada no cayó.\nTiempo después, en Fontaine, Dánica se propuso poner fin a la disputa entre dos bandas rivales. Una pista la llevó a otra, hasta que descubrió quién estaba detrás de las peleas callejeras y las emboscadas. No pertenecían a ninguna banda. Eran los nobles de la zona alta de la ciudad, tan impecables en sus modales como en su vestimenta. Mientras tanto, el rumor de una profecía fue pasando de boca en boca, y la agitación que había sembrado en silencio no dejaba de extenderse.\nDánica seguía empuñando su espada, con la esperanza de cambiar las cosas. Sin embargo, sin importar a dónde fuera, siempre terminaba haciéndose preguntas para las que no encontraba respuesta. Liyue, la próspera ciudad de los contratos, florecía en paz bajo la protección de su Arconte. Pero si el bienestar de todo un pueblo dependía de la gracia de los cielos, ¿cuán sólida podía ser esa paz? Desde el puerto, contemplaba el horizonte en dirección a Inazuma. Feroces tormentas habían sellado los mares de alrededor. Ningún barco se atrevía a zarpar, y los rumores decían que la nación al otro lado del mar llevaba mucho tiempo sumida en una crisis. Incluso en la lejana Natlan, aún resonaban el estruendo de las batallas y los lamentos de quienes habían perdido a sus seres queridos.\nOcho años recorriendo el mundo habían desgastado la inocencia juvenil de Dánica. Había llegado a comprender que muy pocas personas en este mundo nacían siendo malvadas. Muchas simplemente habían tomado la única opción que tenían en ese momento. Ver estas tragedias como una simple lucha entre el bien y el mal era no ver su raíz. Todo surgía de cómo los poderosos se aprovechaban de los débiles y de las leyes frías e implacables que regían la vida en aquel continente. Los mortales eran como piezas sobre un tablero de ajedrez. Una mano invisible, llamada destino, las movía a su voluntad y las conducía hacia un desenlace decidido desde hacía mucho tiempo.\nLas pocas personas a las que había salvado como mercenaria no eran más que copos de nieve que, por pura casualidad, habían logrado escapar de una avalancha. La siguiente avalancha llegaría de todas formas. La única manera de liberar a las piezas atrapadas en aquella partida era volcar el tablero entero. Aunque con él cayeran también las piezas inocentes. Aunque quien decidiera intervenir para romper aquel punto muerto tuviera primero que ahogar su propia compasión y derribar con sus propias manos el orden establecido.\nCuando finalmente llegó a comprenderlo todo, Dánica dejó atrás sus últimas vacilaciones. Estaba dispuesta a abandonar la libertad de ser mercenaria. Ya había comprobado cuánta justicia podía conseguir solo con su espada y lo efímera que esta resultaba. Convencida de haber tomado la decisión correcta, se despidió de su padre y de sus compañeros.\nUna vez más, Dánica regresó ante el trono de la Zarina. La gratitud por la bondad que su majestad le había mostrado tantos años atrás era solo una parte de lo que la había llevado de vuelta. Esta vez, regresaba como una guerrera que había conocido el mundo tal como era y había elegido caminar al lado de la Zarina.\n“El invierno aún no ha terminado, Dánica”. La Zarina observó detenidamente a la mujer que tenía delante. La muchacha que una vez se había presentado ante el trono ya no conservaba ni rastro de su antigua inseguridad juvenil. En su lugar, había una confianza serena e inquebrantable.\n“Con más razón, su majestad”, respondió Dánica con calma y firmeza. “Alguien debe despejar la nieve de su camino”."
+      },
+      {
+        "Title": "Una vieja caña de pescar",
+        "Context": "Cuando la noticia de la muerte de El Capitán llegó a Snezhnaya, Dánica y Vesna empuñaron espadas de madera en el campo de entrenamiento y se enfrentaron sin contenerse, olvidando todo lo que habían aprendido con tanto esmero. Dánica observó a Vesna alejarse a toda prisa hasta perderse en la distancia y luego regresó a su habitación.\nEl vaso sobre su escritorio estaba tan lleno de rodajas de limón que no quedaba ni un espacio entre ellas. Lo tomó y se bebió de un trago el poco de agua con limón que quedaba.\nLa acidez la tomó por sorpresa. Ni siquiera las bromas más pesadas de Vesna habían tenido un efecto tan intenso. Sin embargo, lo extraño fue que Dánica parpadeó y no derramó ni una sola lágrima. La excusa que Vesna le había preparado no llegó a ser necesaria.\nDánica se quedó completamente inmóvil por un instante. Luego repartió las tareas que quedaban para ese día entre las demás sirvientas y se dirigió al almacén. Sin buscar ni un instante, metió la mano en un rincón y sacó una vieja caña de pescar, sin nada de especial.\nEn aquellos días, el entrenamiento era agotador y monótono. En las escasas tardes libres que tenían, El Capitán y sus dos aprendices iban a pescar al Lago Helado. Vesna era incapaz de quedarse quieta mucho tiempo. Tarde o temprano, abandonaba su caña para perseguir a algún zorro de nieve, dejando a Dánica y a su maestro sentados juntos durante horas.\nDánica ocupó su antiguo lugar, puso el cebo en el anzuelo, estiró la línea y la lanzó. El hilo dibujó un arco perfecto y el cebo cayó al agua sin apenas salpicar.\nEl inusual calor del sol había templado el frío del lago. Una corriente de aire le rozó la mejilla. Ella se quedó tan quieta como una estatua, contemplando las aguas tranquilas y cristalinas.\nDespués de mucho tiempo, por un instante, el viento pareció detenerse por completo.\nLo vio con claridad en el oscuro espejo del lago. Detrás de su propio reflejo había aparecido una silueta alta, de hombros anchos y vestida completamente de negro.\nEstaba a medio paso detrás de ella, con la espalda erguida, tal como tantas veces se había quedado observándola practicar con la espada.\nDánica apretó un poco más los dedos alrededor de la caña. No se dio la vuelta. No se atrevía, ni tampoco quería hacerlo. Sabía que detrás de ella solo había un campo nevado y desierto. Bastaba con mirar por encima del hombro para que aquella frágil ilusión se hiciera añicos. Por eso se quedó inmóvil, sosteniendo la caña de pescar, y observó la figura en el agua durante mucho, mucho tiempo.\n“Hoy Vesna hizo los movimientos con más prisa de lo normal”, murmuró Dánica, como si informara de un detalle insignificante. “Sin embargo, su manejo de la espada fue más preciso que nunca”.\nEl reflejo en el agua guardó silencio. Aun así, casi podía volver a escuchar aquella voz familiar después de tanto tiempo.\n“¿Y tú, Dánica?”.\n“Hay mucho de lo que ocuparme en el palacio, pero puedo hacerlo”. Tras una pausa, añadió: “Aunque usted ya no esté aquí para velar por nosotras, podemos arreglárnoslas muy bien”.\n“Lo sé. Nunca he dudado de ninguna de las dos”.\n“Maestro...”. Dánica no apartó la mirada de la oscura silueta. Quizá el agua con limón por fin le había hecho efecto. Con la voz quebrada y temblorosa, dijo: “¿Está todo bien por allá? Nosotras... Yo...”.\n“Aquí todo está tranquilo. No tienes por qué preocuparte por mí”. El reflejo pareció asentir levemente. “Cuanto más pesada sea tu carga, más se hundirán tus pies en la nieve. Aún te queda un largo camino por recorrer. Viaja ligera”.\nEl flotador tembló ligeramente y formó pequeños círculos en el agua.\nCuando las ondas atravesaron la alta silueta reflejada, esta se deshizo en incontables destellos de luz y luego se desvaneció.\nDánica permaneció sentada en silencio un momento más. Luego, con un giro ágil de muñeca, recogió la línea y levantó la caña. El anzuelo salió limpio. Hasta el cebo se había desprendido y la corriente se lo había llevado sin que ella se diera cuenta.\n“Como en los viejos tiempos”, murmuró. Sonaba a mitad queja, a mitad suspiro de alivio. “Siempre pensamos que usted era tan imponente que hasta los peces se alejaban. ¿Será que el problema era yo? ¿O quizás... al fin me he vuelto un poco como usted?”.\nEl sol bañaba todo el vasto campo de hielo con una luz tan brillante que le lastimaba los ojos. El calor secó las huellas que habían dejado sus lágrimas.\n“Sí, hoy es sin duda un buen día para descansar”.\nSe levantó, se quitó la nieve suelta del borde de la falda y contempló por última vez las aguas tranquilas del lago, como si simplemente hubiera terminado otra tarde de pesca.\n“Descanse bien, maestro”."
+      },
+      {
+        "Title": "Cuña Estelar",
+        "Context": "Entrada ya la noche, Dánica atendía los aposentos de la Zarina como de costumbre. Cuando se aseguró de que no hubiera otros asistentes cerca, le entregó a su majestad un expediente delgado.\n“Perdone mi atrevimiento, su majestad. Decidí investigar por mi cuenta el obstáculo que se mencionó en la Sala de Reuniones hace dos días”.\nProsiguió exponiendo sus hallazgos.\n“Aquí están los nombres de todos los implicados, debidamente verificados, y la ubicación de las pruebas que los incriminan. También he trazado un mapa de los puestos de vigilancia ocultos en la mansión. Mañana por la noche se avecina una ventisca. No habrá mejor momento para hacer limpieza”.\nEra la primera vez que Dánica se extralimitaba de aquella manera. Que una ayudante del palacio se entrometiera en asuntos de Estado y actuara sin autorización era motivo suficiente para un castigo severo. Sin embargo, ella permanecía erguida y serena, con la mirada firme. No buscaba reconocimiento ni mostraba temor ante las consecuencias.\nLa Zarina no mostró sorpresa alguna. Al fin y al cabo, había razones más importantes para tener a Dánica a su servicio que su destreza preparando té o limpiando los suelos. Una espada tan afilada, concebida para asestar golpes desde las sombras, no podía desperdiciarse cortando simples hojas de papel. La Zarina leyó el expediente. Un tenue destello de aprobación cruzó su mirada.\n“Antes de imponerme un castigo, su majestad, le pido permiso para llevar esto hasta el final. Estoy segura de que puedo hacerlo sin dejar el menor rastro que conduzca al palacio. Si llegaran a descubrirme... me encargaré de que a mí también me hagan desaparecer”.\nTras un largo silencio, la Zarina finalmente habló.\n“Ya sabes dónde se acumuló todo el polvo. ¿Qué necesitas para barrerlo?”.\n“Unos guantes negros”, respondió Dánica de inmediato. Llevaba mucho tiempo pensando en su petición. “Concédame un par de guantes negros, su majestad. Desde este día, los usaré mientras esté a su servicio, tanto para atender los asuntos de la corte ante los ojos de todos como para eliminar la porquería que se acumula en las sombras. El terciopelo negro es refinado y majestuoso, como corresponde a su corte. Y... disimula muy bien las manchas”.\nLa Zarina observó a la sirvienta que tenía delante, que al fin había dejado ver su verdadero filo. Lentamente, cerró el expediente.\n“Ve, entonces. El trono necesita un par de manos capaces de moverse sin ser vistas en la oscuridad de la noche”.\n“Tú misma has elegido el color. Haré que confeccionen los guantes a tu medida con el terciopelo más fino... También deberían mantener tus manos abrigadas en medio del frío extremo”.\n...\nA altas horas de la noche siguiente, se desató la tormenta de nieve prevista, que ahogó cualquier ruido en la mansión.\nEl último guardia de la patrulla nocturna sintió un dolor sordo en la parte posterior del cuello antes de desplomarse, inconsciente. Dánica empujó la puerta secreta que conducía al dormitorio principal. Con la destreza de quien ya lo había hecho antes, abrió el compartimento detrás del mural y recogió hasta el último documento. Allí se encontraban las copias originales de los pactos secretos y los libros de cuentas del contrabando: material suficiente para llevar a la ruina y la deshonra a los antiguos nobles. Bastaría con poner aquellos papeles sobre la mesa del consejo para que la corte no tuviera que movilizar ni un solo soldado. Por estrechos que fueran sus vínculos, los conspiradores terminarían destruyéndose entre sí.\nDespués vino una tarea de lo más habitual para una sirvienta del palacio: tocaba limpiar.\nDánica enderezó la lámpara que había quedado torcida y acomodó con el pie la alfombra, que se había desplazado apenas un par de centímetros. Se tomó su tiempo para secar la nieve derretida del alféizar y borrar los leves arañazos alrededor de la cerradura del compartimento oculto. Luego acomodó al dueño de la casa, aún inconsciente, en su sillón para que quedara cómodo. Cualquiera habría pensado que se había quedado dormido por beber demasiado.\nDiez minutos después, la habitación estaba limpia y ordenada. Nada indicaba que alguien ajeno hubiera estado allí ni que faltara algo.\nSatisfecha con el resultado, Dánica alisó las arrugas de sus guantes negros y se dispuso a hacer una última inspección antes de marcharse.\nAl recorrer el escritorio con la mirada, Dánica se detuvo de golpe. En una de las esquinas había un cristal de brillo tenue y mortecino. Parecía estar fuera de lugar.\nUna Cuña Estelar. No estaba incluida en su lista de limpieza. Era evidente que había surgido de la nada hacía solo unos momentos.\nDánica no le dio muchas vueltas a lo que el destino pudiera tener preparado para ella. Simplemente deslizó la Cuña Estelar en un bolsillo oculto de su delantal, igual que habría guardado un botón de camisa suelto que hubiera encontrado mientras sacudía los muebles. Quizás algún día le resultaría útil.\nLuego sopló la vela y salió por la puerta, perdiéndose en la noche sin que nadie la viera ni la oyera."
+      }
+    ]
+  },
+  "Costumes": [
+    {
+      "Id": 214700,
+      "Name": "Sirvienta del ancla",
+      "Description": "Modelo de vestimenta de Dánica. El peso de una gigantesca ancla de hielo parece contradecir la imagen ligera y delicada que se espera de una sirvienta. Sin embargo, Dánica la lleva como adorno sin perder ni un ápice de agilidad en su andar. Cuando la ves sostener firmemente con la mano izquierda una bandeja de plata con té sin derramar ni una gota, atrapar con la derecha a una sirvienta despistada que estaba a punto de resbalar y, al mismo tiempo, aprovechar el impulso para girar con elegancia y esquivar la broma pesada de cierta comandante, es imposible no sentir un profundo respeto por ella. ¡Por algo es la jefa de las sirvientas!",
+      "IsDefault": true
+    }
+  ],
+  "CultivationItems": [
+    104144,
+    113097,
+    101276,
+    112148,
+    104373,
+    113088
+  ],
+  "NameCard": {
+    "Icon": "UI_NameCardIcon_Danica",
+    "PicturePrefix": "UI_NameCardPic_Danica",
+    "Name": "Dánica - Refugio",
+    "Description": "Diseño de tarjeta de presentación.\nLa vida de Dánica ya tiene poco que ver con el mar. Y, aun así, las aguas heladas de sus ancestros quizá sigan corriendo por sus venas, las arenas escarlatas de Sumeru quizá aún le resequen la garganta y los vientos marinos de Fontaine quizá algún día le agiten el flequillo. Pero ¿lograrán los innumerables rostros que encuentra en el camino hacer que alguna vez desee quedarse?"
+  }
+}

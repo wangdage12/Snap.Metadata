@@ -1,0 +1,1435 @@
+{
+  "Id": 10000147,
+  "PromoteId": 147,
+  "Sort": 125,
+  "Body": 3,
+  "Icon": "UI_AvatarIcon_Danica",
+  "SideIcon": "UI_AvatarIcon_Side_Danica",
+  "Name": "Danica",
+  "Description": "La Capocameriera del Palazzo Zapolyarny, diligente nei suoi doveri e formidabile in combattimento.",
+  "BeginTime": "2026-12-15T00:00:00+08:00",
+  "Quality": 5,
+  "Weapon": 11,
+  "BaseValue": {
+    "HpBase": 1015.2858,
+    "AttackBase": 26.2542,
+    "DefenseBase": 60.4283
+  },
+  "GrowCurves": [
+    {
+      "Type": 1,
+      "Value": 21
+    },
+    {
+      "Type": 4,
+      "Value": 31
+    },
+    {
+      "Type": 7,
+      "Value": 21
+    }
+  ],
+  "SkillDepot": {
+    "Arkhe": 0,
+    "Skills": [
+      {
+        "GroupId": 14731,
+        "Proud": {
+          "Descriptions": [
+            "DAN da 1º colpo|{param1:F1P}",
+            "DAN da 2º colpo|{param2:F1P}",
+            "DAN da 3º colpo|{param3:F1P}×2",
+            "DAN da 4º colpo|{param4:F1P}",
+            "DAN da ATT caricato ciclici|{param5:F1P}",
+            "DAN da ATT caricato finali|{param6:P}",
+            "Costo vigore ATT caricato|{param7:F1}/s",
+            "#Durata max|{param8:F1}{NON_BREAK_SPACE}s",
+            "DAN da ATT in picchiata|{param9:F1P}",
+            "DAN da ATT in picchiata basso/alto|{param10:P}/{param11:P}"
+          ],
+          "Parameters": [
+            {
+              "Id": 1473101,
+              "Level": 1,
+              "Parameters": [
+                0.635007,
+                0.580896,
+                0.378817,
+                0.928293,
+                0.62522,
+                1.1309,
+                40,
+                5,
+                0.745878,
+                1.49144,
+                1.862889
+              ]
+            },
+            {
+              "Id": 1473102,
+              "Level": 2,
+              "Parameters": [
+                0.686693,
+                0.628178,
+                0.409651,
+                1.003851,
+                0.67611,
+                1.22295,
+                40,
+                5,
+                0.806589,
+                1.612836,
+                2.01452
+              ]
+            },
+            {
+              "Id": 1473103,
+              "Level": 3,
+              "Parameters": [
+                0.73838,
+                0.67546,
+                0.440485,
+                1.07941,
+                0.727,
+                1.315,
+                40,
+                5,
+                0.8673,
+                1.734233,
+                2.16615
+              ]
+            },
+            {
+              "Id": 1473104,
+              "Level": 4,
+              "Parameters": [
+                0.812218,
+                0.743006,
+                0.484534,
+                1.187351,
+                0.7997,
+                1.4465,
+                40,
+                5,
+                0.95403,
+                1.907656,
+                2.382765
+              ]
+            },
+            {
+              "Id": 1473105,
+              "Level": 5,
+              "Parameters": [
+                0.863905,
+                0.790288,
+                0.515367,
+                1.26291,
+                0.85059,
+                1.53855,
+                40,
+                5,
+                1.014741,
+                2.029052,
+                2.534396
+              ]
+            },
+            {
+              "Id": 1473106,
+              "Level": 6,
+              "Parameters": [
+                0.922975,
+                0.844325,
+                0.550606,
+                1.349263,
+                0.90875,
+                1.64375,
+                40,
+                5,
+                1.084125,
+                2.167791,
+                2.707688
+              ]
+            },
+            {
+              "Id": 1473107,
+              "Level": 7,
+              "Parameters": [
+                1.004197,
+                0.918626,
+                0.59906,
+                1.467998,
+                0.98872,
+                1.7884,
+                40,
+                5,
+                1.179528,
+                2.358556,
+                2.945964
+              ]
+            },
+            {
+              "Id": 1473108,
+              "Level": 8,
+              "Parameters": [
+                1.085419,
+                0.992926,
+                0.647513,
+                1.586733,
+                1.06869,
+                1.93305,
+                40,
+                5,
+                1.274931,
+                2.549322,
+                3.184241
+              ]
+            },
+            {
+              "Id": 1473109,
+              "Level": 9,
+              "Parameters": [
+                1.16664,
+                1.067227,
+                0.695966,
+                1.705468,
+                1.14866,
+                2.0777,
+                40,
+                5,
+                1.370334,
+                2.740087,
+                3.422517
+              ]
+            },
+            {
+              "Id": 1473110,
+              "Level": 10,
+              "Parameters": [
+                1.255246,
+                1.148282,
+                0.748825,
+                1.834997,
+                1.2359,
+                2.2355,
+                40,
+                5,
+                1.47441,
+                2.948195,
+                3.682455
+              ]
+            },
+            {
+              "Id": 1473111,
+              "Level": 11,
+              "Parameters": [
+                1.343852,
+                1.229337,
+                0.801683,
+                1.964526,
+                1.32314,
+                2.3933,
+                40,
+                5,
+                1.578486,
+                3.156303,
+                3.942393
+              ]
+            },
+            {
+              "Id": 1473112,
+              "Level": 12,
+              "Parameters": [
+                1.432457,
+                1.310392,
+                0.854541,
+                2.094055,
+                1.41038,
+                2.5511,
+                40,
+                5,
+                1.682562,
+                3.364411,
+                4.202331
+              ]
+            },
+            {
+              "Id": 1473113,
+              "Level": 13,
+              "Parameters": [
+                1.521063,
+                1.391448,
+                0.907399,
+                2.223585,
+                1.49762,
+                2.7089,
+                40,
+                5,
+                1.786638,
+                3.572519,
+                4.462269
+              ]
+            },
+            {
+              "Id": 1473114,
+              "Level": 14,
+              "Parameters": [
+                1.609668,
+                1.472503,
+                0.960257,
+                2.353114,
+                1.58486,
+                2.8667,
+                40,
+                5,
+                1.890714,
+                3.780627,
+                4.722207
+              ]
+            },
+            {
+              "Id": 1473115,
+              "Level": 15,
+              "Parameters": [
+                1.698274,
+                1.553558,
+                1.013116,
+                2.482643,
+                1.6721,
+                3.0245,
+                40,
+                5,
+                1.99479,
+                3.988735,
+                4.982145
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 11471,
+        "Name": "Canone di pulizia",
+        "Description": "<color=#FFD780FF>Attacco normale</color>\nSferra fino a 4 colpi consecutivi.\n\n<color=#FFD780FF>Attacco caricato</color>\nConsuma vigore nel tempo per sferrare fendenti continui.\nAl termine della sequenza, sferra un fendente più potente.\n\n<color=#FFD780FF>Attacco in picchiata</color>\nAttacca scagliandosi contro il suolo da mezz'aria, infliggendo DAN agli avversari lungo la traiettoria e DAN ad area all'impatto.",
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_04",
+        "CdTime": 0
+      },
+      {
+        "GroupId": 14732,
+        "Proud": {
+          "Descriptions": [
+            "DAN da abilità|{param1:F1P}",
+            "DAN da Astroconduzione Volontà protettrice|{param2:F1P}",
+            "DAN da Astroconduzione Volontà annientatrice|{param3:F1P}",
+            "DAN da attacco coordinato Ancora tempestosa|{param4:F1P}",
+            "Assorbimento DAN scudo|{param5:F1P} ATT+{param6:F1}",
+            "DAN da Electro da 1º colpo attacco normale Ancora tempestosa|{param7:F1P}",
+            "DAN da Electro da 2º colpo attacco normale Ancora tempestosa|{param8:F1P}",
+            "DAN da Electro da 3º colpo attacco normale Ancora tempestosa|{param9:F1P}×2",
+            "DAN da Electro da 4º colpo attacco normale Ancora tempestosa|{param10:F1P}",
+            "#Durata Ancora tempestosa|{param11:F1}{NON_BREAK_SPACE}s",
+            "#TdR Volontà protettrice|{param12:F1}{NON_BREAK_SPACE}s",
+            "#TdR abilità|{param13:F1}{NON_BREAK_SPACE}s"
+          ],
+          "Parameters": [
+            {
+              "Id": 1473201,
+              "Level": 1,
+              "Parameters": [
+                0.42752,
+                0.6784,
+                0.79808,
+                0.3808,
+                2.33472,
+                1463.7135,
+                0.73672,
+                0.673944,
+                0.439492,
+                1.076984,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473202,
+              "Level": 2,
+              "Parameters": [
+                0.459584,
+                0.72928,
+                0.857936,
+                0.40936,
+                2.509824,
+                1610.1051,
+                0.791974,
+                0.72449,
+                0.472454,
+                1.157758,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473203,
+              "Level": 3,
+              "Parameters": [
+                0.491648,
+                0.78016,
+                0.917792,
+                0.43792,
+                2.684928,
+                1768.6962,
+                0.847228,
+                0.775036,
+                0.505416,
+                1.238532,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473204,
+              "Level": 4,
+              "Parameters": [
+                0.5344,
+                0.848,
+                0.9976,
+                0.476,
+                2.9184,
+                1939.4865,
+                0.9209,
+                0.84243,
+                0.549365,
+                1.34623,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473205,
+              "Level": 5,
+              "Parameters": [
+                0.566464,
+                0.89888,
+                1.057456,
+                0.50456,
+                3.093504,
+                2122.476,
+                0.976154,
+                0.892976,
+                0.582327,
+                1.427004,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473206,
+              "Level": 6,
+              "Parameters": [
+                0.598528,
+                0.94976,
+                1.117312,
+                0.53312,
+                3.268608,
+                2317.665,
+                1.031408,
+                0.943522,
+                0.615289,
+                1.507778,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473207,
+              "Level": 7,
+              "Parameters": [
+                0.64128,
+                1.0176,
+                1.19712,
+                0.5712,
+                3.50208,
+                2525.0532,
+                1.10508,
+                1.010916,
+                0.659238,
+                1.615476,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473208,
+              "Level": 8,
+              "Parameters": [
+                0.684032,
+                1.08544,
+                1.276928,
+                0.60928,
+                3.735552,
+                2744.6406,
+                1.178752,
+                1.07831,
+                0.703187,
+                1.723174,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473209,
+              "Level": 9,
+              "Parameters": [
+                0.726784,
+                1.15328,
+                1.356736,
+                0.64736,
+                3.969024,
+                2976.4275,
+                1.252424,
+                1.145705,
+                0.747136,
+                1.830873,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473210,
+              "Level": 10,
+              "Parameters": [
+                0.769536,
+                1.22112,
+                1.436544,
+                0.68544,
+                4.202496,
+                3220.4138,
+                1.326096,
+                1.213099,
+                0.791086,
+                1.938571,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473211,
+              "Level": 11,
+              "Parameters": [
+                0.812288,
+                1.28896,
+                1.516352,
+                0.72352,
+                4.435968,
+                3476.599,
+                1.399768,
+                1.280494,
+                0.835035,
+                2.04627,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473212,
+              "Level": 12,
+              "Parameters": [
+                0.85504,
+                1.3568,
+                1.59616,
+                0.7616,
+                4.66944,
+                3744.984,
+                1.47344,
+                1.347888,
+                0.878984,
+                2.153968,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473213,
+              "Level": 13,
+              "Parameters": [
+                0.90848,
+                1.4416,
+                1.69592,
+                0.8092,
+                4.96128,
+                4025.568,
+                1.56553,
+                1.432131,
+                0.93392,
+                2.288591,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473214,
+              "Level": 14,
+              "Parameters": [
+                0.96192,
+                1.5264,
+                1.79568,
+                0.8568,
+                5.25312,
+                4318.3516,
+                1.65762,
+                1.516374,
+                0.988857,
+                2.423214,
+                25,
+                16,
+                18
+              ]
+            },
+            {
+              "Id": 1473215,
+              "Level": 15,
+              "Parameters": [
+                1.01536,
+                1.6112,
+                1.89544,
+                0.9044,
+                5.54496,
+                4623.334,
+                1.74971,
+                1.600617,
+                1.043794,
+                2.557837,
+                25,
+                16,
+                18
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 11472,
+        "Name": "Ancora purificatrice",
+        "Description": "#Brandisce la catena e l'ancora per infliggere <color=#FFACFFFF>DAN da Electro ad area</color> agli avversari nelle vicinanze ed evoca un'<color=#FFD780FF>Ancora tempestosa</color>, uno strumento essenziale per qualsiasi cameriera.\nL'<color=#FFD780FF>Ancora tempestosa</color> segue il personaggio attivo e lo aiuta in diversi modi, a seconda della presenza o meno in campo di Danica.\n· Se Danica è <color=#FFD780FF>fuori campo</color>, l'<color=#FFD780FF>Ancora tempestosa</color> esegue un attacco coordinato che infligge <color=#FFACFFFF>DAN da Electro ad area</color> quando gli attacchi di <color=#FFACFFFF>Electro</color> o di <color=#99FFFFFF>Cryo</color> del personaggio attivo colpiscono un avversario. Quest'effetto può attivarsi una volta ogni 1,5{NON_BREAK_SPACE}s.\n· Se Danica è <color=#FFD780FF>in campo</color>, usa l'<color=#FFD780FF>Ancora tempestosa</color> per i suoi attacchi normali, infliggendo <color=#FFACFFFF>DAN da Electro</color> non influenzabili da altre infusioni elementali, e non può effettuare attacchi caricati o in picchiata.\n\nInoltre, mentre l'<color=#FFD780FF>Ancora tempestosa</color> è presente, Danica può accumulare la risorsa speciale {LINK#N11470001}<color=#FFD780FF>Volontà purificatrice</color>{/LINK}. Danica ottiene questa risorsa quando un altro membro attivo nel tuo gruppo colpisce un avversario con un attacco di <color=#FFACFFFF>Electro</color> o <color=#99FFFFFF>di Cryo</color> o quando lei stessa colpisce un avversario con i suoi attacchi normali usando l'<color=#FFD780FF>Ancora tempestosa</color>.\nUna volta raggiunto il limite massimo, Danica consuma tutta la sua <color=#FFD780FF>Volontà purificatrice</color> per usare un'abilità elementale speciale che cambia a seconda della sua presenza o meno in campo.\n· Se Danica è <color=#FFD780FF>fuori campo</color>, passare a lei scatena l'abilità elementale speciale {LINK#N11470002}<color=#FFD780FF>Volontà protettrice</color>{/LINK}, che le consente di creare un'Egida reale ed entrare nella modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Guardia reale</color>{/LINK}.\n· Se Danica è <color=#FFD780FF>in campo</color>, Danica può usare la sua abilità elementale {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK} ed entrare nella modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Epuratrice</color>{/LINK}.\n\nUtilizzando nuovamente la sua abilità elementale, la durata dell'<color=#FFD780FF>Ancora tempestosa</color> di Danica non si ripristina.",
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Danica_01",
+        "CdTime": 18
+      }
+    ],
+    "EnergySkill": {
+      "GroupId": 14739,
+      "Proud": {
+        "Descriptions": [
+          "#DAN da Electro/Astroconduzione 1º{NON_BREAK_SPACE}colpo|{param1:F1P}/{param2:F1P}",
+          "#DAN da Electro 2º/3º/4º{NON_BREAK_SPACE}colpo|{param3:F1P}",
+          "#DAN da Electro/Astroconduzione 5º{NON_BREAK_SPACE}colpo|{param4:F1P}/{param5:F1P}",
+          "Tasso bonus ATT|{param6:F1P}",
+          "Bonus ATT max|{param7:F1}",
+          "Aumento DAN da Volontà annientatrice|{param8:F1P}",
+          "#Durata potenziamento|{param9:F1}{NON_BREAK_SPACE}s",
+          "#TdR|{param10:F1}{NON_BREAK_SPACE}s",
+          "Costo energia|{param11:I}"
+        ],
+        "Parameters": [
+          {
+            "Id": 1473901,
+            "Level": 1,
+            "Parameters": [
+              0.74784,
+              0.44216,
+              0.11808,
+              0.86592,
+              0.66296,
+              0.055,
+              220,
+              0.3904,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473902,
+            "Level": 2,
+            "Parameters": [
+              0.803928,
+              0.475322,
+              0.126936,
+              0.930864,
+              0.712682,
+              0.06,
+              240,
+              0.41968,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473903,
+            "Level": 3,
+            "Parameters": [
+              0.860016,
+              0.508484,
+              0.135792,
+              0.995808,
+              0.762404,
+              0.065,
+              260,
+              0.44896,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473904,
+            "Level": 4,
+            "Parameters": [
+              0.9348,
+              0.5527,
+              0.1476,
+              1.0824,
+              0.8287,
+              0.07,
+              280,
+              0.488,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473905,
+            "Level": 5,
+            "Parameters": [
+              0.990888,
+              0.585862,
+              0.156456,
+              1.147344,
+              0.878422,
+              0.075,
+              300,
+              0.51728,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473906,
+            "Level": 6,
+            "Parameters": [
+              1.046976,
+              0.619024,
+              0.165312,
+              1.212288,
+              0.928144,
+              0.08,
+              320,
+              0.54656,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473907,
+            "Level": 7,
+            "Parameters": [
+              1.12176,
+              0.66324,
+              0.17712,
+              1.29888,
+              0.99444,
+              0.085,
+              340,
+              0.5856,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473908,
+            "Level": 8,
+            "Parameters": [
+              1.196544,
+              0.707456,
+              0.188928,
+              1.385472,
+              1.060736,
+              0.09,
+              360,
+              0.62464,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473909,
+            "Level": 9,
+            "Parameters": [
+              1.271328,
+              0.751672,
+              0.200736,
+              1.472064,
+              1.127032,
+              0.095,
+              380,
+              0.66368,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473910,
+            "Level": 10,
+            "Parameters": [
+              1.346112,
+              0.795888,
+              0.212544,
+              1.558656,
+              1.193328,
+              0.1,
+              400,
+              0.70272,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473911,
+            "Level": 11,
+            "Parameters": [
+              1.420896,
+              0.840104,
+              0.224352,
+              1.645248,
+              1.259624,
+              0.106,
+              424,
+              0.74176,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473912,
+            "Level": 12,
+            "Parameters": [
+              1.49568,
+              0.88432,
+              0.23616,
+              1.73184,
+              1.32592,
+              0.112,
+              448,
+              0.7808,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473913,
+            "Level": 13,
+            "Parameters": [
+              1.58916,
+              0.93959,
+              0.25092,
+              1.84008,
+              1.40879,
+              0.118,
+              472,
+              0.8296,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473914,
+            "Level": 14,
+            "Parameters": [
+              1.68264,
+              0.99486,
+              0.26568,
+              1.94832,
+              1.49166,
+              0.124,
+              496,
+              0.8784,
+              20,
+              18,
+              60
+            ]
+          },
+          {
+            "Id": 1473915,
+            "Level": 15,
+            "Parameters": [
+              1.77612,
+              1.05013,
+              0.28044,
+              2.05656,
+              1.57453,
+              0.13,
+              520,
+              0.9272,
+              20,
+              18,
+              60
+            ]
+          }
+        ],
+        "Display": 0
+      },
+      "Id": 11475,
+      "Name": "Rito che purifica il mondo",
+      "Description": "#Prende il comando del campo di battaglia, come si confà a una fedele servitrice della Tsaritsa, scatenando 5 attacchi consecutivi che infliggono ciascuno <color=#FFACFFFF>DAN da Electro ad area</color>.\n\nNello stato di <color=#FFD780FF>Splendore: Astroconduzione</color>, il primo e il quinto attacco infliggono <color=#FFACFFFF>DAN da Electro ad area</color> aggiuntivi, considerati DAN da reazione di Astroconduzione. Per 20{NON_BREAK_SPACE}s dopo aver usato il suo Tripudio elementale, Danica ottiene anche potenziamenti aggiuntivi mentre si trova in una delle sue {LINK#N11470004}<color=#FFD780FF>Modalità Cameriera</color>{/LINK}.\n· Se Danica è in modalità <color=#FFD780FF>Cameriera: Guardia reale</color>, aumenta l'ATT di tutti i membri del gruppo in base al suo ATT.\n· Se Danica è in modalità <color=#FFD780FF>Cameriera: Epuratrice</color>, porta la {LINK#N11470001}<color=#FFD780FF>Volontà purificatrice</color>{/LINK} al massimo e aumenta i DAN inflitti dall'abilità elementale speciale {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK}.\nI potenziamenti corrispondenti vengono rimossi quando Danica esce dalle suddette <color=#FFD780FF>modalità Cameriera</color>.",
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Danica_01",
+      "CdTime": 18
+    },
+    "Inherents": [
+      {
+        "GroupId": 14721,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472101,
+              "Level": 1,
+              "Parameters": [
+                0.15,
+                0.15,
+                0.3
+              ]
+            }
+          ],
+          "Display": 1
+        },
+        "Id": 1472101,
+        "Name": "Inno delle onde antiche",
+        "Description": "L'<color=#FFD780FF>Ancora tempestosa</color> riduce di un 15% anche la <color=#FFACFFFF>RES a Electro</color> degli avversari vicini.\nNello stato di <color=#FFD780FF>Splendore: Astroconduzione</color>, gli <color=#FFD780FF>avversari</color> vicini all'<color=#FFD780FF>Ancora tempestosa</color> subiscono un'ulteriore riduzione delle RES a <color=#FFACFFFF>Electro</color> e a <color=#99FFFFFF>Cryo</color> pari rispettivamente a un 15% e a un 30%.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_05"
+      },
+      {
+        "GroupId": 14722,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472201,
+              "Level": 1,
+              "Parameters": [
+                0.2
+              ]
+            }
+          ],
+          "Display": 1
+        },
+        "Id": 1472201,
+        "Name": "Giorno di pulizia",
+        "Description": "Dopo aver usato {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK}, la VEL d'ATT di Danica aumenta di un 20% e i suoi attacchi normali con l'<color=#FFD780FF>Ancora tempestosa</color> le conferiscono 25 punti aggiuntivi di {LINK#N11470001}<color=#FFD780FF>Volontà purificatrice</color>{/LINK} quando colpiscono un avversario. I suddetti effetti possono accumularsi fino a 3 volte.\nDopo aver usato {LINK#N11470002}<color=#FFD780FF>Volontà protettrice</color>{/LINK}, l'ATT di Danica aumenta di un 20%.\nOgnuno di questi effetti dura fino al termine della corrispondente {LINK#N11470004}<color=#FFD780FF>modalità Cameriera</color>{/LINK}.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_06"
+      },
+      {
+        "GroupId": 14723,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472301,
+              "Level": 1,
+              "Parameters": [
+                0.007,
+                0.14
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 1472301,
+        "Name": "Giubileo astrale: Negligenza vietata",
+        "Description": "Quando i membri del gruppo innescano una reazione di Superconduzione, questa si trasforma in Astroconduzione, e i DAN base da Astroconduzione dei membri del gruppo vengono aumentati in base all'ATT di Danica. Per ogni 100 di ATT di Danica, i suddetti DAN base aumentano di uno 0,7%, fino a un 14% massimo.\nInoltre, quando Danica si trova in un {LINK#N11330003}<color=#FFD780FF>Campo astropolare</color>{/LINK}, entra nello stato di <color=#FFD780FF>Splendore: Astroconduzione</color>.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_07"
+      },
+      {
+        "GroupId": 14725,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1472501,
+              "Level": 1,
+              "Parameters": [
+                0.1,
+                0.1
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 1472501,
+        "Name": "Imperterrita tra gelo e neve",
+        "Description": "I membri del tuo gruppo ottengono l'effetto Piè veloce negli ambienti con freddo estremo: la VEL di movimento aumenta di un 10%, mentre il consumo di vigore diminuisce di un 10%. Non ha effetto nei domini, nei Domini della conquista o nell'Abisso a spirale. Piè veloce non è cumulabile.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Danica_08"
+      }
+    ],
+    "Talents": [
+      {
+        "Id": 1471,
+        "Name": "Al servizio del Palazzo di ghiaccio",
+        "Description": "#Danica recupera 20 punti di energia elementale quando usa l'abilità elementale speciale {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK} o {LINK#N11470002}<color=#FFD780FF>Volontà protettrice</color>{/LINK}. Quest'effetto può attivarsi una volta ogni 14{NON_BREAK_SPACE}s.\nInoltre, usare il Tripudio elementale {LINK#S11475}<color=#FFD780FF>Rito che purifica il mondo</color>{/LINK} aumenta di un 120% i potenziamenti di {LINK#N11470004}<color=#FFD780FF>Cameriera: Epuratrice</color>{/LINK} e di un 100% quelli di {LINK#N11470004}<color=#FFD780FF>Cameriera: Guardia reale</color>{/LINK}.",
+        "Icon": "UI_Talent_S_Danica_01"
+      },
+      {
+        "Id": 1472,
+        "Name": "Quiete tra le sabbie roventi",
+        "Description": "#Danica può usare immediatamente la sua abilità elementale speciale {LINK#N11470002}<color=#FFD780FF>Volontà protettrice</color>{/LINK} quando entra in combattimento.\nDanica ottiene Editto di pulizia per 6{NON_BREAK_SPACE}s dopo aver usato la sua abilità elementale speciale in questo modo. Per tale durata, può tenere premuto l'attacco normale per usare l'abilità elementale speciale {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK}, infliggendo un 150% dei suoi DAN originali, e passare alla modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Epuratrice</color>{/LINK}. Editto di pulizia viene rimosso quando Danica lascia il campo.\nGli effetti sopracitati non possono innescarsi di nuovo mentre l'<color=#FFD780FF>Ancora tempestosa</color> è attiva.\n\nDanica fornisce 10 accumuli di <color=#FFD780FF>Inno celebrativo</color> a tutti i membri vicini del gruppo quando evoca l'<color=#FFD780FF>Ancora tempestosa</color>.\nI personaggi con quest'effetto consumano 1 accumulo di <color=#FFD780FF>Inno celebrativo</color> quando infliggono DAN da reazione di Astroconduzione, aumentando tali DAN di una quantità pari a un 80% dell'ATT di Danica.\nInoltre, Danica può consumare fino a 2 accumuli di <color=#FFD780FF>Inno celebrativo</color> quando infligge DAN da reazione di Astroconduzione nella sua modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Epuratrice</color>{/LINK}, aumentando i DAN di una quantità pari a un 500% del suo ATT.\nRipristinare la durata dell'<color=#FFD780FF>Ancora tempestosa</color> o usare l'abilità elementale speciale <color=#FFD780FF>Volontà annientatrice</color> tenendo premuto l'attacco normale ripristina il numero di accumuli di <color=#FFD780FF>Inno celebrativo</color> in possesso di tutti i membri vicini del gruppo.",
+        "Icon": "UI_Talent_S_Danica_02"
+      },
+      {
+        "Id": 1473,
+        "Name": "Ombra nella foresta di lame",
+        "Description": "Aumenta di 3 il livello di {LINK#S11475}<color=#FFD780FF>Rito che purifica il mondo</color>{/LINK}.\nIl livello di potenziamento massimo è 15.",
+        "Icon": "UI_Talent_U_Danica_02",
+        "ExtraLevel": {
+          "Index": 9,
+          "Level": 3
+        }
+      },
+      {
+        "Id": 1474,
+        "Name": "Egida nel freddo pungente",
+        "Description": "#L'energia elementale degli altri membri del gruppo vicini si ripristina di 3 quando il personaggio attivo protetto da Egida reale infligge DAN da reazione di Astroconduzione a un avversario. Quest'effetto può attivarsi una volta ogni 3,5{NON_BREAK_SPACE}s.\nDanica crea inoltre un'Egida reale quando entra nella modalità {LINK#N11470004}<color=#FFD780FF>Cameriera: Epuratrice</color>{/LINK}. L'Egida dura fino al termine di questa modalità o finché non lascia il campo.",
+        "Icon": "UI_Talent_S_Danica_03"
+      },
+      {
+        "Id": 1475,
+        "Name": "Mediazione nella discordia",
+        "Description": "Aumenta di 3 il livello di {LINK#S11472}<color=#FFD780FF>Ancora purificatrice</color>{/LINK}.\nIl livello di potenziamento massimo è 15.",
+        "Icon": "UI_Talent_U_Danica_01",
+        "ExtraLevel": {
+          "Index": 2,
+          "Level": 3
+        }
+      },
+      {
+        "Id": 1476,
+        "Name": "Stella che precede l'alba",
+        "Description": "I DAN da reazione di Astroconduzione dei membri vicini del gruppo vengono {LINK#N11190007}<color=#FFD780FF>innalzati</color>{/LINK} di un 15% quando è presente l'<color=#FFD780FF>Ancora tempestosa</color>.\nInoltre, le {LINK#N11470004}<color=#FFD780FF>modalità Cameriera</color>{/LINK} di Danica ottengono i seguenti potenziamenti.\n· <color=#FFD780FF>Cameriera: Guardia reale</color>: aumenta i DAN da reazione di Astroconduzione inflitti dal membro attivo del gruppo di un 10% per ogni 1.000 punti di ATT di Danica, fino a un 40% di aumento massimo.\n· <color=#FFD780FF>Cameriera: Epuratrice</color>: l'abilità elementale speciale di Danica {LINK#N11470003}<color=#FFD780FF>Volontà annientatrice</color>{/LINK} ottiene un 2,5% di tasso di CRIT e un 25% di DAN da CRIT per ogni 500 punti di ATT di Danica. Il valore massimo ottenibile è di un 10% per il tasso di CRIT e di un 100% per i DAN da CRIT.\nQuesti potenziamenti, specifici delle due modalità di Danica, durano finché le suddette <color=#FFD780FF>modalità</color> sono attive.",
+        "Icon": "UI_Talent_S_Danica_04"
+      }
+    ]
+  },
+  "FetterInfo": {
+    "Title": "Assistente ombra del Palazzo d'Inverno",
+    "Detail": "La Capocameriera del Palazzo Zapolyarny, diligente nei suoi doveri e formidabile in combattimento.",
+    "Association": 15,
+    "Native": "Palazzo Zapolyarny",
+    "BirthMonth": 4,
+    "BirthDay": 9,
+    "VisionBefore": "Electro",
+    "VisionOverrideLocked": "Cardine astrale",
+    "VisionOverrideUnlocked": "Visione",
+    "ConstellationBefore": "Orcinus Orca",
+    "CvChinese": "Jing Zhu",
+    "CvJapanese": "Yumi Hara",
+    "CvEnglish": "Natalie Van Sistine",
+    "CvKorean": "Yoo Bora",
+    "CookBonus": {
+      "OriginItemId": 132044,
+      "ItemId": 132062,
+      "InputList": [
+        100084,
+        110001,
+        100062,
+        110015
+      ]
+    },
+    "Fetters": [
+      {
+        "Title": "Presentazione",
+        "Context": "Sono Danica, Capocameriera del Palazzo Zapolyarny. Attendevo questo momento da tanto. Nel tempo che trascorreremo insieme, farò quanto Sua Maestà comanda e provvederò a ogni tua necessità. Se dovessi aver bisogno di qualcosa, non esitare a farmelo sapere."
+      },
+      {
+        "Title": "Dialogo: Polvere",
+        "Context": "Lasciare che la polvere si accumuli è il primo passo verso la pigrizia, e pulire richiede molto più che spolverare."
+      },
+      {
+        "Title": "Dialogo: Passare in secondo piano",
+        "Context": "Quanto più un servitore si avvicina al centro del potere, tanto più deve imparare a passare in secondo piano e a lasciare che siano le proprie azioni a parlare."
+      },
+      {
+        "Title": "Dialogo: Barzellette",
+        "Context": "Ahem, per favore, evita di raccontare barzellette nei momenti seri."
+      },
+      {
+        "Title": "Quando piove",
+        "Context": "Le strade sono scivolose. Procedi con cautela."
+      },
+      {
+        "Title": "Quando tuona",
+        "Context": "Una domestica con una formazione adeguata non perde la calma in caso di rumori forti, per quanto improvvisi possano essere."
+      },
+      {
+        "Title": "Quando nevica",
+        "Context": "Con una neve così alta, persino la verità finisce sepolta."
+      },
+      {
+        "Title": "Quando spunta il sole",
+        "Context": "Anche se il sole sembra caldo, non ti consiglio di stendere i panni all'aperto a Snezhnaya. Finirai solo per ritrovarti con dei blocchi di ghiaccio."
+      },
+      {
+        "Title": "Quando soffia il vento",
+        "Context": "Non preoccuparti, l'orlo della mia gonna è stato rinforzato e appesantito."
+      },
+      {
+        "Title": "Nel deserto",
+        "Context": "Il sentiero che sentivo davvero mio è iniziato in questo sconfinato mare di sabbia."
+      },
+      {
+        "Title": "Buongiorno",
+        "Context": "Ho completato la ventilazione mattutina. Fammi sapere se ci sono questioni che richiedono la mia attenzione."
+      },
+      {
+        "Title": "Buon pomeriggio",
+        "Context": "Il sole è già alto nel cielo. Gradisci una rinfrescante tazza di tè nero?"
+      },
+      {
+        "Title": "Buonasera",
+        "Context": "Molti preparativi di corte per il giorno seguente devono essere completati durante la notte. Mh? Sì, le faccende domestiche, naturalmente. Se ti riferisci alle mansioni che richiedono un certo livello di discrezione... non ho bisogno di aspettare il calare della notte per occuparmene. Posso svolgerle in qualsiasi momento della giornata."
+      },
+      {
+        "Title": "Buonanotte",
+        "Context": "Non ti tratterrò oltre. Buonanotte."
+      },
+      {
+        "Title": "A proposito di Danica: Istruzioni",
+        "Context": "Quando istruisco le cameriere apprendiste, dico sempre loro che la regola fondamentale per una cameriera alle prime armi è non agire mai di propria iniziativa. Una sollecitudine presuntuosa e l'entusiasmo portano spesso a comportamenti sconvenienti e a oltrepassare i propri limiti; idee apparentemente brillanti, per quanto benintenzionate, possono finire per sortire l'effetto opposto."
+      },
+      {
+        "Title": "A proposito di Danica: Ideale supremo",
+        "Context": "La massima aspirazione di una cameriera è diventare un pilastro invisibile su cui poggia ogni cosa. Nel compimento dei suoi doveri, dev'essere precisa come un orologio, silenziosa come un'ombra e composta come una statua, sostenendo senza proferire parola l'autorità di Sua Maestà con impenetrabile e incrollabile fermezza, pari a quella del suolo gelido di questa terra."
+      },
+      {
+        "Title": "A proposito di noi: Conversazioni",
+        "Context": "#Data la natura particolare dei miei incarichi, in molti cercano di conversare con me in modo informale per indagare sugli affari di corte. Naturalmente, pongo rapidamente fine a simili tentativi deliberati di sondare il terreno. Tu, invece, sei {F#un'}{M#un }ospite estremamente {F#discreta}{M#discreto}, e devo dire che le nostre conversazioni mi risultano alquanto piacevoli. Anzi, non mi dispiacerebbe proseguire ancora un po'."
+      },
+      {
+        "Title": "A proposito di noi: Rispetto",
+        "Context": "Perdonami per l'ostilità del nostro primo incontro. Come ho avuto modo di constatare più volte, la lotta per la sopravvivenza finisce sempre per rivelare la vera natura di una persona. Nel cuore dell'inverno, quando la legna nel focolare inizia a scarseggiare, alcuni scelgono di condividerla con gli altri, mentre altri preferiscono tenerla per sé. In questo non c'è né giusto né sbagliato. Nessuno di noi sa come diventerebbe in tempi disperati. Eppure, anche quando avresti potuto restare al sicuro accanto al focolare, hai scelto di sfidare la tormenta per il bene dei più deboli... Per questo hai tutto il mio rispetto. Anche se la Tsaritsa non me lo chiedesse, sarei ben lieta di stare al tuo fianco e affrontare qualsiasi tempesta ci attenda."
+      },
+      {
+        "Title": "A proposito del Cardine astrale",
+        "Context": "Una volta, Sua Maestà posò lo sguardo sul mio Cardine astrale e osservò che era come se un fulmine si celasse sotto la sua superficie immacolata. Come se fosse sepolto nella neve appena caduta, giacendo sopito nel silenzio, pronto a sprigionarsi da un momento all'altro e a illuminare persino le notti più lunghe e oscure."
+      },
+      {
+        "Title": "Qualcosa da condividere",
+        "Context": "Ogni volta che la mia mente si agita, eseguo una pulizia approfondita e, con meticolosa precisione, mi assicuro che ogni oggetto sia al suo posto, fino all'ultimo millimetro. In qualche modo, riesce sempre a tranquillizzarmi."
+      },
+      {
+        "Title": "Curiosità",
+        "Context": "Le Balene pinnagelata sono amichevoli nei confronti degli esseri umani, ma quando cacciano, la loro natura elegante e letale è tanto imponente da permettere loro di dominare l'intero oceano, da predatori apicali quali sono. Eh? La mia pettinatura ti ricorda una Balena pinnagelata? È davvero così simile? Uh..."
+      },
+      {
+        "Title": "A proposito della Tsaritsa",
+        "Context": "Accanto all'eterno splendore di Sua Maestà, la fugace vita di un mortale è insignificante quanto il bagliore tremolante e morente di una candela in una notte nevosa. Eppure, negli occhi di Sua Maestà si può scorgere la luce di ogni vita mortale, insieme alla sua devozione alle Fate e al solenne senso del dovere che nutre verso ogni lembo di questa fredda e pungente terra... Su questa tundra vasta e desolata, dove luce e calore scarseggiano, \"essere visti\" è già di per sé una forma d'amore."
+      },
+      {
+        "Title": "A proposito di Vesna: Dichiarazione obiettiva",
+        "Context": "È la Comandante della Druzhna. Ha un portamento distinto, una forza straordinaria e la sua lealtà verso Sua Maestà è indiscutibile. Rendo questa dichiarazione in qualità di servitrice di corte. È obiettiva e del tutto priva di pregiudizi personali."
+      },
+      {
+        "Title": "A proposito di Vesna: Opinione personale",
+        "Context": "Com'è noto, le Fate sono una specie longeva. Anche superati i cento anni, sono ancora considerate giovani. Se dovessi rapportare la sua età a quella umana, direi che le facoltà mentali e il comportamento di Vesna sono appena al livello di una bambina. Proprio come tale, le sue sciocchezze sono innocue e per lo più facili da ignorare. Tuttavia, se prova ancora a legarmi di nascosto i capelli alla gamba di uno sgabello mentre sono seduta, le taglio la coda di cavallo e ne faccio un piumino... Ahem, chiedo scusa. Questa è soltanto la mia opinione personale."
+      },
+      {
+        "Title": "A proposito del Condottiero",
+        "Context": "Da giovane pensavo che, se avessi avuto una vita senza fine, realizzare ogni mio desiderio sarebbe stata solo questione di tempo. Solo dopo aver scoperto il segreto del mio Maestro ho finalmente compreso il prezzo da pagare: dover affrontare da soli l'eterno tormento del tempo, mentre tutto ciò che conosci e ami ti viene strappato via... Devo a lui tutto il mio talento nel combattere, ma soprattutto è stato lui, in una gelida notte d'inverno, a insegnarmi come persino i mortali possano restare saldi nelle proprie convinzioni e come sopportare il peso della perdita. Finché continuerò a seguire le sue orme, la morte non potrà portarmelo via, perché lo custodisco nel cuore."
+      },
+      {
+        "Title": "A proposito del Gallo",
+        "Context": "Dopo i suoi brevi incontri con Sua Maestà a palazzo, porta spesso dei dolcetti da dare a Vesna. Una volta, mentre passavo di lì, Vesna mi fece una smorfia e mi chiamò \"sorellina\" con quel suo tono canzonatorio. Da allora, ogni volta che viene a trovarci, Lord Gallo ne porta una porzione anche per me. Oltre a essere il sindaco, si è dimostrato un anziano davvero gentile. Apprezzo il gesto, anche se Vesna finisce per mangiare la mia parte ogni volta. Mah, non che mi dispiaccia. Può tenersela."
+      },
+      {
+        "Title": "A proposito della Marionetta",
+        "Context": "Naturalmente, avrei ancora molte cose di cui parlare con Fagio. Purtroppo, Sandrone non le ha installato un modulo linguistico, quindi per ora comunichiamo soprattutto a cenni e gesti."
+      },
+      {
+        "Title": "A proposito di Mitya",
+        "Context": "Persino a Sumeru è difficile trovare ricercatori del suo calibro."
+      },
+      {
+        "Title": "A proposito di Valeriy",
+        "Context": "Dev'essere per questo che il maggiore Valeriy fa così fatica a rintracciarlo. Pff..."
+      },
+      {
+        "Title": "A proposito di Vodyanitsa",
+        "Context": "Considerato il temperamento della signorina Vodyanitsa, immagino che lei e Vesna andrebbero molto d'accordo. Posso solo sperare che non si alleino mai per combinare qualche pasticcio. Almeno non dentro il palazzo o davanti a Sua Maestà. Ci sono pasticci che preferirei non dover ripulire."
+      },
+      {
+        "Title": "A proposito di Dehya",
+        "Context": "Nel deserto tutti conoscono \"Chiomardente\". Come per la maggior parte dei mercenari, la nostra amicizia è iniziata incrociando le lame. È una persona schietta e ancora oggi ci scambiamo lettere. Tra noi non ci sono formalità né bisogno di soppesare le parole. Chiamarsi a vicenda \"fratello\" o \"sorella\" è il più alto segno di fiducia tra mercenari."
+      },
+      {
+        "Title": "A proposito di Émilie",
+        "Context": "Una volta fui coinvolta in un caso al Fleuve Cendre, a Fontaine, e la quantità di prove sulla scena era decisamente a mio sfavore. In qualità di responsabile delle pulizie forensi, la signorina Émilie si impegnò senza sosta. Scoprì nuove prove e, alla fine, riuscì a scagionarmi. Dopo quell'incidente avrei voluto farle un regalo per ringraziarla, ma lei rifiutò con gentilezza. Disse che stava solo facendo il suo lavoro e che, se avessi voluto ringraziarla, sarebbe bastato un semplice fiore. Fu così che iniziò la nostra amicizia: con un solo Giglio Lagoluce."
+      },
+      {
+        "Title": "Altro su Danica (1)",
+        "Context": "Danica Postelnitskaya, attuale Capocameriera del Palazzo Zapolyarny. Desideri sapere altro? Il dovere di una cameriera non consiste semplicemente nel servire il tè, ma anche nel rispondere a qualsiasi domanda possano avere i nostri ospiti. Purché non riguardino i segreti del palazzo, sarò felice di provvedere."
+      },
+      {
+        "Title": "Altro su Danica (2)",
+        "Context": "I legami della famiglia Postelnitskaya con Sua Maestà risalgono alla generazione di mia nonna. Da che ho memoria, mia nonna e mia madre mi raccontavano di continuo della benevolenza che Sua Maestà aveva dimostrato alla nostra famiglia. Mi insegnavano con meticolosa attenzione l'etichetta di corte, ricordandomi continuamente cosa ci si aspettava da me: diventare una cameriera degna di servire la Tsaritsa. Tuttavia, quand'ero giovane le loro aspettative così rigide finirono per risvegliare in me uno spirito ribelle. Mi sembrava che quel cammino fosse stato scelto al posto mio, così, per la prima volta in vita mia, smisi di fare come mi dicevano e mi interrogai sinceramente su ciò che volevo davvero."
+      },
+      {
+        "Title": "Altro su Danica (3)",
+        "Context": "Nei primi anni dell'adolescenza, i miei orizzonti erano limitati a ciò che riuscivo a vedere attraverso le finestre decorate del palazzo. Desideravo ardentemente uscire e scoprire com'era davvero il mondo oltre la tundra innevata di questa terra, ma la mia famiglia si opponeva con fermezza. Alla fine, fu una parola d'incoraggiamento di Sua Maestà a convincere la mia ostinata nonna a cedere. Mia madre, però, aveva altri piani. Mi iscrisse alla selezione della Druzhna, certa che bastassero pochi giorni di difficoltà per farmi tornare indietro in lacrime. Sembrava aver dimenticato che, prima di diventare una cameriera, anche lei aveva sfidato ogni obiezione ed era diventata un'avventuriera. Inutile dire che non solo superai la valutazione della Druzhna a pieni voti, ma divenni anche una discepola del Condottiero."
+      },
+      {
+        "Title": "Altro su Danica (4)",
+        "Context": "La vita di un'avventuriera consiste nello sfidare gli elementi e dormire all'aperto; ma mia madre voleva che crescessi in un ambiente stabile, così tornò a Snezhnaya da sola. Parlava raramente di mio padre, sembrava determinata a lasciarsi il suo nome alle spalle. Quando decisi di andare a Sumeru per diventare una mercenaria, non mi aiutò in alcun modo. Si limitò a dirmi dove avrei potuto trovare la banda di mercenari di mio padre. Riuscire ad arrivarci e guadagnarmi il diritto di restare... dipendeva tutto da me.\nForse mia madre non voleva ripensare a quegli anni di scontri tra lame e tempeste di sabbia, ma non aveva mai dubitato del valore di mio padre sul campo di battaglia. La mia vita a Snezhnaya era sicura e protetta, ma non avevo intenzione di abbandonare un rifugio per trovarne un altro. La banda di mercenari di mio padre era solo il punto di partenza del mio viaggio nel deserto. Ciò che mi ha davvero permesso di superare le tempeste è stata la forza che avevo forgiato dentro di me."
+      },
+      {
+        "Title": "Altro su Danica (5)",
+        "Context": "Nel corso dei miei otto anni da mercenaria, ho attraversato il deserto e le foreste pluviali di Sumeru, appreso della profezia apocalittica di Fontaine, sentito parlare dell'eterno sogno della divinità a Liyue e assistito ai mari di Inazuma sferzati dalle tempeste...\nLe persone cercano sempre di trovare una spiegazione ragionevole alle catastrofi, siano esse causate dall'uomo o meno, come se comprenderne la causa potesse aiutarle a prevenirle in futuro. Eppure, c'è sempre una cosa che viene trascurata: le regole di questo mondo hanno origine nei cieli stessi, e pertanto sfuggono per loro natura alla ragione. Ho sempre nutrito grande stima per Sua Maestà, ma il viaggio che ho intrapreso mi ha permesso di comprendere davvero il valore di ciò per cui combatte. Ecco perché ho scelto di tornare a Snezhnaya."
+      },
+      {
+        "Title": "Gli hobby di Danica",
+        "Context": "Durante la pesca sul ghiaccio, la prima cosa che fanno alcuni pescatori dopo aver rotto lo strato di gelo è versare un po' di Acquafuoco nel buco. Si dice che i pesci inizino ad abboccare solo dopo aver reso omaggio all'Archon di Hydro. Per quel che ho visto a Fontaine, credo che sarebbe meglio buttarci dentro qualche tortina."
+      },
+      {
+        "Title": "I guai di Danica",
+        "Context": "Viaggiando a Liyue ho imparato un'espressione particolare: \"combattere il veleno col veleno\". Forse significa che dovrei ascoltare più battute per aumentare la mia tolleranza? Conosci qualcuno a cui piaccia particolarmente raccontare barzellette? Vorrei mettere alla prova questa teoria."
+      },
+      {
+        "Title": "Cibo preferito",
+        "Context": "Sono affezionata a qualsiasi piatto preparato con cura, in grado di esaltare il vero sapore dei suoi ingredienti. Trasformare ingredienti perfettamente validi in un pessimo pasto è uno spreco di risorse che rasenta il crimine. Ecco perché il Manuale di economia domestica di corte delle Postelnitskaya contiene una raccolta così vasta di ricette. Mi rifiuto di lesinare anche su un solo piatto."
+      },
+      {
+        "Title": "Cibo meno amato",
+        "Context": "Non è tanto il cibo in sé, quanto la sua provenienza a meritare davvero attenzione. Per esperienza personale, sarei estremamente cauta con qualsiasi cibo che Vesna abbia toccato."
+      },
+      {
+        "Title": "Ricevere un regalo (1)",
+        "Context": "Ti dispiacerebbe se aggiungessi questa ricetta al \"Manuale di economia domestica di corte delle Postelnitskaya\"?"
+      },
+      {
+        "Title": "Ricevere un regalo (2)",
+        "Context": "Ci hai messo davvero tanto impegno. Si sente."
+      },
+      {
+        "Title": "Ricevere un regalo (3)",
+        "Context": "L'arte culinaria è una delle mansioni fondamentali di una cameriera. La prossima volta, faccio io."
+      },
+      {
+        "Title": "Compleanno",
+        "Context": "Buon compleanno. Ho pianificato il menù di oggi in base alle tue preferenze alimentari, quindi dovrebbe essere di tuo gradimento. Inoltre, ho notato che i tuoi abiti e quelli della tua compagna erano un po' umidi a causa della neve, così mi sono permessa di preparare degli indumenti da casa morbidi e comodi nello spogliatoio. Mi occuperò dei vostri abiti e li farò riportare domattina nella tua stanza degli ospiti, lavati e stirati. Quindi, per oggi, metti da parte le tue preoccupazioni e pensa solo a rilassarti.\nMh? Io? Ah, no, non devi preoccuparti. Passare una giornata tranquilla con te in questo modo è una rara occasione per rilassarmi anch'io."
+      },
+      {
+        "Title": "Pensieri sull'ascensione: Introduzione",
+        "Context": "Devo essere agile e sempre all'erta."
+      },
+      {
+        "Title": "Pensieri sull'ascensione: Crescendo",
+        "Context": "Devo avere una mano ferma e tempestiva, e restare incrollabile di fronte al cambiamento."
+      },
+      {
+        "Title": "Pensieri sull'ascensione: Culmine",
+        "Context": "Le candele devono consumarsi fino all'altezza giusta, le tende devono calare della misura esatta e ogni passo deve risuonare esattamente al momento opportuno... Nulla dev'essere fuori posto."
+      },
+      {
+        "Title": "Pensieri sull'ascensione: Conclusione",
+        "Context": "Ci sono limiti a ciò che può fare la sola abilità. Ma la convinzione può diventare l'ascia che spacca un iceberg in due. E ora che condividiamo quella convinzione, non dovrai affrontare senza aiuto le prove che ti attendono."
+      },
+      {
+        "Title": "Abilità elementale (1)",
+        "Context": "Fatti da parte."
+      },
+      {
+        "Title": "Abilità elementale (2)",
+        "Context": "In posizione."
+      },
+      {
+        "Title": "Abilità elementale (3)",
+        "Context": "Impeccabile."
+      },
+      {
+        "Title": "Abilità elementale (4)",
+        "Context": "È ora di mettere in ordine."
+      },
+      {
+        "Title": "Abilità elementale (5)",
+        "Context": "Fino all'ultimo granello di polvere."
+      },
+      {
+        "Title": "Abilità elementale (6)",
+        "Context": "Che bruttura."
+      },
+      {
+        "Title": "Tripudio elementale (1)",
+        "Context": "Il viaggio finisce qui."
+      },
+      {
+        "Title": "Tripudio elementale (2)",
+        "Context": "Mai più macchie su questa terra!"
+      },
+      {
+        "Title": "Tripudio elementale (3)",
+        "Context": "Per ordine di Sua Maestà, sparisci."
+      },
+      {
+        "Title": "Apertura baule (1)",
+        "Context": "Vuoi che lo conservi per te?"
+      },
+      {
+        "Title": "Apertura baule (2)",
+        "Context": "Oggetti di un tale rarità vanno riposti e mantenuti con cura."
+      },
+      {
+        "Title": "Apertura baule (3)",
+        "Context": "Un momento. Lasciamelo prima spolverare."
+      },
+      {
+        "Title": "PS bassi (1)",
+        "Context": "*tossisce*"
+      },
+      {
+        "Title": "PS bassi (2)",
+        "Context": "Non devo cadere."
+      },
+      {
+        "Title": "PS bassi (3)",
+        "Context": "C'è ancora del lavoro da fare."
+      },
+      {
+        "Title": "PS bassi alleato (1)",
+        "Context": "Lascia che sistemi questo pasticcio."
+      },
+      {
+        "Title": "PS bassi alleato (2)",
+        "Context": "Devi proprio riposarti. Insisto."
+      },
+      {
+        "Title": "Fuori combattimento (1)",
+        "Context": "Polvere alla polvere..."
+      },
+      {
+        "Title": "Fuori combattimento (2)",
+        "Context": "Maestà..."
+      },
+      {
+        "Title": "Fuori combattimento (3)",
+        "Context": "E così... l'ancora... affonda..."
+      },
+      {
+        "Title": "Danni da colpo leggero (1)",
+        "Context": "Che sudiciume."
+      },
+      {
+        "Title": "Danni da colpo leggero (2)",
+        "Context": "Mmh?"
+      },
+      {
+        "Title": "Danni da colpo pesante (1)",
+        "Context": "Uno sforzo passabile."
+      },
+      {
+        "Title": "Danni da colpo pesante (2)",
+        "Context": "Davvero indecoroso."
+      },
+      {
+        "Title": "Unione al gruppo (1)",
+        "Context": "Che pasticcio c'è da sistemare?"
+      },
+      {
+        "Title": "Unione al gruppo (2)",
+        "Context": "Pronta a servire."
+      },
+      {
+        "Title": "Unione al gruppo (3)",
+        "Context": "I tuoi ordini?"
+      }
+    ],
+    "FetterStories": [
+      {
+        "Title": "Informazioni sul personaggio",
+        "Context": "Ogni giovane cameriera che giunge a corte per prestarvi servizio ammira Danica, ma nessuna riesce a immaginare di poter mai essere alla sua altezza.\nLa Capocameriera sembra riuscire a fare tutto senza il minimo sforzo. Sa gestire oltre un centinaio di incombenze in tutto il palazzo, conosce nei minimi dettagli le abitudini di ogni ospite straniero e affronta anche le situazioni più complicate con grazia e compostezza. La sua impeccabile professionalità e la sua affidabilità le hanno fatto guadagnare il rispetto incondizionato di chi presta servizio ai suoi ordini e la fiducia di Sua Maestà la Tsaritsa.\nEppure, durante certi incontri privati tra nobili e alti funzionari, spesso basta pronunciare il nome di Danica per far calare il gelo nella stanza.\nTra i nobili e i benestanti di Snezhnaya circola una strana storia: ogni volta che una violenta tormenta di neve si abbatte sulla nazione, alcuni \"problemi\" apparentemente intoccabili fanno una brutta fine. Potrebbe trattarsi di un proprietario terriero la cui avarizia non conosce limiti o di un boss del contrabbando che si reputa fin troppo importante. Chiunque essi siano, la mattina dopo, quando la tempesta si è placata, si ritrovano in qualche modo a terra, disonorati e in rovina.\nDanica, dal canto suo, non ha mai confermato né smentito nulla di tutto ciò.\nIn quanto migliore \"addetta alle pulizie\" del Palazzo Zapolyarny, Danica sa fin troppo bene che più sono ampie le sale, maggiori sono gli angoli che la luce non riesce mai a raggiungere. In quei luoghi oscuri, la sporcizia è destinata ad accumularsi e a marcire. Il suo compito è eliminarla prima che si propaghi, senza lasciare traccia."
+      },
+      {
+        "Title": "Storia del personaggio (1)",
+        "Context": "Di mattina, le applique erano ancora accese. Una giovane cameriera, in punta di piedi nel lungo corridoio, era intenta a lucidare un candeliere. Ripassava mentalmente le istruzioni della Capocameriera, decisa a non trascurare nemmeno un punto. Prima che si accorgesse della presenza di qualcuno alle sue spalle, una mano guantata si protese oltre la sua spalla. La ragazza sobbalzò e il panno le scivolò dalle dita.\n\"Lascia tre dita di distanza tra il candeliere e il bordo esterno della mensola\", disse sottovoce Danica, spostando il candeliere di un mezzo dito verso sinistra. Con l'altra mano, afferrò il panno che stava cadendo e lo depose delicatamente nel palmo della giovane cameriera.\nLa ragazza arrossì e s'inchinò profondamente. Solo dopo che Danica fu scomparsa dietro una colonna, nel corridoio si levarono dei sussurri.\n\"Hai visto? La Capocameriera ha dei riflessi fulminei!\"\n\"E questo non è niente! Una volta, a un banchetto, un ospite aveva bevuto un po' troppo e aveva lanciato un calice, ma lei l'ha preso al volo col vassoio. Non ne è caduta nemmeno una goccia!\"\n\"E, e riesce a capire chi sta arrivando lungo il corridoio solo dal rumore dei suoi passi. Ah... È davvero straordinaria...\"\n\"Non starai esagerando un po'...? Ehi, perché stai arrossendo così?\"\n...\nIn una sala laterale del palazzo, diversi dignitari conversavano seduti, in attesa di un'udienza con Sua Maestà. Danica entrò con un vassoio d'argento e posò una tazza di porcellana finissima accanto a ciascun ospite, uno dopo l'altro. Un rappresentante dei mercanti, leggermente corpulento, prese la sua tazza e il suo volto s'illuminò. Era tè nero con due fette di limone sotto sale, proprio come lo prendeva sempre. Aspettò una pausa nella conversazione accanto a lui e poi, a bassa voce, disse:\n\"Ho sentito dire che Sua Maestà ha in corso un progetto con i Kristall di Kresnik. Laggiù nella miniera fa molto freddo, chissà quanti ne vanno sprecati in condizioni simili.\"\nIl rappresentante dei mercanti si guardò intorno. Vedendo che nessuno prestava attenzione, prese la forchettina da dessert e spinse delicatamente alcune bacche verso il bordo del piatto più vicino a Danica.\n\"Allora, se le cifre tornassero proprio come si deve, come con queste bacche qui...\" Picchiettò il piccolo gruppetto con la punta della forchettina e tossì due volte, in modo eloquente. \"Ahem, ahem. Sua Maestà non sarebbe l'unica a esserne entusiasta. Saremmo molto riconoscenti a chiunque provvedesse a far sì che accada.\"\nL'espressione di Danica rimase impassibile. Sollevò il pentolino d'argento e versò un altro centimetro d'acqua bollente nel suo tè ancora a metà. Il beccuccio urtò il bordo con un tintinnio secco e gelido.\n\"Quella tosse dev'essere dovuta al freddo, signore. Avrei dovuto assicurarmi che fosse abbastanza al caldo.\" Danica osservò le fette di limone ondeggiare nella sua tazza, con voce ferma. \"Apriamo le finestre ogni giorno per cambiare aria, per evitare che qualcosa inizi a puzzare di 'marcio'. L'aria fredda fa male ai polmoni. Faccia attenzione a ciò che dice, signore. Anche il tè freddo fa male allo stomaco. Finisca il suo, per favore, finché è ancora caldo.\"\nIl sudore imperlò la fronte del rappresentante. Ritirò la mano dalla forchettina da dessert con cui stava giocherellando, poi sollevò la tazza da tè e la vuotò in un solo sorso.\n...\nA tarda notte, il fuoco crepitava sommessamente nelle camere della Tsaritsa. Mentre esaminava i documenti ufficiali sulla scrivania, si fermò con la penna sospesa sopra il foglio, prese una lettera riservata e la porse alla figura accanto a lei.\n\"Danechka.\"\n\"Sì, Maestà.\"\n\"Lascio tutto nelle tue mani.\" La Tsaritsa parlò senza alzare lo sguardo, mentre la sua penna continuava a scorrere sulla pagina.\n\"Ricevuto.\" Danica passò in rassegna la lettera. \"Conto di farle rapporto entro due giorni.\"\n\"La tempesta non dà tregua. Fa' attenzione durante il viaggio.\" Questa volta, la Tsaritsa si fermò e incrociò lo sguardo di Danica.\n\"Grazie per la sua premura, Maestà.\"\n...\nDanica uscì dalla camera da letto della Tsaritsa e si avviò lungo il corridoio, con una lieve ruga tra le sopracciglia. Prima di ogni missione, ripassava mentalmente ogni passaggio per assicurarsi di non aver lasciato nulla al caso. Quella volta, però, sembrava esserci un rischio al di fuori del suo controllo...\nProprio in quel momento, un volto con un ghigno stampato si premette contro il vetro della finestra dall'esterno. Era Vesna che penzolava a testa in giù dal davanzale, mentre i suoi riccioli dorati svolazzavano nel vento gelido. Fece guizzare le sopracciglia verso Danica e le raccontò una battuta che aveva sentito chissà dove, con le parole attutite dal vetro.\nDanica sentì tirare le guance. La mano sinistra le volò alle labbra. Chinò il capo, tossì piano due volte, poi allungò la mano all'indietro e richiuse le tende di velluto dal notevole peso.\n...\nE quella fu una giornata del tutto normale nella vita della Capocameriera."
+      },
+      {
+        "Title": "Storia del personaggio (2)",
+        "Context": "A Snezhnograd, il nome Postelnitskaya evoca una famiglia le cui figlie hanno servito come cameriere di palazzo per tre generazioni. Si narra che le bambine inizino a imparare l'etichetta di corte non appena riescono a camminare e che, per tutta la vita, nulla le renda più orgogliose che servire la Tsaritsa.\nTutto questo è vero. La storia di come ogni generazione abbia seguito le orme di quella precedente, tuttavia, è più complessa.\nLa giovane Danica aveva perso il conto delle volte in cui aveva sentito sua nonna Pulkheria raccontare quella storia.\n\"A quei tempi c'era qualcosa di strano nel freddo. L'intera campagna si era ghiacciata, e persino il ghiaccio in mare aperto non si scioglieva mai...\"\n\"So come continua! 'Se Sua Maestà non avesse mandato i suoi soldati a scacciare i Volkodlak che volevano il nostro grano, e poi non avesse aperto i suoi granai per sfamarci, come avrebbe fatto la povera gente come noi a superare quegli inverni?'\" Sporgendosi sul bordo del tavolo, Danica concluse il racconto imitando la voce della nonna. \"Nonna, me l'hai raccontata così tante volte!\"\n\"È la verità, Danica. Io ho avuto l'opportunità di diventare Capocameriera, e tua madre si sta preparando per l'esame che le permetterà di prendere il mio posto. Anche tu hai avuto il privilegio di vivere a palazzo e imparare le usanze di corte. Non dobbiamo mai dimenticare quanto la nostra famiglia debba a Sua Maestà.\"\nVirineya entrò nella sala delle cameriere portando un cumulo di tovaglioli appena stirati. \"Mamma, stai raccontando di nuovo storie a Danica? Non sa nemmeno piegare i tovaglioli come si deve come noi.\"\nPosò i tovaglioli sul tavolo e abbassò lo sguardo. Sua figlia si stava strofinando gli occhi e sbadigliava. La voce di Virineya si fece più dolce. \"D'accordo, va' a fare un pisolino. La nonna e io abbiamo ancora molto da fare.\"\nLa madre la sollevò e la adagiò nel suo lettino. Danica chiuse obbediente gli occhi, sebbene le ciglia continuassero a tremolare leggermente.\nVirineya le rimboccò le coperte, indugiò per un momento sulla soglia, poi richiuse piano la porta. Danica rimase in ascolto finché i passi di sua madre non svanirono. Contò in silenzio fino a venti, scostò le coperte e sgattaiolò nel cortile interno.\nIl corrimano era freddo e scivoloso. Danica lo scavalcò con una gamba e scivolò fino in fondo. I piedi toccarono il pavimento, ma perse l'equilibrio e atterrò sul tappeto col sedere, lanciando un gridolino. Il suono era ancora nell'aria quando udì il pesante calpestio di stivali in fondo al corridoio. Si affrettò a carponi dietro le tende di stoffa che arrivavano fino al pavimento e afferrò il tessuto, quasi senza osare respirare.\nUna figura alta oltrepassò il suo nascondiglio diretta al soggiorno, con il pesante mantello che sfiorava il pavimento. Danica notò che una maschera gli copriva completamente il volto.\nLa curiosità ebbe la meglio. Danica sgusciò da dietro le tende, sollevò il mento e raddrizzò la schiena. Con il visetto atteggiato a un'espressione severa, si mise a seguirlo a passo di marcia. Per ogni passo di lui, lei doveva farne tre.\nNon avevano fatto molta strada quando l'uomo si fermò. Parlò senza voltarsi.\n\"I tuoi passi sono troppo corti e fanno troppo rumore.\"\nDanica sbatté le palpebre. Poi, come se lui l'avesse sfidata, fece il passo più lungo che potesse fare e per poco non finì a fare la spaccata. Barcollò un paio di volte prima di ritrovare l'equilibrio, poi rialzò in fretta il mento.\n\"È lei il Messaggero incaricato di combattere le guerre, signore?\"\nL'uomo non rispose.\n\"Se dovesse allontanarsi molto per combattere, le verrebbe nostalgia di casa?\"\nIl viso mascherato ruotò appena, come se volesse guardarsi indietro. Danica si mise sull'attenti... ma lui proseguì senza voltarsi. Si stava ancora chiedendo se seguirlo o meno, quando qualcuno la afferrò per il retro del colletto.\nVirineya era pallida. Aprì la bocca per parlare, poi ingoiò le parole che stava per pronunciare. Prese Danica in braccio, si voltò e si affrettò a tornare nel salottino delle cameriere.\nLa porta non aveva fatto in tempo a chiudersi che Danica disse: \"Mamma, non ho fatto niente di male...\"\nVirineya fece sedere la figlia sul bordo del lettino, si massaggiò le tempie ed emise un sospiro pesante.\n\"All'ultima riunione di famiglia ti sei annoiata ascoltando i grandi parlare, e hai convinto Morozova a uscire di nascosto dalla finestra. E la volta precedente? Sei sgattaiolata da sola fino alla stazione, nella tormenta di neve, e hai preso un treno per il porto per guardare mentre scaricavano un rompighiaccio. Tua nonna e io ti abbiamo cercata per ore. E ora hai preso l'abitudine di andare in giro da sola per il palazzo... Tesoro, potresti farmi preoccupare un po' meno?\"\n\"La nonna dice che un giorno ti sei messa un cappotto e sei scappata di casa per fare l'avventuriera. Con te aveva più motivi di preoccuparsi di quanti tu ne abbia con me. Voglio vedere anch'io com'è il mondo là fuori...\"\n\"Piccola...\" Virineya inspirò bruscamente e pizzicò con delicatezza la guancia di Danica. \"Cosa credi ci sia da vedere là fuori? Pensi che fare l'avventuriera e scorrazzare con i mercenari sia qualcosa di tanto affascinante? Dormi all'aperto, sotto il vento e la pioggia, senza un posto da poter chiamare casa. Nel deserto non riesci nemmeno a trovare un sorso d'acqua pulita, e una lama non guarda in faccia a nessuno. Qualcuno può rimetterci la vita in un attimo! Perché credi che ti abbia riportata al Palazzo Zapolyarny? Solo perché tu possa crescere sana e salva!\"\nLe parole le erano uscite così in fretta che le si era mozzato il fiato. Si appoggiò con una mano al tavolo e cominciò a tossire. Danica strinse le labbra. Senza aggiungere altro, si alzò e cominciò a piegare i tovaglioli sul tavolo.\nAlla fine Pulkheria riuscì a convincere Virineya a riposare nella stanza accanto, e il salottino delle domestiche ripiombò nel silenzio. Danica trasformò il tovagliolo che teneva tra le mani in una barchetta a vela floscia e la spinse verso l'angolo del tavolo. Poi trascinò uno sgabello vicino alla finestra, vi salì sopra e premette le mani contro il vetro appannato per guardare fuori. Alitò sul vetro e disegnò uno spadone nella condensa con un dito. La lama era venuta un po' storta. Accanto, disegnò alcune onde.\nAl rumore dei passi di sua madre fuori dalla porta, Danica pulì rapidamente il vetro con la manica, saltò giù dallo sgabello e tornò al tavolo, ritta e composta."
+      },
+      {
+        "Title": "Storia del personaggio (3)",
+        "Context": "Sembrava che Danica si fosse finalmente messa a imparare i suoi compiti in vista del suo futuro incarico di cameriera di palazzo. Almeno, era ciò che pensavano sua madre e sua nonna.\nDanica sapeva che non avrebbe mai vinto una discussione con loro due, così decise di restare in silenzio e aspettare il momento giusto. E se le cose fossero precipitate... beh, avrebbe sempre potuto seguire l'esempio di sua madre e scappare di casa!\nDanica imparò a muoversi in punta di piedi. Negli intervalli tra una faccenda e l'altra, osservava in silenzio l'immenso palazzo intorno a sé: quale corridoio portasse dove, a che ora ogni dignitario arrivasse a corte, quale finestra avrebbe cominciato a perdere quando la neve accumulata sulla grondaia soprastante fosse diventata troppa... Imprimeva ogni dettaglio nella memoria.\nUn giorno, mentre Danica era di turno a servire il tè, sua nonna uscì nel corridoio per assegnare alle altre cameriere i loro compiti. Danica si fece coraggio e parlò a bassa voce.\n\"Maestà... Permette agli umani di lavorare nel Palazzo Zapolyarny perché vuole essere giusta. È... È così?\"\nLa Tsaritsa distolse lo sguardo dalla neve che vorticava oltre la finestra e lo posò su Danica. \"Te l'ha detto Pulkheria?\"\n\"No. La nonna dice solo che è molto gentile da parte sua lasciarci lavorare qui.\" Danica si strinse l'orlo della gonna. \"Ma ho letto in un libro che, molto tempo fa, Fate e umani non andavano d'accordo... Se avesse avuto solo Fate intorno a sé, avrebbero continuato a prendersela con gli umani. Così ha fatto venire qui anche degli umani, e in questo modo nessuno avrebbe più litigato...\"\n\"Sei molto perspicace. È per questo che, all'inizio, avevo scelto gli umani come miei servitori personali.\"\n\"Quindi era davvero l'unico motivo...\" La voce di Danica si fece più flebile, mentre la delusione si faceva strada in lei.\n\"Ora, però, mi piace pensare che il tempo che trascorro con gli esseri umani sia un raggio di sole in una giornata d'inverno.\" Nel tè si riflettevano entrambe, come figure in un dipinto ammorbidite dal vapore che saliva. \"Un inverno senza fine è troppo lungo da sopportare. In un freddo così pungente, persino la volontà dei vivi può congelarsi. Un po' di quel calore potrebbe non bastare a fondere un ghiacciaio, ma per chi si fa ancora strada nella lunga notte, offre abbastanza speranza da continuare ad andare avanti.\"\n\"...Maestà\", ammise Danica, \"non ho capito bene...\"\n\"Non fa nulla. Ci sono molte verità che devi comprendere andando per il mondo. La distanza che percorrerai e le esperienze che vivrai daranno significato a quelle parole. Questo vale tanto per le Fate quanto per gli esseri umani.\"\nDanica sospirò, con le spalle basse. \"Allora, immagino che non ne avrò l'occasione. La nonna e la mamma dicono che là fuori le bufere di neve sono troppo violente e che farei meglio a restare qui.\"\nCome se quel pensiero avesse riportato a galla brutti ricordi, cominciò a mormorare. \"Ma io voglio andare a vedere con i miei occhi. Non ho paura del freddo e non mi importa se sarà difficile... Forse, se camminassi abbastanza a lungo, capirei cosa intendeva, Maestà.\"\nPoi abbassò il capo e attese il solito: \"No, non puoi.\" A casa aveva sentito quelle parole così tante volte...\n\"Se è davvero ciò che desideri fare, non c'è nulla di male nel provare.\"\nDanica alzò di scatto la testa. Aveva sentito bene?\n\"Ma prima devi dimostrare di essere coraggiosa e determinata, così nessuno dovrà preoccuparsi per te.\"\nE così la famiglia Postelnitskaya aveva un motivo in più per ringraziare la Tsaritsa. Grazie alla benedizione di Sua Maestà, almeno non avrebbe dovuto assistere alla vista di un altro letto vuoto e di una figlia partita senza dire una parola."
+      },
+      {
+        "Title": "Storia del personaggio (4)",
+        "Context": "Ora che aveva ricevuto il permesso della Tsaritsa, la madre e la nonna di Danica non potevano più tenerla confinata in un mondo di vassoi da tè e tovaglie. Sua madre pose un'ultima condizione: Danica doveva partecipare alla selezione della Druzhna e dimostrare di sapersela cavare da sola nel mondo. Virineya era certa che sua figlia non avesse idea di ciò a cui andava incontro. Un assaggio degli estenuanti addestramenti e della ferrea disciplina di un accampamento militare l'avrebbe sicuramente fatta tornare a casa di sua spontanea volontà.\nMa Danica strinse i denti e superò ogni prova. Si distinse tra le altre reclute e attirò l'attenzione di Capitano, il Messaggero dei Fatui noto come \"il Condottiero\". Scelse personalmente lei e Vesna, una giovane Vila di nobile nascita, come sue allieve.\nIl venerato Messaggero era un maestro esigente. I suoi allievi dovevano orientarsi durante una tormenta di neve, colpire con precisione con la spada anche quando erano allo stremo delle forze e marciare di notte sotto il peso di carichi gravosi, addentrandosi in gole gelide... Eppure, per quanto pericoloso diventasse l'addestramento, le due non furono mai lasciate ad affrontarlo da sole. Ogni volta che le braccia di Danica diventavano insensibili e la sconfitta sembrava ormai certa, una lama saettava accanto a lei e abbatteva il mostro appena in tempo. Non vedeva mai arrivare il Condottiero ma, quando si voltava, lui era lì, come se avesse vegliato su di lei per tutto il tempo.\nDi tutti i venti che attraversarono la vita di Danica in quegli estenuanti anni di addestramento, Vesna era di gran lunga quello che faceva più rumore.\nLe due trovavano da ridire l'una dell'altra praticamente su tutto. Vesna pensava che Danica prendesse l'addestramento fin troppo sul serio. Arrivava persino a ordinare i sacchi di sabbia in base a quanto fossero usurati, per poi impilarli con cura; e, prima di andare a dormire, doveva allineare gli stivali alle fughe tra le piastrelle del pavimento. Danica, dal canto suo, pensava che Vesna passasse le giornate a ghignare e a fare la scema. Durante le esercitazioni si distraeva di continuo per giocare con i Segugi delle nevi. Arrivava persino a inventare motivetti da abbinare ai loro comandi di marcia, sostenendo che facesse tutto parte di una strategia per fiaccare il morale del nemico.\nSul campo d'addestramento si erano mandate al tappeto a vicenda così tante volte che avevano perso il conto. Dopodiché, si massaggiavano a vicenda l'unguento sui lividi e si fasciavano le ferite, litigando su chi delle due avesse scoperto il fianco per prima quel giorno.\nQuando i loro battibecchi raggiungevano il culmine, il Condottiero si sedeva lì accanto e si occupava della sua arma senza dire una parola. Non sapeva proprio come comportarsi con due adolescenti che litigavano. Aspettava che fossero sfinite, poi offriva loro, piuttosto impacciato, due identiche fette di torta al miele, una ciascuna.\nCon Vesna che chiacchierava al suo fianco, Danica si ritrovava spesso a fissare il bagliore tremolante del falò, persa nei suoi pensieri.\nMa come avrebbero mai potuto essere sullo stesso piano?\nVesna avrebbe potuto trascorrere un anno intero a perfezionare una singola forma di scherma, e lo stesso avrebbe potuto fare Danica: solo che Vesna aveva altri cento anni, forse persino duecento, per riuscirci. Poteva prendersi tutto il tempo necessario, commettere errori e riprovare. L'accampamento era pieno di Fate straordinariamente dotate. Per loro, una vita umana doveva sembrare un inverno protrattosi un po' più a lungo del solito.\n\"Che cosa può davvero sperare di realizzare un essere umano?\" chiese infine Danica una notte, mentre si riposavano.\nCapitano continuò a pulire la sua lama. Passò molto tempo prima che parlasse.\n\"A una valanga basta un istante per scendere a terra. E basta un istante anche per spingere la persona accanto a te fuori dalla sua traiettoria.\"\nIl fuoco crepitava mentre Danica rifletteva sulle sue parole. Pensò che la sua vita sarebbe stata breve, non poteva permettersi di sprecarla esitando. Avrebbe imparato a capire dove avrebbe potuto abbattersi una valanga, così che, quando fosse giunto il momento, avrebbe saputo agire senza esitare.\nPer vedere di persona certe cose, avrebbe dovuto avventurarsi oltre Snezhnaya. Al termine del suo addestramento, Danica era più certa che mai di ciò che desiderava: partire alla scoperta del mondo.\nVesna era sempre stata molto attenta al proprio aspetto, eppure, la mattina della partenza di Danica, la giovane Vila arrivò di corsa sulla banchina, con i ricci tutti arruffati. Aveva dichiarato stizzita che non sarebbe andata a salutare Danica alla partenza: evidentemente, all'ultimo momento aveva cambiato idea.\nDanica, ormai alta mezza testa più di Vesna, se ne stava con lo zaino in spalla. Guardò l'amica in silenzio per un momento. Poi, all'improvviso, parlò.\n\"Vesna, una volta che me ne sarò andata, dovresti proprio farti qualche amica tra le Fate.\"\n\"Eh? E con ciò che vorresti dire?\"\n\"Niente. Pensavo solo che per il tuo orgoglio fosse più facile perdere contro un'altra Fata che continuare a perdere contro un'umana.\"\n\"Te l'ho detto mille volte, l'ultima volta mi è scivolato un piede! E poi... aspetta un attimo. Che significa che perdo 'sempre' contro di te?\"\nVesna le fece una smorfia, proprio come aveva fatto durante innumerevoli battibecchi in passato.\n\"Per me è diverso, Vesna. Non ho tutto il tempo che hai tu per fare il giro lungo. Devo trovare il percorso giusto il prima possibile e seguirlo.\" Danica si fermò per sistemarsi lo zaino più in alto sulla spalla. \"E poi... almeno loro potrebbero restare al tuo fianco un po' più a lungo.\"\n\"Ahah! Non m'importa! È un po' presto per montarti la testa, non credi? Non m'interessa quanto tempo starai via!\"\nLe delicate ali traslucide sulla schiena di Vesna batterono una sola volta, secche e decise. Come per nascondere quanto fosse turbata, si mise le mani sui fianchi e alzò la voce. Ma, man mano che continuava, quelle splendide ali si afflosciarono lentamente e la sua voce si fece sempre più sommessa.\n\"Ma... faresti meglio a tornare. Altrimenti ti inseguirò fino ai confini del mondo e te ne chiederò conto.\"\nDanica sbatté le palpebre, lasciandosi sfuggire una risatina sommessa. Si avvicinò a Vesna e, per la prima volta, allungò una mano per sistemare la frangia spettinata dell'amica.\nIl treno si allontanò lentamente dalla banchina. E così, tra il vento e la neve, ebbe inizio il viaggio di Danica."
+      },
+      {
+        "Title": "Storia del personaggio (5)",
+        "Context": "Quando Danica entrò per la prima volta nella compagnia di mercenari di suo padre, i veterani si consultarono sottovoce su chi avrebbero potuto incaricare di proteggerla in battaglia. Poi arrivò il suo primo scontro. Di fronte a una bestia del deserto fuori controllo, Danica non batté ciglio. Sguainò la spada, schivò di lato, parò e l'abbatté con un solo fendente. Mentre scuoteva via il sangue dalla lama, senza mutare espressione, i veterani si scambiarono un'occhiata. L'avevano presa per una ragazzina al seguito del padre solo per arricchire il proprio curriculum, ma ora la vedevano per ciò che era: una lama già temprata nel gelo pungente e affilata fino a diventare tagliente.\nNegli anni successivi, battaglia dopo battaglia, Danica divenne sempre più agguerrita e risoluta. Persino diverse compagnie mercenarie dalla reputazione in ascesa tentarono di reclutarla. Ma molto prima che arrivassero quelle offerte, suo padre aveva già cominciato a pensare a come avviarla gradualmente al comando della propria compagnia. Non passò molto prima che tutti i membri della compagnia si affidassero a lei per essere guidati.\nI mercenari andavano dove c'era da guadagnare, accettando incarichi da entrambe le parti della legge. Danica, però, aveva l'abitudine di dare la precedenza a chi aveva meno possibilità di difendersi. A volte, le bastava un gingillo o due come compenso. Scacciava i Cacciatori di tesori per conto di rifugiati che nessuno voleva accogliere, dava la caccia a bestie feroci per conto di remoti villaggi del deserto e scortava carovane di mercanti che avevano perso tutto a causa dell'Avvizzimento... Per un certo periodo, la giovane Danica credette di aver trovato una vocazione degna di una vita intera: attraversare Teyvat in lungo e in largo come mercenaria e mettere la propria spada al servizio di ciò che riteneva giusto.\nUn giorno, Danica accettò un incarico per sterminare una banda di \"predoni delle oasi\". Solo allora scoprì quanto crudelmente potesse proseguire una storia dopo quello che aveva scambiato per un lieto fine.\nI \"criminali\" che si erano impadroniti di una sorgente d'acqua erano proprio i profughi del deserto che aveva salvato dai mostri due anni prima e scortato fino a una nuova oasi.\nQuando Danica abbatté il capo degli incursori, riconobbe l'uomo inginocchiato davanti a lei nella sabbia. Due anni prima, quell'uomo dal cuore buono aveva a malapena trovato le parole per ringraziarla: ora la supplicava di ucciderlo. Tra le lacrime, le raccontò che una tribù a monte aveva bloccato il fiume sotterraneo. Per evitare che la propria gente morisse di sete, avevano impugnato le lame per impadronirsi dell'oasi di una tribù vicina.\nCiò che ignorava era che, solo pochi giorni prima, Danica stessa aveva aiutato proprio quella \"tribù a monte\" a respingere un'altra banda di incursori giunta per la loro acqua. L'amara ironia era che le persone che avevano interrotto il corso del fiume stavano a loro volta morendo di sete. Avevano così poco che a malapena potevano permettersi di offrirle una ciotola d'acqua. Per quel lavoro, così come per questo, Danica aveva accettato come compenso soltanto pochi viveri a lunga conservazione.\nQuando le vittime avevano cominciato a trasformarsi in carnefici? Quando un atto di gentilezza l'aveva resa complice? Quando la lotta per sopravvivere li aveva intrappolati tutti in un ciclo che nessuno riusciva a spezzare?\nDanica rimase in piedi, con la spada sollevata. Passò molto tempo, e la lama non calò.\nPiù tardi, a Fontaine, Danica si mise in viaggio per dirimere una faida tra bande rivali. Un indizio dopo l'altro, arrivò a scoprire chi tirava le fila degli scontri e delle imboscate per le strade: non appartenevano a nessuna banda, erano i nobili della città alta, impeccabili tanto nei modi quanto nell'abbigliamento. Nel frattempo, mentre la voce di una \"profezia\" passava di bocca in bocca, il disordine che aveva silenziosamente portato con sé continuava a diffondersi...\nDanica continuava a impugnare la spada, nella speranza di poter cambiare qualcosa. Eppure, ovunque andasse, si ritrovava a porsi domande alle quali non riusciva a trovare risposta. Liyue, la florida Città dei Contratti, prosperava in pace sotto la protezione del suo Archon. Ma se il benessere di un intero popolo dipendeva dal favore dei cieli, quanto poteva essere davvero salda quella pace? Dal porto, Danica guardava verso Inazuma: violenti temporali avevano isolato i mari circostanti, nessuna nave osava salpare e si diceva che la nazione al di là del mare fosse da tempo stretta nella morsa di una crisi. Persino nella lontana Natlan, il fragore delle battaglie e i lamenti di chi piangeva i propri cari continuavano a riecheggiare...\nOtto anni di viaggio avevano consumato la sua innocenza giovanile. Si era resa conto che ben poche persone nascevano malvagie: molti avevano semplicemente scelto l'unica strada che avevano a disposizione in quel momento. Considerare queste tragedie come una semplice lotta tra il bene e il male significava non coglierne la vera radice. Avevano origine dal modo in cui i potenti predavano i deboli, dalle fredde e inflessibili leggi che governavano la vita su questo continente. I mortali erano pedine su una scacchiera, una mano invisibile chiamata \"destino\" le muoveva a proprio piacimento, spingendole verso una fine scritta molto tempo prima.\nLe poche persone che aveva salvato come mercenaria non erano altro che fiocchi di neve sfuggiti per puro caso a una valanga. La valanga successiva sarebbe arrivata comunque. L'unico modo per liberare le pedine intrappolate in questo gioco era rovesciare l'intera scacchiera. Anche se con essa fossero cadute pedine innocenti... Anche se chiunque avesse ripreso in mano la partita per spezzare lo stallo avesse dovuto prima soffocare la propria compassione e abbattere con le proprie mani l'ordine esistente.\nQuando comprese tutto ciò, Danica si liberò degli ultimi dubbi. Era pronta a rinunciare alla libertà di una mercenaria. Aveva visto quanto poca giustizia potesse portare la sua sola spada e quanto poco potesse durare. In pace con la sua decisione, disse addio a suo padre e alla compagnia.\nAncora una volta, Danica tornò al cospetto del trono della Tsaritsa. La gratitudine per la benevolenza che Sua Maestà le aveva dimostrato tanti anni addietro era solo uno dei motivi che l'avevano riportata lì. Questa volta vi giunse da guerriera, dopo aver visto il mondo per quello che era e aver scelto di stare al fianco della Tsaritsa.\n\"L'inverno non è ancora finito, Danica.\" La Tsaritsa osservò la donna davanti a sé. La ragazza che un tempo era stata davanti al trono aveva perso le ultime tracce dell'incertezza giovanile, sostituite da una sicurezza pacata e salda.\n\"A maggior ragione, Maestà\", rispose Danica con voce calma e incrollabile, \"sarà necessario che qualcuno spazzi la neve dal suo cammino.\""
+      },
+      {
+        "Title": "Una vecchia canna da pesca",
+        "Context": "Quando a Snezhnaya giunse la notizia della dipartita del Condottiero, Danica e Vesna impugnarono delle spade di legno nel campo d'addestramento e si affrontarono, dimenticando tutto il meticoloso addestramento ricevuto. Danica osservò Vesna allontanarsi di corsa in lontananza, poi tornò nella sua stanza.\nIl bicchiere sulla sua scrivania era così pieno di fette di limone da non esserci spazio tra l'una e l'altra. Lo sollevò e bevve in un solo sorso quel poco d'acqua al limone che vi era rimasto.\nL'acidità le arrivò dritta al naso. Nessuno dei soliti scherzi di Vesna aveva mai avuto un tale effetto. Stranamente, però, Danica sbatté le palpebre senza versare una sola lacrima. La \"scusa\" che Vesna aveva preparato per lei non si rivelò utile.\nPer un attimo, Danica rimase perfettamente immobile. Poi distribuì il resto delle faccende della giornata tra le altre cameriere e si recò nel ripostiglio. Senza perdere tempo a cercare, infilò una mano in un angolo e ne tirò fuori una vecchia canna da pesca dall'aspetto anonimo.\nA quei tempi, l'addestramento era estenuante e monotono. Nei rari pomeriggi liberi, il Condottiero e le sue due allieve andavano a pesca al lago congelato. Vesna non riusciva mai a stare ferma a lungo, ben presto abbandonava la canna per inseguire delle Volpi delle nevi, lasciando Danica e il loro maestro seduti fianco a fianco per ore.\nDanica si sistemò al suo posto di sempre, innescò l'amo, raddrizzò la lenza e lanciò. La lenza tracciò un arco perfetto e l'esca scivolò nell'acqua con appena un lieve sciabordio.\nIl raro tepore del sole aveva attenuato il freddo del lago. La brezza le sfiorò la guancia. Sedeva immobile come una statua, con lo sguardo posato sull'acqua limpida e tranquilla.\nDopo molto tempo, per un istante, il vento sembrò placarsi.\nLo vide chiaramente nello scuro specchio del lago. Dietro il proprio riflesso era apparsa una sagoma alta, dalle spalle larghe e interamente vestita di nero.\nStava un mezzo passo dietro di lei, con la schiena dritta, proprio come innumerevoli volte prima, quando l'aveva osservata allenarsi con la spada.\nLe dita di Danica si strinsero leggermente attorno alla canna. Non si voltò. Non osava farlo, e non voleva. Sapeva che dietro di lei c'era solo una tundra deserta. Un'occhiata alle sue spalle avrebbe infranto la fragile illusione. Così rimase perfettamente immobile, con la canna da pesca tra le mani, e osservò a lungo, molto a lungo, la figura nell'acqua.\n\"Oggi i colpi di Vesna sono stati più frettolosi del solito\", disse piano Danica, come se stesse riferendo una faccenda da nulla. \"Ma il suo tocco con la lama era più tagliente che mai.\"\nIl riflesso nell'acqua taceva. Eppure, dopo tanto tempo, riusciva quasi a sentire di nuovo quella voce familiare.\n\"E quanto a te, Danica?\"\n\"A palazzo c'è molto da fare, ma posso cavarmela.\" Dopo un attimo, aggiunse: \"Anche senza di lei a vegliare su di noi, ce la caviamo piuttosto bene.\"\n\"Lo so. Non ho mai dubitato di nessuna di voi due.\"\n\"Maestro...\" Danica non staccava gli occhi dalla figura scura. Forse l'acqua al limone aveva finalmente fatto effetto. La voce le si spezzò. \"Laggiù va tutto bene? Noi... Io...\"\n\"Qui è tutto tranquillo. Non devi preoccuparti per me.\" Il riflesso parve fare un lieve cenno. \"Più è pesante il tuo fardello, più affondano i piedi nella neve. Hai ancora molta strada da fare. Viaggia senza pesi inutili.\"\nIl galleggiante tremò leggermente, increspando la superficie dell'acqua con piccoli cerchi.\nMentre le onde attraversavano il lungo riflesso, questo si frantumò in innumerevoli schegge di luce, per poi dissolversi del tutto.\nDanica rimase ancora per un momento in silenzio. Poi, con un movimento secco del polso, recuperò la lenza e sollevò la canna. L'amo riemerse vuoto. Persino l'esca era stata trascinata via dalla corrente senza che se ne accorgesse.\n\"Come ai vecchi tempi\", mormorò. Suonava per metà come una lamentela e per metà come un sospiro di sollievo. \"Abbiamo sempre pensato che fossi così imponente che perfino i pesci ti stessero alla larga. Forse ero io, dopotutto? O forse... alla fine sono diventata un po' come te...\"\nLa luce del sole si riversava sull'immensa distesa ghiacciata, abbastanza intensa da farle bruciare gli occhi. Il suo calore asciugò le tracce delle sue lacrime.\n\"Beh, oggi è proprio un'ottima giornata per riposarsi.\"\nSi alzò, spazzò via la neve farinosa dall'orlo della gonna e lanciò un ultimo sguardo al lago immobile, come se fosse semplicemente giunta alla fine di un altro pomeriggio passato a pescare.\n\"Buon riposo, Maestro.\""
+      },
+      {
+        "Title": "Cardine astrale",
+        "Context": "A notte fonda, Danica si stava occupando come di consueto della camera da letto della Tsaritsa. Dopo essersi assicurata che gli altri servitori non fossero nei paraggi, presentò a Sua Maestà un fascicolo sottile.\n\"Mi perdoni per essermi presa questa libertà, Maestà. Ho deciso di mia iniziativa di esaminare l'ostacolo menzionato nella sala del consiglio due giorni fa.\"\nProseguì esponendo i risultati delle sue indagini.\n\"Ecco i nomi dei responsabili, tutti verificati, e il luogo in cui si trovano le prove a loro carico. Ho anche segnato sulla mappa le postazioni nascoste delle sentinelle nella tenuta. Domani notte è prevista una tormenta di neve, non ci sarà momento migliore per 'fare piazza pulita'.\"\nEra la prima volta in assoluto che Danica si prendeva una tale \"libertà\". Per una cameriera di palazzo, ficcare il naso negli affari di Stato e poi agire senza permesso era motivo di severe punizioni. Eppure se ne stava dritta e composta, con lo sguardo fermo. Non cercava riconoscimenti né mostrava paura delle conseguenze.\nLa Tsaritsa non sembrò sorpresa. Dopotutto, aveva i suoi motivi per tenere Danica al suo fianco, ben più validi della sua abilità nel preparare il tè o spazzare i pavimenti. Usare una lama tanto tagliente, fatta per colpire dall'ombra, soltanto per tagliare fogli di carta sarebbe stato uno spreco. La Tsaritsa lesse il fascicolo. Un tenue barlume di approvazione le attraversò lo sguardo.\n\"Prima che mi punisca, Maestà, le chiedo il permesso di portare a termine questa faccenda. Sono certa di poterlo fare senza lasciare la minima traccia che riconduca al palazzo. Se dovessero scoprirmi... farò in modo che anch'io venga 'spazzata via'.\"\nDopo un lungo silenzio, la Tsaritsa parlò.\n\"Hai visto dove si è posata la polvere: di quale aiuto hai bisogno per spazzarla via?\"\n\"Guanti neri\", rispose Danica quasi subito. Sapeva da tempo cosa avrebbe chiesto. \"Mi conceda un paio di guanti neri, Maestà. D'ora in avanti li indosserò al suo servizio, sia quando mi occuperò degli affari di corte alla luce del sole, sia quando dovrò spazzare via le sozzure che si accumulano nell'ombra. Il velluto nero è elegante e dignitoso, come si addice alla sua corte. E... le macchie si vedono appena.\"\nLa Tsaritsa fissò la cameriera davanti a sé, che aveva finalmente sfoderato gli artigli. Lentamente, chiuse il fascicolo.\n\"Vai, allora. Il trono ha bisogno di un paio di mani capaci di insinuarsi inosservate nella notte.\nHai scelto tu il colore. Ti farò confezionare dei guanti su misura in velluto pregiato... Dovrebbero tenerti le mani al caldo anche nel freddo pungente.\"\n...\nLa notte seguente, a notte fonda, arrivò la tormenta di neve, come previsto, attutendo ogni rumore nella tenuta.\nL'ultima sentinella di ronda avvertì un dolore sordo alla nuca, poi perse i sensi. Danica spalancò la porta segreta che conduceva alla camera da letto padronale. Con gesti esperti, forzò lo scomparto dietro l'affresco e raccolse fino all'ultimo documento. Lì si trovavano le copie originali degli accordi segreti e dei registri del contrabbando: materiale sufficiente a condurre alla rovina e alla disgrazia i nobili dell'antichità. Una volta deposte quelle carte sul tavolo del consiglio, la corte non avrebbe avuto bisogno di mandare un solo soldato. Nonostante tutti i legami che li univano, i cospiratori si sarebbero distrutti a vicenda.\nPoi venne la parte di routine per una cameriera di palazzo: era ora di riordinare.\nDanica raddrizzò la lampada che era stata spostata di lato e, con il piede, riportò il tappeto al suo posto di circa un centimetro. Si prese tutto il tempo necessario per asciugare la neve sciolta dal davanzale e cancellare i lievi graffi intorno alla serratura dello scomparto nascosto. Poi sistemò comodamente in poltrona il padrone di casa, privo di sensi. Per tutti gli altri, stava semplicemente dormendo per smaltire la sbornia.\nDieci minuti dopo, la stanza era pulita e in ordine. Nulla lasciava pensare che vi fosse entrato uno sconosciuto o che mancasse qualcosa.\nSoddisfatta, Danica lisciò le pieghe dei suoi guanti neri e si accinse a un'ultima ispezione prima di andarsene.\nMentre il suo sguardo percorreva la scrivania, si arrestò di colpo. Su un angolo era posato un cristallo che emanava un tenue bagliore crepuscolare. Sembrava decisamente fuori posto.\nEra un Cardine astrale. Non figurava affatto nella sua lista delle pulizie. A quanto pare, era comparso dal nulla proprio pochi istanti prima.\nDanica non si soffermò a pensare a ciò che i cieli potessero avere in serbo per lei: si limitò a infilare il Cardine astrale in una tasca nascosta del grembiule, proprio come avrebbe fatto con un gemello spaiato trovato mentre spolverava. Un giorno avrebbe potuto tornarle utile.\nPoi spense la candela e si dileguò, invisibile e silenziosa, nella notte oltre la porta."
+      }
+    ]
+  },
+  "Costumes": [
+    {
+      "Id": 214700,
+      "Name": "Ancora della grazia",
+      "Description": "Il completo di Danica. Il peso freddo e imponente dell'enorme ancora sembra contrastare con la grazia leggiadra che ci si aspetterebbe da una cameriera. Eppure Danica la indossa come un qualunque accessorio e si muove con la consueta agilità. Basta guardarla: con la mano sinistra, riesce a tenere in equilibrio un vassoio d'argento colmo di tè senza versarne una goccia, mentre con la destra rimette in piedi una cameriera maldestra e schiva con grazia gli attacchi a sorpresa di una certa comandante dispettosa... tutto allo stesso tempo. Chi non ne resterebbe sorpreso? Questo è ciò che si definisce una vera capocameriera!",
+      "IsDefault": true
+    }
+  ],
+  "CultivationItems": [
+    104144,
+    113097,
+    101276,
+    112148,
+    104373,
+    113088
+  ],
+  "NameCard": {
+    "Icon": "UI_NameCardIcon_Danica",
+    "PicturePrefix": "UI_NameCardPic_Danica",
+    "Name": "Danica: Rifugio",
+    "Description": "Stile per la carta giocatore.\nLa vita di Danica ormai ha ben poco a che fare con il mare. Eppure, le acque gelide dei suoi antenati potrebbero ancora scorrerle nelle vene, le sabbie scarlatte di Sumeru lasciarle la gola arsa e i venti marini di Fontaine scompigliarle la frangia. Ma i tanti volti che incontrerà lungo il cammino riusciranno mai a farle desiderare di restare?"
+  }
+}

@@ -507,7 +507,7 @@
   {
     "Id": 11360001,
     "Name": "Umwandlungsbake",
-    "Description": "#Generiert, wenn Mitya sich in der Truppe befindet und die Reaktion Stellar-Supraleiter ausgelöst wird, kein <color=#FFD780FF>Sternenglanz-Prisma</color>, sondern stattdessen eine <color=#FFD780FF>Umwandlungsbake</color>, die 6{NON_BREAK_SPACE}s lang bestehen bleibt. Mitya kann die <color=#FFD780FF>Umwandlungsbake</color> verbrauchen, um zahlreiche Effekte auszulösen.\nDie <color=#FFD780FF>Umwandlungsbake</color> folgt der aktuellen Figur. Verwandelt bei Generierung der <color=#FFD780FF>Umwandlungsbake</color> zudem einen größeren Bereich in der Nähe in ein <color=#FFD780FF>Sternglanzfeld</color>. Mitya kann mehrere <color=#FFD780FF>Umwandlungsbaken</color> tragen, zu Beginn liegt die Obergrenze bei max. 4 Stück. Setzt, wenn eine <color=#FFD780FF>Umwandlungsbake</color> generiert wird, die Dauer aller <color=#FFD780FF>Umwandlungsbaken</color> zurück."
+    "Description": "#Generiert, wenn Mitya sich in der Truppe befindet und die Reaktion Stellar-Supraleiter ausgelöst wird, kein <color=#FFD780FF>Sternenglanz-Prisma</color>, sondern stattdessen eine <color=#FFD780FF>Umwandlungsbake</color>, die 6{NON_BREAK_SPACE}s lang bestehen bleibt. Mitya kann die <color=#FFD780FF>Umwandlungsbake</color> verbrauchen, um zahlreiche Effekte auszulösen.\nDie <color=#FFD780FF>Umwandlungsbake</color> folgt der aktuellen Figur. Verwandelt bei Generierung der <color=#FFD780FF>Umwandlungsbake</color> zudem einen größeren Bereich in der Nähe in ein <color=#FFD780FF>Sternglanzfeld</color>. Mitya kann mehrere <color=#FFD780FF>Umwandlungsbaken</color> tragen, zu Beginn liegt die Obergrenze bei max. 4 Stücke. Setzt, wenn eine <color=#FFD780FF>Umwandlungsbake</color> generiert wird, die Dauer aller <color=#FFD780FF>Umwandlungsbaken</color> zurück."
   },
   {
     "Id": 11360002,
@@ -578,6 +578,51 @@
     "Id": 11480002,
     "Name": "Tugarin",
     "Description": "Treuer Jagdhund und Gefährte von Alyosha, der durch Anwenden der Spezialfähigkeit <color=#FFD780FF>Jagdrevier</color> auf das Feld beschworen werden kann. Er bewegt sich in regelmäßigen Abständen schnell zu einem Gegner in der Nähe, führt Bissangriffe aus und aktiviert bereits vorhandene <color=#FFD780FF>Male der Jäger</color>."
+  },
+  {
+    "Id": 11490001,
+    "Name": "Schutz",
+    "Description": "Setzt beim Anwenden der Elementarfähigkeit <color=#FFD780FF>Heilige Vollstreckung des Polarsterns</color> Anastasyas Macht auf unterschiedliche Weise frei, je nachdem, ob die Taste gedrückt oder gedrückt gehalten wird, und verleiht ihr entsprechenden Schutz.\n· <color=#FFD780FF>Drücken</color>: Verleiht ihr Schutz durch <color=#FFD780FF>Barmherzigkeit</color>.\n· <color=#FFD780FF>Gedrückt halten</color>: Verleiht ihr Schutz durch <color=#FFD780FF>Ehre</color>.\n\nErmöglicht Anastasya unter beiden Schutzarten jeweils die Anwendung der entsprechenden Spezialfähigkeit sowie die Nutzung der Macht der <color=#FFD780FF>Versiegelung</color> auf unterschiedliche Art und Weise.\nSolange Anastasya nicht den Schutz durch <color=#FFD780FF>Ehre</color> erhalten hat, besitzt sie stets den Schutz durch <color=#FFD780FF>Barmherzigkeit</color>."
+  },
+  {
+    "Id": 11490002,
+    "Name": "Versiegelung",
+    "Description": "#Ein besonderer Zustand, der Figuren bei der Anwendung von Anastasyas Spezialfähigkeit verliehen wird. Eine Figur, die sich im versiegelten Zustand befindet, kann nicht aktiv eingewechselt werden.\nDie anfängliche Dauer der Versiegelung entspricht der Dauer der entsprechenden Spezialfähigkeit. Durch bestimmte Methoden lässt sich die verbleibende Dauer der Versiegelung verringern.\n\nAbhängig vom <color=#FFD780FF>Schutz</color>, den Anastasya besitzt, wendet sie die entsprechende Spezialfähigkeit an und nutzt die Macht der Versiegelung auf unterschiedliche Weise. Für Anastasyas Schutz gilt:\n· <color=#FFD780FF>Barmherzigkeit</color>: Versiegelt sich selbst, wenn Anastasya inaktiv wird. Wenn alle Truppenmitglieder in der Nähe Schaden durch Stellarfunkeln-Reaktionen verursachen, lässt sich die verbleibende Dauer der Versiegelung verringern. Nach dem Ende der Versiegelung wird innerhalb einer bestimmten Zeit, wenn Anastasya aktiv eingewechselt wird, die besondere entsiegelte Elementarfähigkeit <color=#FFD780FF>Edikt des Bleichsterns – Triumph</color> angewendet.\n· <color=#FFD780FF>Ehre</color>: Anastasya versiegelt bis zu drei andere Truppenmitglieder. Durch Anwenden von Anastasyas Standardangriff lässt sich die verbleibende Dauer der Versiegelung verringern. Für eine gewisse Zeit nach Ende der Versiegelung wird beim ersten {LAYOUT_MOBILE#Tippen}{LAYOUT_PC#Klicken}{LAYOUT_PS#Drücken} auf die entsprechende Figur diese nicht auf das Feld eingewechselt, sondern stattdessen die besondere entsiegelte Elementarfähigkeit <color=#FFD780FF>Edikt des Bleichsterns – Vernichtung</color> angewendet."
+  },
+  {
+    "Id": 11490003,
+    "Name": "Edikt des Bleichsterns – Triumph",
+    "Description": "Eine besondere Elementarfähigkeit, die beim Ende von Anastasyas Versiegelung und Einwechseln auf das Feld angewendet wird. Fügt Gegnern in der Nähe <color=#99FFFFFF>Kryo-Flächenschaden</color> zu, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird.\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wertet oben genannten Schaden als <color=#99FFFFFF>Kryo-Flächenschaden</color> der entsprechenden Stellarfunkeln-Reaktion."
+  },
+  {
+    "Id": 11490004,
+    "Name": "Edikt des Bleichsterns – Vernichtung",
+    "Description": "#Eine besondere Elementarfähigkeit, die ausgelöst wird, wenn kurze Zeit nach dem Ende der Versiegelung anderer Truppenmitglieder das erste Mal auf die entsprechende Figur {LAYOUT_MOBILE#getippt}{LAYOUT_PC#geklickt}{LAYOUT_PS#gedrückt} wird. Die jeweilige Figur wird dabei nicht eingewechselt.\n<color=#FFD780FF>Edikt des Bleichsterns – Vernichtung</color> hat insgesamt drei Phasen. Beim erstmaligen {LAYOUT_MOBILE#Tippen}{LAYOUT_PC#Klicken}{LAYOUT_PS#Drücken} auf die entsprechende Figur oder beim Drücken der Elementarfähigkeit werden die drei Angriffe nacheinander ausgeführt.\n· Phase 1: Führt mit der <color=#FFD780FF>Heiligen Lanze – Dolgomernoye</color> einen Mehrfachschlag aus, der mehrmals <color=#99FFFFFF>Kryo-Flächenschaden</color> verursacht, der nicht von anderen Elementen überdeckt werden kann und als Schaden der Elementarfähigkeit gewertet wird. Zuletzt wird einmal <color=#99FFFFFF>Kryo-Flächenschaden</color> verursacht, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird.\n· Phase 2: Führt einen Hieb aus, der <color=#99FFFFFF>Kryo-Flächenschaden</color> verursacht, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird.\n· Phase 3: Schießt die <color=#FFD780FF>Heilige Lanze</color> als Pfeil ab und verursacht damit höheren <color=#99FFFFFF>Kryo-Flächenschaden</color>, der als Schaden durch die Reaktion Stellar-Supraleiter gewertet wird, und beendet das Pausieren des Countdowns des Schutzeffekts.\n\n<color=#FFD780FF>Leuchten – Stellarfunkeln</color>: Wandelt den oben genannten Schaden durch die Reaktion Stellar-Supraleiter in <color=#99FFFFFF>Kryo-Flächenschaden</color> um, der als Schaden der entsprechenden Stellarfunkeln-Reaktion gewertet wird."
+  },
+  {
+    "Id": 11490005,
+    "Name": "Gefroren",
+    "Description": "Ein spezieller Mechanismus. Bis der Effekt, der „Gefroren“ ausgelöst hat, endet, wird die Dauer des eingefrorenen Effekts nicht verkürzt."
+  },
+  {
+    "Id": 11470001,
+    "Name": "Entschlossenheit zur Reinigung",
+    "Description": "#Sammelt, während der <color=#FFD780FF>Donneranker</color> existiert, <color=#FFD780FF>Entschlossenheit zur Reinigung</color> für Danica an. „Entschlossenheit zur Reinigung“ kann auf folgende Weise erhalten werden:\n· Verleiht 50{NON_BREAK_SPACE}Punkte, wenn sich Danica inaktiv in der Truppe befindet und ein aktuelles Truppenmitglied einen Gegner mit einem <color=#FFACFFFF>Elektro-</color> oder <color=#99FFFFFF>Kryo-</color>Angriff trifft, 0,1{NON_BREAK_SPACE}s Abklingzeit.\n· Verleiht 25{NON_BREAK_SPACE}Punkte, wenn Danica aktiv auf dem Feld ist, den <color=#FFD780FF>Donneranker</color> für Standardangriffe verwendet und damit Gegner trifft. Auf diese Weise kann für jede Phase des Standardangriffs höchstens einmal „Entschlossenheit zur Reinigung“ gewährt werden.\n\nDarüber hinaus kann Danica, wenn sie sich im Zustand <color=#FFD780FF>Magd – Leibgarde</color> befindet, „Entschlossenheit zur Reinigung“ nur dadurch erhalten, dass ein anderes aktuelles Truppenmitglied Gegner mit einem <color=#FFACFFFF>Elektro-</color> oder <color=#99FFFFFF>Kryo-</color>Angriff trifft. Befindet sie sich im Zustand <color=#FFD780FF>Magd – Reinigerin</color>, kann sie „Entschlossenheit zur Reinigung“ nur dadurch erhalten, dass Standardangriffe mit dem <color=#FFD780FF>Donneranker</color> Gegner treffen.\n\nWenn die „Entschlossenheit zur Reinigung“ die Obergrenze von 100{NON_BREAK_SPACE}Punkten erreicht, kann Danica die gesamte „Entschlossenheit zur Reinigung“ verbrauchen, um, abhängig davon, ob sie sich aktiv auf dem Feld befindet oder nicht, die entsprechende besondere Elementarfähigkeit anzuwenden und in den entsprechenden <color=#FFD780FF>Dienerzustand</color> einzutreten."
+  },
+  {
+    "Id": 11470002,
+    "Name": "Wille zur Bewahrung",
+    "Description": "#Eine besondere Elementarfähigkeit, die angewendet wird, wenn <color=#FFD780FF>Entschlossenheit zur Reinigung</color> die Obergrenze erreicht hat, Danica inaktiv war und auf das Feld eingewechselt wird.\nVerursacht <color=#FFACFFFF>Elektro-Flächenschaden</color>, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird, setzt die Dauer des <color=#FFD780FF>Donnerankers</color> zurück und erschafft einen Leibgardeschild. Die Schildstärke des Leibgardeschilds hängt von Danicas ANG ab, hält bei <color=#FFACFFFF>Elektro-Schaden</color> 250{NON_BREAK_SPACE}% ab und hält an, bis Danica den Zustand <color=#FFD780FF>Magd – Leibgarde</color> verlässt."
+  },
+  {
+    "Id": 11470003,
+    "Name": "Wille zur Beseitigung",
+    "Description": "Eine besondere Elementarfähigkeit, die angewendet werden kann, wenn <color=#FFD780FF>Entschlossenheit zur Reinigung</color> die Obergrenze erreicht hat und Danica aktiv ist.\nVerursacht <color=#FFACFFFF>Elektro-Flächenschaden</color>, der als Schaden der Reaktion Stellar-Supraleiter gewertet wird."
+  },
+  {
+    "Id": 11470004,
+    "Name": "Dienerzustand",
+    "Description": "Versetzt Danica, wenn <color=#FFD780FF>Entschlossenheit zur Reinigung</color> bis zur Obergrenze angesammelt ist, nach dem Anwenden der jeweiligen besonderen Elementarfähigkeit in den entsprechenden besonderen Zustand.\nVersetzt sie nach dem Anwenden der besonderen Elementarfähigkeit <color=#FFD780FF>Wille zur Bewahrung</color>, mit der sie auf das Feld eingewechselt wird, in den Zustand <color=#FFD780FF>Magd – Leibgarde</color>.\nVersetzt sie nach dem Anwenden der besonderen Elementarfähigkeit <color=#FFD780FF>Wille zur Beseitigung</color>, während sie sich auf dem Feld befindet, in den Zustand <color=#FFD780FF>Magd – Reinigerin</color>.\nWenn sie sich während der Wirkungsdauer des <color=#FFD780FF>Donnerankers</color> in einem <color=#FFD780FF>Dienerzustand</color> befindet, kann sie in keinen anderen <color=#FFD780FF>Dienerzustand</color> wechseln.\n\n<color=#FFD780FF>Magd – Leibgarde</color>: Setzt beim Eintreten in diesen Zustand die Dauer des <color=#FFD780FF>Donnerankers</color> zurück.\n<color=#FFD780FF>Magd – Reinigerin</color>: Überspringt, wenn sie sich in diesem Zustand befindet, bei jeder Anwendung der besonderen Elementarfähigkeit <color=#FFD780FF>Wille zur Beseitigung</color> eine Phase des Standardangriffs, bei dem sie den <color=#FFD780FF>Donneranker</color> schwingt, wobei höchstens die ersten drei Angriffsphasen übersprungen werden können. Zerstört nach 5-maligem Anwenden der besonderen Elementarfähigkeit <color=#FFD780FF>Wille zur Beseitigung</color> den <color=#FFD780FF>Donneranker</color>, wodurch Danica diesen Zustand verlässt."
   },
   {
     "Id": 11370001,

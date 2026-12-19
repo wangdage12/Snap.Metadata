@@ -1,0 +1,1780 @@
+{
+  "Id": 10000149,
+  "PromoteId": 149,
+  "Sort": 126,
+  "Body": 3,
+  "Icon": "UI_AvatarIcon_Anastasya",
+  "SideIcon": "UI_AvatarIcon_Side_Anastasya",
+  "Name": "Anastasia",
+  "Description": "La Zarina de toda Snezhnaya, aquella a quien los Fatui guardan lealtad, así como la Arconte Cryo que juró rebelarse contra el Orden Celestial.",
+  "BeginTime": "2026-12-15T00:00:00+08:00",
+  "Quality": 5,
+  "Weapon": 12,
+  "BaseValue": {
+    "HpBase": 991.4528,
+    "AttackBase": 27.7438,
+    "DefenseBase": 60.60779
+  },
+  "GrowCurves": [
+    {
+      "Type": 1,
+      "Value": 21
+    },
+    {
+      "Type": 4,
+      "Value": 31
+    },
+    {
+      "Type": 7,
+      "Value": 21
+    }
+  ],
+  "SkillDepot": {
+    "Arkhe": 0,
+    "Skills": [
+      {
+        "GroupId": 14931,
+        "Proud": {
+          "Descriptions": [
+            "Daño de 1er golpe|{param1:F1P}",
+            "Daño de 2.º golpe|{param2:F1P}",
+            "#Daño de 3er golpe|{param3:F1P}{NON_BREAK_SPACE}×2",
+            "#Daño de 4.º golpe|{param4:F1P}{NON_BREAK_SPACE}×3",
+            "Daño de 5.º golpe|{param5:F1P}",
+            "Disparo Preciso|{param6:F1P}",
+            "Disparo Preciso (carga completa)|{param7:F1P}",
+            "Daño de Caída|{param8:F1P}",
+            "Daño de impacto de caída baja/alta|{param9:F1P}/{param10:F1P}"
+          ],
+          "Parameters": [
+            {
+              "Id": 1493101,
+              "Level": 1,
+              "Parameters": [
+                0.396193,
+                0.402936,
+                0.25247,
+                0.18318,
+                0.657135,
+                0.4386,
+                1.24,
+                0.568288,
+                1.136335,
+                1.419344
+              ]
+            },
+            {
+              "Id": 1493102,
+              "Level": 2,
+              "Parameters": [
+                0.428442,
+                0.435733,
+                0.27302,
+                0.19809,
+                0.710622,
+                0.4743,
+                1.333,
+                0.614544,
+                1.228828,
+                1.534872
+              ]
+            },
+            {
+              "Id": 1493103,
+              "Level": 3,
+              "Parameters": [
+                0.46069,
+                0.46853,
+                0.29357,
+                0.213,
+                0.76411,
+                0.51,
+                1.426,
+                0.6608,
+                1.32132,
+                1.6504
+              ]
+            },
+            {
+              "Id": 1493104,
+              "Level": 4,
+              "Parameters": [
+                0.506759,
+                0.515383,
+                0.322927,
+                0.2343,
+                0.840521,
+                0.561,
+                1.55,
+                0.72688,
+                1.453452,
+                1.81544
+              ]
+            },
+            {
+              "Id": 1493105,
+              "Level": 5,
+              "Parameters": [
+                0.539007,
+                0.54818,
+                0.343477,
+                0.24921,
+                0.894009,
+                0.5967,
+                1.643,
+                0.773136,
+                1.545944,
+                1.930968
+              ]
+            },
+            {
+              "Id": 1493106,
+              "Level": 6,
+              "Parameters": [
+                0.575862,
+                0.585662,
+                0.366962,
+                0.26625,
+                0.955137,
+                0.6375,
+                1.736,
+                0.826,
+                1.65165,
+                2.063
+              ]
+            },
+            {
+              "Id": 1493107,
+              "Level": 7,
+              "Parameters": [
+                0.626538,
+                0.637201,
+                0.399255,
+                0.28968,
+                1.03919,
+                0.6936,
+                1.86,
+                0.898688,
+                1.796995,
+                2.244544
+              ]
+            },
+            {
+              "Id": 1493108,
+              "Level": 8,
+              "Parameters": [
+                0.677214,
+                0.688739,
+                0.431548,
+                0.31311,
+                1.123242,
+                0.7497,
+                1.984,
+                0.971376,
+                1.94234,
+                2.426088
+              ]
+            },
+            {
+              "Id": 1493109,
+              "Level": 9,
+              "Parameters": [
+                0.72789,
+                0.740277,
+                0.463841,
+                0.33654,
+                1.207294,
+                0.8058,
+                2.108,
+                1.044064,
+                2.087686,
+                2.607632
+              ]
+            },
+            {
+              "Id": 1493110,
+              "Level": 10,
+              "Parameters": [
+                0.783173,
+                0.796501,
+                0.499069,
+                0.3621,
+                1.298987,
+                0.867,
+                2.232,
+                1.12336,
+                2.246244,
+                2.80568
+              ]
+            },
+            {
+              "Id": 1493111,
+              "Level": 11,
+              "Parameters": [
+                0.838456,
+                0.852725,
+                0.534297,
+                0.38766,
+                1.39068,
+                0.9282,
+                2.356,
+                1.202656,
+                2.404802,
+                3.003728
+              ]
+            },
+            {
+              "Id": 1493112,
+              "Level": 12,
+              "Parameters": [
+                0.893739,
+                0.908948,
+                0.569526,
+                0.41322,
+                1.482373,
+                0.9894,
+                2.48,
+                1.281952,
+                2.563361,
+                3.201776
+              ]
+            },
+            {
+              "Id": 1493113,
+              "Level": 13,
+              "Parameters": [
+                0.949021,
+                0.965172,
+                0.604754,
+                0.43878,
+                1.574067,
+                1.0506,
+                2.635,
+                1.361248,
+                2.721919,
+                3.399824
+              ]
+            },
+            {
+              "Id": 1493114,
+              "Level": 14,
+              "Parameters": [
+                1.004304,
+                1.021395,
+                0.639983,
+                0.46434,
+                1.66576,
+                1.1118,
+                2.79,
+                1.440544,
+                2.880478,
+                3.597872
+              ]
+            },
+            {
+              "Id": 1493115,
+              "Level": 15,
+              "Parameters": [
+                1.059587,
+                1.077619,
+                0.675211,
+                0.4899,
+                1.757453,
+                1.173,
+                2.945,
+                1.51984,
+                3.039036,
+                3.79592
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 11491,
+        "Name": "Alba del largo invierno",
+        "Description": "<color=#FFD780FF>Ataque Normal</color>\nRealiza hasta 5 disparos consecutivos con arco.\n\n<color=#FFD780FF>Ataque Cargado</color>\nRealiza un <color=#FFD780FF>Disparo Preciso</color> que inflige mayor daño y tiene mayor precisión.\nAl apuntar, el elemento Cryo se acumulará en la punta de la flecha, que al estar totalmente cargada con la fuerza del hielo, infligirá <color=#99FFFFFF>Daño Cryo</color>.\n\n<color=#FFD780FF>Ataque Descendente</color>\nDispara una lluvia de flechas desde el aire y desciende rápidamente mientras ataca a los enemigos a su paso, infligiendo Daño en el AdE al impactar contra el suelo.",
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_A_02",
+        "CdTime": 0
+      },
+      {
+        "GroupId": 14932,
+        "Proud": {
+          "Descriptions": [
+            "#Daño de habilidad {LAYOUT_MOBILE#por toque}{LAYOUT_PC#al pulsar una vez}{LAYOUT_PS#al pulsar una vez}|{param1:F1P}",
+            "Daño de habilidad al mantener pulsado|{param2:F1P}",
+            "#Daño Cryo de sacrocorona de la Estrella Albina|{param3:F1P}{NON_BREAK_SPACE}×2",
+            "Daño de Superconductor Estelar/Torbellino Estelar de sacrocorona de la Estrella Albina|{param4:F1P}/{param5:F1P}",
+            "Daño Cryo de 1er golpe|{param6:F1P}",
+            "#Daño Cryo de 2.º golpe|{param7:F1P}{NON_BREAK_SPACE}×2",
+            "Daño Cryo de 3er golpe|{param8:F1P}",
+            "#Daño Cryo de 4.º golpe|{param9:F1P}{NON_BREAK_SPACE}×3",
+            "#Daño Cryo de 5.º golpe|{param10:F1P}{NON_BREAK_SPACE}×3",
+            "Daño de Superconductor Estelar/Torbellino Estelar de 1er golpe|{param11:F1P}/{param12:F1P}",
+            "Daño de Superconductor Estelar/Torbellino Estelar de 2.º golpe|{param13:F1P}/{param14:F1P}",
+            "Daño de Superconductor Estelar/Torbellino Estelar de 3er golpe|{param15:F1P}/{param16:F1P}",
+            "Daño de Superconductor Estelar/Torbellino Estelar de 4.º golpe|{param17:F1P}/{param18:F1P}",
+            "Daño de Superconductor Estelar/Torbellino Estelar de 5.º golpe|{param19:F1P}/{param20:F1P}",
+            "#Duración de sacrocorona de la Estrella Albina|{param21:F1}{NON_BREAK_SPACE}s",
+            "#Duración de bendición de la gloria|{param22:F1}{NON_BREAK_SPACE}s",
+            "#TdE|{param23:F1}{NON_BREAK_SPACE}s"
+          ],
+          "Parameters": [
+            {
+              "Id": 1493201,
+              "Level": 1,
+              "Parameters": [
+                1.182,
+                1.576,
+                0.64,
+                0.336,
+                0.504,
+                0.626984,
+                0.328488,
+                0.797496,
+                0.294176,
+                0.354328,
+                0.433362,
+                0.650042,
+                0.454093,
+                0.681139,
+                0.551219,
+                0.826829,
+                0.630021,
+                0.945032,
+                0.768709,
+                1.153064,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493202,
+              "Level": 2,
+              "Parameters": [
+                1.27065,
+                1.6942,
+                0.688,
+                0.3612,
+                0.5418,
+                0.674008,
+                0.353125,
+                0.857308,
+                0.316239,
+                0.380903,
+                0.465864,
+                0.698796,
+                0.48815,
+                0.732225,
+                0.592561,
+                0.888841,
+                0.677273,
+                1.015909,
+                0.826363,
+                1.239544,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493203,
+              "Level": 3,
+              "Parameters": [
+                1.3593,
+                1.8124,
+                0.736,
+                0.3864,
+                0.5796,
+                0.721032,
+                0.377761,
+                0.91712,
+                0.338302,
+                0.407477,
+                0.498366,
+                0.747549,
+                0.522207,
+                0.78331,
+                0.633902,
+                0.950853,
+                0.724525,
+                1.086787,
+                0.884016,
+                1.326024,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493204,
+              "Level": 4,
+              "Parameters": [
+                1.4775,
+                1.97,
+                0.8,
+                0.42,
+                0.63,
+                0.78373,
+                0.41061,
+                0.99687,
+                0.36772,
+                0.44291,
+                0.541702,
+                0.812553,
+                0.567616,
+                0.851424,
+                0.689024,
+                1.033536,
+                0.787527,
+                1.18129,
+                0.960887,
+                1.44133,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493205,
+              "Level": 5,
+              "Parameters": [
+                1.56615,
+                2.0882,
+                0.848,
+                0.4452,
+                0.6678,
+                0.830754,
+                0.435247,
+                1.056682,
+                0.389783,
+                0.469485,
+                0.574204,
+                0.861306,
+                0.601673,
+                0.902509,
+                0.730365,
+                1.095548,
+                0.834778,
+                1.252167,
+                1.01854,
+                1.52781,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493206,
+              "Level": 6,
+              "Parameters": [
+                1.6548,
+                2.2064,
+                0.896,
+                0.4704,
+                0.7056,
+                0.877778,
+                0.459883,
+                1.116494,
+                0.411846,
+                0.496059,
+                0.606706,
+                0.910059,
+                0.63573,
+                0.953595,
+                0.771707,
+                1.15756,
+                0.88203,
+                1.323045,
+                1.076193,
+                1.61429,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493207,
+              "Level": 7,
+              "Parameters": [
+                1.773,
+                2.364,
+                0.96,
+                0.504,
+                0.756,
+                0.940476,
+                0.492732,
+                1.196244,
+                0.441264,
+                0.531492,
+                0.650042,
+                0.975064,
+                0.681139,
+                1.021709,
+                0.826829,
+                1.240243,
+                0.945032,
+                1.417548,
+                1.153064,
+                1.729596,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493208,
+              "Level": 8,
+              "Parameters": [
+                1.8912,
+                2.5216,
+                1.024,
+                0.5376,
+                0.8064,
+                1.003174,
+                0.525581,
+                1.275994,
+                0.470682,
+                0.566925,
+                0.693379,
+                1.040068,
+                0.726548,
+                1.089823,
+                0.881951,
+                1.322926,
+                1.008034,
+                1.512051,
+                1.229935,
+                1.844902,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493209,
+              "Level": 9,
+              "Parameters": [
+                2.0094,
+                2.6792,
+                1.088,
+                0.5712,
+                0.8568,
+                1.065873,
+                0.55843,
+                1.355743,
+                0.500099,
+                0.602358,
+                0.736715,
+                1.105072,
+                0.771958,
+                1.157937,
+                0.937073,
+                1.405609,
+                1.071036,
+                1.606554,
+                1.306806,
+                1.960209,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493210,
+              "Level": 10,
+              "Parameters": [
+                2.1276,
+                2.8368,
+                1.152,
+                0.6048,
+                0.9072,
+                1.128571,
+                0.591278,
+                1.435493,
+                0.529517,
+                0.63779,
+                0.780051,
+                1.170076,
+                0.817367,
+                1.226051,
+                0.992195,
+                1.488292,
+                1.134038,
+                1.701058,
+                1.383677,
+                2.075515,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493211,
+              "Level": 11,
+              "Parameters": [
+                2.2458,
+                2.9944,
+                1.216,
+                0.6384,
+                0.9576,
+                1.19127,
+                0.624127,
+                1.515242,
+                0.558934,
+                0.673223,
+                0.823387,
+                1.235081,
+                0.862776,
+                1.294164,
+                1.047316,
+                1.570975,
+                1.197041,
+                1.795561,
+                1.460548,
+                2.190822,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493212,
+              "Level": 12,
+              "Parameters": [
+                2.364,
+                3.152,
+                1.28,
+                0.672,
+                1.008,
+                1.253968,
+                0.656976,
+                1.594992,
+                0.588352,
+                0.708656,
+                0.866723,
+                1.300085,
+                0.908186,
+                1.362278,
+                1.102438,
+                1.653658,
+                1.260043,
+                1.890064,
+                1.537419,
+                2.306128,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493213,
+              "Level": 13,
+              "Parameters": [
+                2.51175,
+                3.349,
+                1.36,
+                0.714,
+                1.071,
+                1.332341,
+                0.698037,
+                1.694679,
+                0.625124,
+                0.752947,
+                0.920893,
+                1.38134,
+                0.964947,
+                1.447421,
+                1.171341,
+                1.757011,
+                1.338795,
+                2.008193,
+                1.633507,
+                2.450261,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493214,
+              "Level": 14,
+              "Parameters": [
+                2.6595,
+                3.546,
+                1.44,
+                0.756,
+                1.134,
+                1.410714,
+                0.739098,
+                1.794366,
+                0.661896,
+                0.797238,
+                0.975064,
+                1.462595,
+                1.021709,
+                1.532563,
+                1.240243,
+                1.860365,
+                1.417548,
+                2.126322,
+                1.729596,
+                2.594394,
+                20,
+                15,
+                15
+              ]
+            },
+            {
+              "Id": 1493215,
+              "Level": 15,
+              "Parameters": [
+                2.80725,
+                3.743,
+                1.52,
+                0.798,
+                1.197,
+                1.489087,
+                0.780159,
+                1.894053,
+                0.698668,
+                0.841529,
+                1.029234,
+                1.543851,
+                1.07847,
+                1.617706,
+                1.309146,
+                1.963718,
+                1.496301,
+                2.244451,
+                1.825685,
+                2.738527,
+                20,
+                15,
+                15
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 11492,
+        "Name": "Juicio sagrado de la estrella polar",
+        "Description": "#Revela la esencia de la trascendencia para infligir <color=#99FFFFFF>Daño Cryo en el AdE</color>, liberar su autoridad de distintas formas dependiendo de si se {LAYOUT_MOBILE#toca una vez}{LAYOUT_PC#pulsa una vez}{LAYOUT_PS#pulsa una vez} o se mantiene pulsado, y obtener diferentes {LINK#N11490001}<color=#FFD780FF>bendiciones</color>{/LINK}.\n\n<color=#FFD780FF>{LAYOUT_MOBILE#Un toque}{LAYOUT_PC#Pulsar una vez}{LAYOUT_PS#Pulsar una vez}</color>\nObtiene la bendición del <color=#FFD780FF>amor</color> e invoca la <color=#FFD780FF>sacrocorona de la Estrella Albina</color>, un legado de la corte real.\nLa <color=#FFD780FF>sacrocorona de la Estrella Albina</color> seguirá al personaje en uso e infligirá dos veces <color=#99FFFFFF>Daño Cryo en el AdE</color> a los enemigos cercanos cada 2{NON_BREAK_SPACE}s.\n{LINK#N11500004}<color=#FFD780FF>Esplendor: Destello Estelar</color>{/LINK}\nCada vez que la <color=#FFD780FF>sacrocorona de la Estrella Albina</color> realice un ataque, el segundo golpe de daño que inflija pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.\n\n<color=#FFD780FF>Mantener pulsado</color>\nObtiene la bendición de la <color=#FFD780FF>gloria</color> y hace uso de la sofisticada técnica de lanza heredada por la corte real.\nMientras esté en este modo, los Ataques Normales de Anastasia se convertirán en hasta 5 ataques consecutivos que realizará con la <color=#FFD780FF>Lanza Bendita: Dolgomernoye</color>, y que infligen <color=#99FFFFFF>Daño Cryo en el AdE</color>, el cual no puede sustituirse imbuyéndose de otro elemento. En este modo, no será posible realizar Ataques Cargados. Además, la RES a interrupción de Anastasia aumentará y podrá moverse sobre el agua.\n<color=#FFD780FF>Esplendor: Destello Estelar</color>\nAl realizar Ataques Normales con la <color=#FFD780FF>Lanza Bendita</color>, el último daño de cada golpe pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.",
+        "SpecialEnergyType": 0,
+        "Icon": "Skill_S_Anastasya_01",
+        "CdTime": 15
+      }
+    ],
+    "EnergySkill": {
+      "GroupId": 14939,
+      "Proud": {
+        "Descriptions": [
+          "Daño de habilidad de “Para el nuevo mundo”|{param1:F1P}",
+          "Aumento de daño de Destello Estelar de “Para el nuevo mundo”|{param2:F1P}",
+          "Daño adicional de Superconductor Estelar/Torbellino Estelar de sacrocorona de la Estrella Albina|{param3:F1P}/{param4:F1P}",
+          "Daño de Superconductor Estelar/Torbellino Estelar de “Triunfo”|{param5:F1P}/{param6:F1P}",
+          "Daño de Superconductor Estelar/Torbellino Estelar de “Amanecer de la noche eterna”|{param7:F1P}/{param8:F1P}",
+          "#Daño Cryo de 1.ª fase de “Condena”|{param9:F1P}{NON_BREAK_SPACE}×5",
+          "Daño de Superconductor Estelar/Torbellino Estelar de 1.ª fase de “Condena”|{param10:F1P}/{param11:F1P}",
+          "Daño de Superconductor Estelar/Torbellino Estelar de 2.ª fase de “Condena”|{param12:F1P}/{param13:F1P}",
+          "Daño de Superconductor Estelar/Torbellino Estelar de 3.ª fase de “Condena”|{param14:F1P}/{param15:F1P}",
+          "#Duración de “Para el nuevo mundo”|{param16:F1}{NON_BREAK_SPACE}s",
+          "#Duración de “Amanecer de la noche eterna”|{param17:F1}{NON_BREAK_SPACE}s",
+          "#TdE|{param18:F1}{NON_BREAK_SPACE}s",
+          "Energía Elemental|{param19:I}"
+        ],
+        "Parameters": [
+          {
+            "Id": 1493901,
+            "Level": 1,
+            "Parameters": [
+              2.004,
+              0.165,
+              0.112,
+              0.168,
+              2.226667,
+              3.34,
+              3.117333,
+              4.676,
+              0.2672,
+              0.668,
+              1.002,
+              1.113333,
+              1.67,
+              1.558667,
+              2.338,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493902,
+            "Level": 2,
+            "Parameters": [
+              2.1543,
+              0.18,
+              0.1204,
+              0.1806,
+              2.393667,
+              3.5905,
+              3.351133,
+              5.0267,
+              0.28724,
+              0.7181,
+              1.07715,
+              1.196833,
+              1.79525,
+              1.675567,
+              2.51335,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493903,
+            "Level": 3,
+            "Parameters": [
+              2.3046,
+              0.195,
+              0.1288,
+              0.1932,
+              2.560667,
+              3.841,
+              3.584933,
+              5.3774,
+              0.30728,
+              0.7682,
+              1.1523,
+              1.280333,
+              1.9205,
+              1.792467,
+              2.6887,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493904,
+            "Level": 4,
+            "Parameters": [
+              2.505,
+              0.21,
+              0.14,
+              0.21,
+              2.783333,
+              4.175,
+              3.896667,
+              5.845,
+              0.334,
+              0.835,
+              1.2525,
+              1.391667,
+              2.0875,
+              1.948333,
+              2.9225,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493905,
+            "Level": 5,
+            "Parameters": [
+              2.6553,
+              0.225,
+              0.1484,
+              0.2226,
+              2.950333,
+              4.4255,
+              4.130467,
+              6.1957,
+              0.35404,
+              0.8851,
+              1.32765,
+              1.475167,
+              2.21275,
+              2.065233,
+              3.09785,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493906,
+            "Level": 6,
+            "Parameters": [
+              2.8056,
+              0.24,
+              0.1568,
+              0.2352,
+              3.117333,
+              4.676,
+              4.364267,
+              6.5464,
+              0.37408,
+              0.9352,
+              1.4028,
+              1.558667,
+              2.338,
+              2.182133,
+              3.2732,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493907,
+            "Level": 7,
+            "Parameters": [
+              3.006,
+              0.255,
+              0.168,
+              0.252,
+              3.34,
+              5.01,
+              4.676,
+              7.014,
+              0.4008,
+              1.002,
+              1.503,
+              1.67,
+              2.505,
+              2.338,
+              3.507,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493908,
+            "Level": 8,
+            "Parameters": [
+              3.2064,
+              0.27,
+              0.1792,
+              0.2688,
+              3.562667,
+              5.344,
+              4.987733,
+              7.4816,
+              0.42752,
+              1.0688,
+              1.6032,
+              1.781333,
+              2.672,
+              2.493867,
+              3.7408,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493909,
+            "Level": 9,
+            "Parameters": [
+              3.4068,
+              0.285,
+              0.1904,
+              0.2856,
+              3.785333,
+              5.678,
+              5.299467,
+              7.9492,
+              0.45424,
+              1.1356,
+              1.7034,
+              1.892667,
+              2.839,
+              2.649733,
+              3.9746,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493910,
+            "Level": 10,
+            "Parameters": [
+              3.6072,
+              0.3,
+              0.2016,
+              0.3024,
+              4.008,
+              6.012,
+              5.6112,
+              8.4168,
+              0.48096,
+              1.2024,
+              1.8036,
+              2.004,
+              3.006,
+              2.8056,
+              4.2084,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493911,
+            "Level": 11,
+            "Parameters": [
+              3.8076,
+              0.318,
+              0.2128,
+              0.3192,
+              4.230667,
+              6.346,
+              5.922933,
+              8.8844,
+              0.50768,
+              1.2692,
+              1.9038,
+              2.115333,
+              3.173,
+              2.961467,
+              4.4422,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493912,
+            "Level": 12,
+            "Parameters": [
+              4.008,
+              0.336,
+              0.224,
+              0.336,
+              4.453333,
+              6.68,
+              6.234667,
+              9.352,
+              0.5344,
+              1.336,
+              2.004,
+              2.226667,
+              3.34,
+              3.117333,
+              4.676,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493913,
+            "Level": 13,
+            "Parameters": [
+              4.2585,
+              0.354,
+              0.238,
+              0.357,
+              4.731667,
+              7.0975,
+              6.624333,
+              9.9365,
+              0.5678,
+              1.4195,
+              2.12925,
+              2.365833,
+              3.54875,
+              3.312167,
+              4.96825,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493914,
+            "Level": 14,
+            "Parameters": [
+              4.509,
+              0.372,
+              0.252,
+              0.378,
+              5.01,
+              7.515,
+              7.014,
+              10.521,
+              0.6012,
+              1.503,
+              2.2545,
+              2.505,
+              3.7575,
+              3.507,
+              5.2605,
+              20,
+              14,
+              18,
+              50
+            ]
+          },
+          {
+            "Id": 1493915,
+            "Level": 15,
+            "Parameters": [
+              4.7595,
+              0.39,
+              0.266,
+              0.399,
+              5.288333,
+              7.9325,
+              7.403667,
+              11.1055,
+              0.6346,
+              1.5865,
+              2.37975,
+              2.644167,
+              3.96625,
+              3.701833,
+              5.55275,
+              20,
+              14,
+              18,
+              50
+            ]
+          }
+        ],
+        "Display": 0
+      },
+      "Id": 11495,
+      "Name": "Para el nuevo mundo",
+      "Description": "Dependiendo de la {LINK#N11490001}<color=#FFD780FF>bendición</color>{/LINK} que posea Anastasia, podrá usar la Habilidad Definitiva correspondiente y utilizar de distintas formas la autoridad del {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK}.\n\n<color=#FFD780FF>Para el nuevo mundo</color>\nSe puede usar cuando Anastasia posee la bendición del <color=#FFD780FF>amor</color>. Inflige <color=#99FFFFFF>Daño Cryo en el AdE</color> y detiene el contador de la duración de la sacrocorona de la Estrella Albina.\nDurante ese tiempo, aumentará el daño de las reacciones de Destello Estelar infligido por todos los personajes cercanos del equipo, y cuando la sacrocorona de la Estrella Albina ataque, infligirá una vez adicional <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de Superconductor Estelar. Cuando Anastasia salga del campo de batalla, se <color=#FFD780FF>sellará</color> a sí misma y, al terminar el <color=#FFD780FF>sello</color>, podrá usar la Habilidad Elemental especial de desellado {LINK#N11490003}<color=#FFD780FF>Edicto Estrellalbina: Triunfo</color>{/LINK}.\n\n<color=#FFD780FF>Amanecer de la noche eterna</color>\nSe puede usar cuando Anastasia posee la bendición de la <color=#FFD780FF>gloria</color>. Libera el poder de la <color=#FFD780FF>Lanza Bendita</color> para infligir <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de Superconductor Estelar y detener el contador de la duración de la bendición.\nAdemás, Anastasia <color=#FFD780FF>sellará</color> a los demás personajes del equipo, hasta un máximo de 3 personajes, y al terminar el <color=#FFD780FF>sello</color>, podrá usar la Habilidad Elemental especial de desellado {LINK#N11490004}<color=#FFD780FF>Edicto Estrellalbina: Condena</color>{/LINK}.\n\n<color=#FFD780FF>Esplendor: Destello Estelar</color>\nTodo el daño de Superconductor Estelar mencionado anteriormente pasará a ser <color=#99FFFFFF>Daño Cryo en el AdE</color> considerado como daño de la reacción de Destello Estelar correspondiente.",
+      "SpecialEnergyType": 0,
+      "Icon": "Skill_E_Anastasya_01",
+      "CdTime": 18
+    },
+    "Inherents": [
+      {
+        "GroupId": 14921,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1492101,
+              "Level": 1,
+              "Parameters": [
+                0.12,
+                20,
+                8
+              ]
+            }
+          ],
+          "Display": 1
+        },
+        "Id": 1492101,
+        "Name": "Majestuosidad de la noche radiante",
+        "Description": "#Después de que Anastasia use su Habilidad Elemental, <color=#FFD780FF>Juicio sagrado de la estrella polar</color>, todos los miembros del equipo obtienen durante 20{NON_BREAK_SPACE}s el efecto de <color=#FFD780FF>condecoración</color>, el cual aumenta en un 12% el Daño CRIT.\nCuando un personaje del equipo sea {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK}, hasta 8{NON_BREAK_SPACE}s después de que finalice el sello, la <color=#FFD780FF>condecoración</color> que posee se repartirá temporalmente a partes iguales entre los personajes que no estén <color=#FFD780FF>sellados</color>.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Anastasya_05"
+      },
+      {
+        "GroupId": 14922,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1492201,
+              "Level": 1,
+              "Parameters": [
+                1,
+                0.1
+              ]
+            }
+          ],
+          "Display": 1
+        },
+        "Id": 1492201,
+        "Name": "Duelo por los caídos",
+        "Description": "#Cuando Anastasia esté en el equipo, las reacciones de Destello Estelar causadas por todos los miembros del equipo obtendrán respectivamente los siguientes efectos:\n·<color=#FFD780FF>Superconductor Estelar</color>: cada vez que el campo estrellapolar otorgue una bonificación, esta se potenciará aún más y, al crear un prisma brilloestelar, el campo estrellapolar también otorgará de inmediato una bonificación.\n·<color=#FFD780FF>Torbellino Estelar</color>: los vórtices brilloestelares y los vórtices errantes subirán a nivel{NON_BREAK_SPACE}2 en cuanto sean creados. Este efecto solo puede activarse una vez por segundo. Además, aumenta en un 10% el coeficiente base de la reacción de Torbellino Estelar.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Anastasya_06"
+      },
+      {
+        "GroupId": 14923,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1492301,
+              "Level": 1,
+              "Parameters": [
+                8,
+                0.007,
+                0.14
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 1492301,
+        "Name": "Bendición fulgorestelar: Retorno inmaculado",
+        "Description": "#Al estar dentro de un {LINK#N11330003}<color=#FFD780FF>campo estrellapolar</color>{/LINK} o durante 8{NON_BREAK_SPACE}s después de que un personaje del equipo cause una reacción de Torbellino Estelar en las cercanías, Anastasia entrará en el estado de <color=#FFD780FF>esplendor: Superconductor Estelar</color> o el de <color=#FFD780FF>esplendor: Torbellino Estelar</color>, respectivamente.\nCuando un personaje del equipo cause una reacción de Superconductor o Torbellino Cryo, esta se transformará respectivamente en una reacción de Superconductor Estelar o Torbellino Estelar. El daño base de estas reacciones de los personajes del equipo aumentará en un 0.7% por cada 100{NON_BREAK_SPACE}pts. de ATQ que tenga Anastasia. Como máximo, dicho daño puede aumentar en un 14% de esta manera.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Anastasya_07"
+      },
+      {
+        "GroupId": 14925,
+        "Proud": {
+          "Descriptions": [],
+          "Parameters": [
+            {
+              "Id": 1492501,
+              "Level": 1,
+              "Parameters": [
+                0.05
+              ]
+            }
+          ],
+          "Display": 0
+        },
+        "Id": 1492501,
+        "Name": "Gracia de las nieves",
+        "Description": "Al encontrarse en Snezhnaya (excluyendo Nod Krai), los personajes del equipo recuperarán Vida progresivamente cuando no estén en combate. Este efecto no se activará en dominios, Dominios de la cruzada o en la Espiral del Abismo.\nAdemás, mientras Anastasia esté en el equipo, la energía del Ojo de las Grayas no disminuirá. Si su energía es inferior al 30%, se restaurará de inmediato hasta el 30%.",
+        "SpecialEnergyType": 0,
+        "Icon": "UI_Talent_S_Anastasya_08"
+      }
+    ],
+    "Talents": [
+      {
+        "Id": 1491,
+        "Name": "Al pasado y a los corazones que siguen brillando",
+        "Description": "#Fortalece el talento de ascensión {LINK#P1492101}<color=#FFD780FF>Majestuosidad de la noche radiante</color>{/LINK}, de manera que el efecto de <color=#FFD780FF>condecoración</color> también aumenta en un 15% el ATQ de los personajes <color=#99FFFFFF>Cryo</color>, y en 60{NON_BREAK_SPACE}pts. la Maestría Elemental de los personajes de otros tipos elementales.\nAdemás, cuando un personaje esté {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK} y su <color=#FFD780FF>condecoración</color> se reparta equitativamente, dicho personaje no perderá su propia <color=#FFD780FF>condecoración</color>. Cuando Anastasia se selle a sí misma por medio de su Habilidad Definitiva, <color=#FFD780FF>Para el nuevo mundo</color>, la <color=#FFD780FF>condecoración</color> que se reparta equitativamente entre cada uno de los demás personajes pasará a ser el 300% de la cantidad original.",
+        "Icon": "UI_Talent_S_Anastasya_01"
+      },
+      {
+        "Id": 1492,
+        "Name": "Al duro invierno y a quienes han bebido su frío amargo",
+        "Description": "#Tras usar la Habilidad Elemental, <color=#FFD780FF>Juicio sagrado de la estrella polar</color>, otorga los siguientes efectos respectivamente según la bendición que posea Anastasia:\n·<color=#FFD780FF>Amor</color>: el Daño CRIT de la reacción de Destello Estelar infligido por todos los personajes cercanos del equipo aumenta un 50% durante 30{NON_BREAK_SPACE}s.\n·<color=#FFD780FF>Gloria</color>: los Ataques Normales de Anastasia, su Habilidad Definitiva, <color=#FFD780FF>Amanecer de la noche eterna</color>, y su Habilidad Elemental de desellado, {LINK#N11490004}<color=#FFD780FF>Edicto Estrellalbina: Condena</color>{/LINK}, infligen un 130% del daño original durante 15{NON_BREAK_SPACE}s.\n\nAdemás, el daño de Destello Estelar infligido por todos los personajes cercanos del equipo {LINK#N11190007}<color=#FFD780FF>asciende</color>{/LINK} en un 5%.",
+        "Icon": "UI_Talent_S_Anastasya_02"
+      },
+      {
+        "Id": 1493,
+        "Name": "Hacia las noches blancas, prendiendo fuego a nuestro dolor",
+        "Description": "#Aumenta el nivel de habilidad de <color=#FFD780FF>{LINK#S11495}Para el nuevo mundo{/LINK}</color>{NON_BREAK_SPACE}+3.\nPuede ser aumentado hasta Niv.{NON_BREAK_SPACE}15.",
+        "Icon": "UI_Talent_U_Anastasya_01",
+        "ExtraLevel": {
+          "Index": 9,
+          "Level": 3
+        }
+      },
+      {
+        "Id": 1494,
+        "Name": "Hacia los tiranos, cantando el himno de la rebelión",
+        "Description": "Fortalece el efecto de <color=#FFD780FF>{LINK#P1492101}condecoración{/LINK}{LINK#T1491}{/LINK}</color>, de manera que los efectos de aumento de Daño CRIT, ATQ y Maestría Elemental pasan a ser el 130% de los originales.",
+        "Icon": "UI_Talent_S_Anastasya_03"
+      },
+      {
+        "Id": 1495,
+        "Name": "Adelante, que lo podrido se reduzca a cenizas",
+        "Description": "#Aumenta el nivel de habilidad de <color=#FFD780FF>{LINK#S11492}Juicio sagrado de la estrella polar{/LINK}</color>{NON_BREAK_SPACE}+3.\nPuede ser aumentado hasta Niv.{NON_BREAK_SPACE}15.",
+        "Icon": "UI_Talent_U_Anastasya_02",
+        "ExtraLevel": {
+          "Index": 2,
+          "Level": 3
+        }
+      },
+      {
+        "Id": 1496,
+        "Name": "Miren hacia arriba, pues pronto se alzará un alba impoluta",
+        "Description": "#Tras usar la Habilidad Elemental, <color=#FFD780FF>Juicio sagrado de la estrella polar</color>, otorga los siguientes efectos respectivamente según la bendición que posea Anastasia:\n·<color=#FFD780FF>Amor</color>: la próxima vez que otro personaje entre al campo de batalla, se activará un efecto equivalente al de {LINK#N11490003}<color=#FFD780FF>Edicto Estrellalbina: Triunfo</color>{/LINK} que infligirá un 200% del daño original. Además, el daño de Destello Estelar que inflijan todos los personajes cercanos del equipo <color=#FFD780FF>ascenderá</color> en un 10%.\n·<color=#FFD780FF>Gloria</color>: la próxima vez que se {LAYOUT_MOBILE#toque}{LAYOUT_PC#pulse una vez}{LAYOUT_PS#pulse una vez} la Habilidad Elemental, se activará un efecto equivalente al de la fase 3 de {LINK#N11490004}<color=#FFD780FF>Edicto Estrellalbina: Condena</color>{/LINK} que infligirá un 250% del daño original. Si no hay ningún otro personaje {LINK#N11490002}<color=#FFD780FF>sellado</color>{/LINK}, se considerará que este ataque de Anastasia posee la {LINK#P1492101}<color=#FFD780FF>condecoración</color>{/LINK} de todos los miembros del equipo. Estos efectos se anularán una vez que termine el <color=#FFD780FF>sello</color> de los demás personajes del equipo. Además, el daño de Destello Estelar de Anastasia {LINK#N11190007}<color=#FFD780FF>ascenderá</color>{/LINK} en un 20%.\n\nLos efectos mencionados anteriormente duran 30{NON_BREAK_SPACE}s y solo pueden activarse una vez cada 15{NON_BREAK_SPACE}s.",
+        "Icon": "UI_Talent_S_Anastasya_04"
+      }
+    ]
+  },
+  "FetterInfo": {
+    "Title": "La Coronaescarcha Renacida",
+    "Detail": "La Zarina de toda Snezhnaya, aquella a quien los Fatui guardan lealtad, así como la Arconte Cryo que juró rebelarse contra el Orden Celestial.",
+    "Association": 15,
+    "Native": "Corte de la Estrella Albina",
+    "BirthMonth": 12,
+    "BirthDay": 22,
+    "VisionBefore": "Cryo",
+    "VisionAfter": "Cryo",
+    "VisionOverrideUnlocked": "Visión",
+    "ConstellationBefore": "Autocratrix Anastasis",
+    "ConstellationAfter": "Autocratrix Anastasis",
+    "CvChinese": "刘校妤",
+    "CvJapanese": "戸松遥",
+    "CvEnglish": "Lara Korba",
+    "CvKorean": "Oh Eun-soo",
+    "CookBonus": {
+      "OriginItemId": 132028,
+      "ItemId": 132061,
+      "InputList": [
+        100084,
+        100080,
+        101281,
+        101280
+      ]
+    },
+    "Fetters": [
+      {
+        "Title": "Hola...",
+        "Context": "Yo, Anastasia Fiódorovna Snezhnaya, la Zarina, soberana y protectora de toda Snezhnaya, te doy la bienvenida... No importa, no hace falta perder el tiempo con formalidades. Puedes llamarme Nastasia."
+      },
+      {
+        "Title": "Charla - Paisaje",
+        "Context": "Mira. Este mundo sigue siendo hermoso."
+      },
+      {
+        "Title": "Charla - Penas",
+        "Context": "La tristeza también puede ser serena. Se instala en nuestro corazón, pero no nos impide amar a las personas que tenemos delante."
+      },
+      {
+        "Title": "Charla - Crudo invierno",
+        "Context": "El filo gélido del viento se desvanece... La furia del invierno no despierta en vano. Sabe que su reinado está por terminar."
+      },
+      {
+        "Title": "Cuando llueve...",
+        "Context": "Puedo congelar la lluvia si no te gusta."
+      },
+      {
+        "Title": "Cuando nieva...",
+        "Context": "Está nevando. En Snezhnaya, cuando llega este momento, la gente siempre se reúne alrededor del fuego para entrar en calor."
+      },
+      {
+        "Title": "Qué sol hace...",
+        "Context": "Escarcha y sol. Un día espléndido."
+      },
+      {
+        "Title": "En el desierto...",
+        "Context": "En realidad, el desierto y los campos nevados se parecen bastante. Ambos son vastos, solemnes y desolados. Incluso el dios que antaño reinó aquí cayó en una profunda tristeza por amor."
+      },
+      {
+        "Title": "Buenos días...",
+        "Context": "Buenos días. Pidámosle a Dánica que nos prepare un té bien fresco y unos refrigerios."
+      },
+      {
+        "Title": "Buenas tardes...",
+        "Context": "Buenas tardes. ¿Tienes sueño? Entonces, duerme un ratito. Yo saldré a dar un paseo."
+      },
+      {
+        "Title": "Buenas noches... (I)",
+        "Context": "Buenas noches. Se hizo tarde sin que me diera cuenta. Será mejor que descansemos."
+      },
+      {
+        "Title": "Buenas noches... (II)",
+        "Context": "Buenas noches. Que los sueños más hermosos se posen junto a tu almohada, suaves como la nieve más fina."
+      },
+      {
+        "Title": "Sobre Anastasia - Gemas",
+        "Context": "Estoy acostumbrada a despertar antes que mis asistentes. Cuando no tengo asuntos oficiales que atender, elijo algunos cristales en bruto y los tallo poco a poco bajo la tenue luz. Los cristales son honestos: no mienten ni adulan, ni tampoco hace falta adivinar sus intenciones. Su dureza o fragilidad queda clara en cuanto los golpeas con el cincel."
+      },
+      {
+        "Title": "Sobre Anastasia - El deber de la Zarina",
+        "Context": "La corona de Monómaco pesa sobre mi frente... Él entendía el amor como un perdón y una indulgencia sin límites. Derramar lágrimas y perdonar siempre es fácil. Yo no perdono ni absuelvo, pues mi deber es guiar a mis súbditos."
+      },
+      {
+        "Title": "#Sobre nosotr{F#a}{M#o}s - Testigo",
+        "Context": "#Que los demás digan lo que quieran. Tú has sido testigo de mis pecados e ideales, y yo he contemplado tu gloria y pasión, que no se apagaron ni siquiera durante tus penurias a lo largo de las Siete Naciones. Ahora que la ventisca se ha apaciguado y el mundo, al menos por ahora, está en manos de la humanidad, caminemos como compañer{F#as}{M#os} y veamos cómo avanza hacia un nuevo amanecer."
+      },
+      {
+        "Title": "#Sobre nosotr{F#a}{M#o}s - El futuro",
+        "Context": "Sé que aún falta mucho para alcanzar un mundo en el que nadie vuelva a llorar. Aunque el Orden Celestial desapareciera, el sufrimiento no lo haría, y la amenaza del Abismo sigue siendo enorme. Por fortuna, este mundo nos tiene a ti y a mí, además de a innumerables personas que anhelan vivir en paz. Mientras haya vida, habrá felicidad. Nos aguardan posibilidades infinitas. ¡Así es, infinitas!"
+      },
+      {
+        "Title": "Sobre la Cuña Estelar...",
+        "Context": "La Cuña Estelar... El legado que el Tercer Descendido dejó a este mundo. Los niños que tienen sueños jamás debieron verse obligados a someterse a un destino sombrío, caprichoso y cruel. Tampoco debieron convertirse en Alógenes para satisfacer las ambiciones egoístas y codiciosas de otros."
+      },
+      {
+        "Title": "¿Algo que decir? - Fatui",
+        "Context": "El nombre “Fatui” fue idea de Vit. Varios aristócratas feéricos que me acusaron de rebelión me llamaron “fatua advenediza”. Adopté ese nombre porque al principio creí que Vit pretendía burlarse de ellos. Solo más tarde me explicó que la Universitas Magistrorum utilizaba ese término como símbolo de “trascendencia”... Ah, mis astutos niños."
+      },
+      {
+        "Title": "¿Algo que decir? - Trueno",
+        "Context": "El otro día, Dánica trajo una novela de Inazuma que traducía “la Kniazhna Sanguinaria y Terrible” como “la Kniazhna Tronadora”. El error de lectura parecía evidente, pero, pensándolo mejor, es probable que, en esa nación, el trueno sí represente una majestuosidad aterradora."
+      },
+      {
+        "Title": "Un dato curioso...",
+        "Context": "En Snezhnaya crece una planta llamada flor frigifeérica que florece a su debido tiempo sin importar cuán cruel sea la ventisca. Vesiushka me contó que, en la simbología de las flores, simboliza la resiliencia paciente y la esperanza inextinguible. Y aunque el lenguaje floral llegó a nuestra nación a través de Fontaine y nunca escuché tal expresión en tiempos de Monómaco, es una descripción verdaderamente acertada. La tierra, sepultada bajo el hielo y la nieve, cobra vida con mayor fuerza una vez que cambia la estación."
+      },
+      {
+        "Title": "Sobre El Bufón...",
+        "Context": "Vit, hijo mío... Ha cargado con demasiados pecados y castigos que debieron ser míos, y aun así nunca derramó una sola lágrima. No puedo ofrecerle una recompensa digna de él, salvo un mundo nuevo en el que nadie vuelva a llorar."
+      },
+      {
+        "Title": "Sobre El Capitán...",
+        "Context": "El mundo ha ganado un héroe una vez más, y yo he perdido a un hijo una vez más."
+      },
+      {
+        "Title": "Sobre El Doctor...",
+        "Context": "Zandik fue leal. Eso es todo lo que diré al respecto."
+      },
+      {
+        "Title": "Sobre La Damisela...",
+        "Context": "Cuando Golúbushka llegó volando a mi corte, al principio quise quedármela y conservar su luz lunar en el palacio invernal. Pero su canto era demasiado luminoso, demasiado lejano, como la luz de la luna que se derrama bajo los abedules blancos en una noche despejada y sin viento.\nEs mejor dejarla volar en libertad. El amor es de todos, al igual que las canciones y la luz de la luna."
+      },
+      {
+        "Title": "Sobre La Sota...",
+        "Context": "No me molesta que Los Once persigan sus propios ideales. Después de todo, el propósito original de la Casa de la Hoguera era ofrecer refugio a los niños desplazados que habían perdido a sus seres queridos. Sin embargo, el amor incondicional es, en última instancia, un ideal poco realista. El amor siempre exige sacrificios, y solo quien los hace conoce el verdadero precio que debe pagar... Si ella está dispuesta a sacrificarse a cambio de la independencia de la Casa, se lo permitiré."
+      },
+      {
+        "Title": "Sobre El Gallo...",
+        "Context": "Mirko Radovídovich nació para la política. No tienes por qué tomarte al pie de la letra todo lo que diga cuando hables con él, y mucho menos buscar significados ocultos en sus discursos poco sinceros. Lleva quinientos años moviéndose por los pasillos del poder. Para él, tanto la verdad como la mentira son simples herramientas que sabe manejar con destreza.\nPero no hay motivo para dudar de su lealtad. Todos sus planes y concesiones, su crueldad y ambición, los pone al servicio de esta nación y de su gente. En cuanto a esos recursos cuestionables y las intenciones ocultas que no desea que vea, simplemente haré la vista gorda."
+      },
+      {
+        "Title": "Sobre La Títere...",
+        "Context": "Marínochka... Marionette Guillotin. Cuando llegó por primera vez, era mucho más reservada de lo que es ahora. Se encerraba todo el día en la Real Armería de Snezhnaya para hacer sus investigaciones, y solo cuando sus colegas la provocaban corría a mí, llena de furia, a quejarse. Últimamente, su tendencia a decir una cosa y querer decir otra ha disminuido considerablemente. No sé el motivo, pero ese cambio le sienta bien.\nAh, sí, también se le da muy bien preparar pasteles. Siempre se puede confiar en alguien de Fontaine para esas cosas."
+      },
+      {
+        "Title": "Sobre Signora...",
+        "Context": "Muchos consideran que el odio es una carga dolorosa que no hace más que atormentar el alma. Pero, para Rosalyne, el odio era la llama que mantenía su vida. El amor nunca podría aplacar el odio, y ella tampoco había dejado de amar. Más bien, ocultó su amor en ese odio, dejando que ambos ardieran con la misma intensidad y sinceridad, hasta el punto de no poder distinguir el uno del otro.\nAmó y odió con todo el alma hasta el final, como una polilla que vuela hacia la luz del fuego y arde entre las llamas que se elevan. Y tal vez, solo tal vez, desde hace mucho sabía que no le aguardaba un final más feliz que ese."
+      },
+      {
+        "Title": "Sobre El Regatero...",
+        "Context": "La gente suele envidiar en secreto a Feofán Serguéievich, pues creen que el cargo de ministro de Finanzas no implica más que una vida de lujos y excesos sin límite. Hubo una época en la que tenía un aspecto tan deplorable que le ordené dejar de trabajar y de fumar, y tomarse medio mes de vacaciones en el extranjero. Repartí sus responsabilidades administrativas entre varios funcionarios que llevaban días codiciando su puesto, convencidos de ser personas astutas y capaces. Al final, apenas aguantaron tres días en la oficina de Feofán. Para la noche del cuarto día, ya tenía sobre mi escritorio sus cartas de renuncia, todas impecablemente ordenadas y acompañadas de súplicas para que les perdonara la vida. Cuando regresó, Feofán se quedó mirando el informe de pérdidas y pasó siete días enteros fumando un cigarrillo tras otro. Desde entonces, nunca más lo he obligado a tomarse vacaciones."
+      },
+      {
+        "Title": "Sobre Nobile...",
+        "Context": "Ser demasiado competitivo puede ser perjudicial. Cuando alguien tiene demasiadas ansias de ganar, siente la impulsividad de mostrar sus verdaderas habilidades. Así, los demás terminan descubriendo que ese es todo su potencial y que no hay nada más. Disfrutar de la batalla y saber luchar no son lo mismo. Ajax todavía es muy joven, pero al menos aprende rápido."
+      },
+      {
+        "Title": "Sobre Barbatos...",
+        "Context": "Debería beber un poco menos."
+      },
+      {
+        "Title": "Sobre Morax...",
+        "Context": "Lo lamento, pero no puedo responder a tus preguntas sobre el pasado de Morax. Es parte del contrato que firmé con él. Además, se trata de acontecimientos históricos que no puedo corroborar personalmente, pues ocurrieron mucho antes de que yo naciera.\nSi quieres saber qué opino de él, mi respuesta es muy sencilla: puedes confiar plenamente en su voluntad y su capacidad para proteger Liyue."
+      },
+      {
+        "Title": "Sobre Beelzebul...",
+        "Context": "Ya sean dioses o humanos, todos aquellos que anhelan una felicidad eterna han tenido que soportar un dolor y un sufrimiento irreparables.\nPero ¿qué es la eternidad? Si el precio que hay que pagar es renunciar al amor, a la felicidad del mundo de los mortales y hasta distanciarse de los propios sentimientos... ¿En qué se diferenciaría esta eternidad del destino que los hizo sufrir en primer lugar?\nEs una fortuna que hayas despertado a la hermana de mi amiga... y una lástima que el creador de este mundo aún duerma, sumido en su trágico y antiguo sueño."
+      },
+      {
+        "Title": "Sobre Buer...",
+        "Context": "¿Mahakusaladhamma, la Bendecida por la Sabiduría? Espera, algo no cuadra. La Buer que yo recuerdo era..."
+      },
+      {
+        "Title": "Sobre Egeria...",
+        "Context": "Misericordiosa, bondadosa, cruel, débil... Era mi amiga."
+      },
+      {
+        "Title": "Sobre Foçalors...",
+        "Context": "Quién diría que aquella gentil doncella que una vez siguió a Egeria acabaría tramando un plan tan brillante... Como suelen decir en Snezhnaya: “Los sabios lloran, mientras que los necios se regocijan”. Era demasiado inteligente y demasiado cruel consigo misma. Ya había derramado todas sus lágrimas. Sí, esa es la Maestra de Todas las Aguas."
+      },
+      {
+        "Title": "Sobre Haborym...",
+        "Context": "Quienes han llevado este nombre siempre han sido guerreros que se atrevieron a encender el sol con sus cuerpos mortales. Mavuika no es la excepción."
+      },
+      {
+        "Title": "Sobre Dánica...",
+        "Context": "Después de recorrer numerosas naciones, ella aún decidió dedicar su vida a mí. Por ello, le confiaré mis asuntos privados con la misma confianza.\nSi tuviera que reprocharle algo a Dánechka... sería que es demasiado reservada cuando está conmigo. Su rigurosidad con el protocolo supera incluso a la de su abuela. Una vez le dije que no tenía por qué ser tan rígida en mi presencia. Acto seguido, se inclinó para disculparse y prometió hacer todo lo posible por corregirlo... para luego comportarse con más rigidez que nunca."
+      },
+      {
+        "Title": "Sobre Vesna...",
+        "Context": "Muchos dicen que no se puede disfrutar de un gulash grasiento con guantes de terciopelo. Pero eso depende, sin duda, de la educación y la técnica. En ese sentido, Vesiushka es toda una experta. A pesar de su apetito siempre voraz, nunca se mancha los dedos.\nPor supuesto, no me refiero únicamente a sus modales en la mesa."
+      },
+      {
+        "Title": "Sobre Mitya...",
+        "Context": "Un investigador tranquilo, meticuloso y diligente. Siempre que viene a presentarme un informe, su conducta es tan intachable que no encuentro el menor defecto.\n... ¿Eh? ¿Hay algo que haya pasado por alto en mi valoración?"
+      },
+      {
+        "Title": "Sobre Vodyanitsa...",
+        "Context": "Su voz es melancólica, pero luminosa, como un arroyo invernal que fluye en silencio. No importa cómo me vean los nixies, al menos, la canción de esta joven merece todo mi cariño."
+      },
+      {
+        "Title": "Sobre Odette...",
+        "Context": "Vi bailar a su madre. Era serena, ligera y elegante, como la nieve al caer sobre el agua. Ella baila de otra manera: con determinación, pasión y entregándose por completo al escenario, incluso con su propia vida. Gira sobre sí misma, pero no deja espacio ni para el amor ni para el odio.\nPor eso, no tengo intención de dejar que herede ningún título. Al menos, no por ahora."
+      },
+      {
+        "Title": "Sobre Noy...",
+        "Context": "Cuando ascendí al trono, el týsiatski fue uno de los primeros señores en acudir a Snezhnogrado para solicitar una audiencia. Apoyó públicamente todas las reformas que introduje. A cambio, su única petición fue conservar su título y seguir protegiendo Protacrópolis en nombre de Snezhnaya.\nLos nobles de antaño como él siempre albergan ciertas obsesiones secretas. Mientras estas no perjudiquen a los hijos de Snezhnaya, no hay nada de malo en dejar que actúe como mejor le parezca."
+      },
+      {
+        "Title": "Más sobre Anastasia (I)",
+        "Context": "La soberana llamada Anastasia Fiódorovna Snezhnaya es fría y distante. En cuanto a Nastasia, lo que has visto es casi todo lo que hay. Entonces, ¿por dónde quieres que empiece?"
+      },
+      {
+        "Title": "Más sobre Anastasia (II)",
+        "Context": "#Si sueles tomar café con la gente de Snezhnaya, probablemente ya sepas que acostumbran a añadirle generosas cucharadas de aguafuego y smetana para entrar en calor durante los nevados días de invierno. Yo, en cambio, prefiero tomarlo sin nada. Su sabor amargo y puro basta para mantenerte lo suficientemente despiert{F#a}{M#o} como para recordar exactamente lo que has bebido. Claro que, si no estás acostumbrad{F#a}{M#o}, tienes el azucarero ahí mismo. Adelante, sírvete."
+      },
+      {
+        "Title": "Más sobre Anastasia (III)",
+        "Context": "Creo que hablar de amor sin sentirlo no tiene sentido. Ni siquiera todas las palabras elegantes del mundo pueden ocultar un alma vacía. Quienes más hablan de amor probablemente nunca han amado de verdad a nadie. Simplemente están embriagados de sus propias fantasías románticas y autocomplacientes.\nEl amor verdadero debe descender a la tierra, como la nieve que cae sobre los hombros de cada persona. Ya sea el amor por alguien que ocupa un lugar en tu corazón o por el mundo entero, llevar el amor a la práctica siempre es mucho más difícil que imaginarlo."
+      },
+      {
+        "Title": "Más sobre Anastasia (IV)",
+        "Context": "Después de hablar con el Orden Celestial, tengo más claro que nunca que somos polos opuestos y que no existe posibilidad de reconciliación. Dice amar profundamente al mundo, pero, al mismo tiempo, sostiene que sus creaciones jamás deben tener la oportunidad de decidir su destino, tengan o no la voluntad y la fuerza para defenderse. Erigió los muros que protegen este mundo con la sangre de innumerables personas. Y ahora que esos muros se derrumban, pretende acabar precisamente con quienes solo queremos salvarnos. No afirmaré que mi amor sea el único legítimo y verdadero, pero sé que su ley es injusta.\nNo hay futuro para él, pero quienes viven en este mundo sí que tienen aún un mañana por delante. Si logran vivir felices, el amor habrá triunfado. Sí, esa es mi convicción. Nada que impida alcanzar la felicidad puede considerarse amor."
+      },
+      {
+        "Title": "Más sobre Anastasia (V)",
+        "Context": "Disculpa, no era mi intención abordar un tema tan serio. Me cuesta hablar de estas cosas con mi gente, pues ya les he causado suficiente sufrimiento. Has viajado por las Siete Naciones y has presenciado las alegrías y las tristezas de incontables personas, pero el fuego de tu corazón nunca deja de arder con fuerza. No busco tu aprobación, aunque quizá puedas entender mis decisiones.\n... Ah, hemos conversado tanto que nuestro café ya está frío. Tomémonos otra taza. Y, por favor, ponle una cucharada de azúcar a la mía."
+      },
+      {
+        "Title": "Aficiones de Anastasia...",
+        "Context": "Amo este mundo entero. Me gustaría que todos fueran felices."
+      },
+      {
+        "Title": "Preocupaciones de Anastasia...",
+        "Context": "El Orden Celestial sigue existiendo... Ah. ¿No era ese el asunto tan importante por el que preguntabas? Déjame pensar... Sí, claro. El título oficial que el ministro domovói de la Oficina de Ceremonias me ha otorgado se ha ido alargando con los años, hasta el punto de que ya no soy capaz de recordarlo. Por suerte, Dánica siempre está a la altura de esa tarea, y la etiqueta imperial tampoco exige que me presente de ese modo."
+      },
+      {
+        "Title": "Comida que más le gusta...",
+        "Context": "#Manzanas asadas con miel. Carne estofada acompañada de encurtidos. Agua de grosella escarchada. Y café, un café bien cargado, preparado con solo cinco tacitas por cada 500{NON_BREAK_SPACE}gramos. Es excepcionalmente revitalizante. Deberías probarlo alguna vez."
+      },
+      {
+        "Title": "Comida que menos le gusta...",
+        "Context": "Los frutos de los árboles, las plantas del campo y el ganado de todas las tierras son regalos que el mundo nos ha concedido. Debemos recibirlos con alegría y gratitud.\nLo que quiero decir es que la comida existe para mantenernos con vida y brindarnos calidez y consuelo, no para satisfacer la vanidad. Tengo poca paciencia para los platos cuyos ingredientes se pican hasta quedar irreconocibles solo por motivos estéticos y luego se cubren con salsas tan espesas que ni siquiera permiten apreciar su sabor original... Tampoco me agrada la costumbre de utilizar decenas de kilos de ingredientes costosos para reducirlos hasta obtener apenas un sorbo de sopa... Esas cosas me aburren."
+      },
+      {
+        "Title": "Al recibir un regalo (I)",
+        "Context": "Qué bonito detalle. Aprecio mucho tu consideración."
+      },
+      {
+        "Title": "Al recibir un regalo (II)",
+        "Context": "Gracias por tomarte la molestia."
+      },
+      {
+        "Title": "Al recibir un regalo (III)",
+        "Context": "Ya veo. Así que este es el poder con el que pretendes rechazar este mundo... ¿Eh? ¿Que esto es comida? ¿Y dices que es para mí?"
+      },
+      {
+        "Title": "Cumpleaños...",
+        "Context": "“Feliz cumpleaños. Que tus cielos siempre estén despejados y radiantes, y que tu sonrisa siga irradiando amor por siempre. Que tu corazón, que alguna vez alegró a otro corazón solitario y agradecido, goce siempre de felicidad y buena salud”.\nY ahora lo volveré a decir, pero con mis propias palabras: feliz cumpleaños. Que mañana seas más feliz que ayer."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Introducción",
+        "Context": "No sigo adelante solo por mí, sino por todos los que me acompañan... por todo el frío y el sufrimiento que han soportado."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Desarrollo",
+        "Context": "Vivimos en un mundo donde todos son culpables ante los demás de todo lo que ocurre... y yo más que nadie."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Nudo",
+        "Context": "Aun así, diré esto: debemos vivir, debemos creer, debemos amar. Debemos vivir, y debemos hacerlo con alegría. Debemos creer que la felicidad es posible."
+      },
+      {
+        "Title": "El sentimiento de Ascensión - Desenlace",
+        "Context": "Ven. Únete a mí y, con nuestras lágrimas ardientes, derritamos el hielo impenetrable del viejo mundo."
+      },
+      {
+        "Title": "Habilidad Elemental (I)",
+        "Context": "La nieve cae suavemente."
+      },
+      {
+        "Title": "Habilidad Elemental (II)",
+        "Context": "Ha llegado el invierno."
+      },
+      {
+        "Title": "Habilidad Elemental (III)",
+        "Context": "Que todo quede en silencio."
+      },
+      {
+        "Title": "Habilidad Elemental (IV)",
+        "Context": "Sigo adelante."
+      },
+      {
+        "Title": "Habilidad Elemental (V)",
+        "Context": "Tráeme la ventisca."
+      },
+      {
+        "Title": "Habilidad Elemental (VI)",
+        "Context": "El día se acerca."
+      },
+      {
+        "Title": "Habilidad Definitiva (I)",
+        "Context": "Avanza."
+      },
+      {
+        "Title": "Habilidad Definitiva (II)",
+        "Context": "No temas al frío implacable."
+      },
+      {
+        "Title": "Habilidad Definitiva (III)",
+        "Context": "No sufriremos en vano."
+      },
+      {
+        "Title": "Habilidad Definitiva (IV)",
+        "Context": "Duerme en paz."
+      },
+      {
+        "Title": "Habilidad Definitiva (V)",
+        "Context": "Que el odio y la sangre... recaigan sobre mí."
+      },
+      {
+        "Title": "Habilidad Definitiva (VI)",
+        "Context": "No cargues más con mi culpa."
+      },
+      {
+        "Title": "Habilidad Elemental de desellado (I)",
+        "Context": "No perdonaré."
+      },
+      {
+        "Title": "Habilidad Elemental de desellado (II)",
+        "Context": "Por fin."
+      },
+      {
+        "Title": "Habilidad Elemental de desellado (III)",
+        "Context": "No mostraré piedad."
+      },
+      {
+        "Title": "Habilidad Elemental de desellado (IV)",
+        "Context": "¡Alba, inclínate ante mí!"
+      },
+      {
+        "Title": "Habilidad Elemental de desellado (V)",
+        "Context": "¡Perece, oscuridad!"
+      },
+      {
+        "Title": "Habilidad Elemental de desellado (VI)",
+        "Context": "¡Canta para mí, Estrella del Alba!"
+      },
+      {
+        "Title": "Al abrir un cofre (I)",
+        "Context": "Parece que las ventiscas se han dignado a concederte un regalo."
+      },
+      {
+        "Title": "Al abrir un cofre (II)",
+        "Context": "Esto ahora pertenece al museo del Palacio Zapoliarni."
+      },
+      {
+        "Title": "Al abrir un cofre (III)",
+        "Context": "¿Consideras que esto es una valiosa reliquia? Humm, está bien."
+      },
+      {
+        "Title": "Vida baja (I)",
+        "Context": "No huiré."
+      },
+      {
+        "Title": "Vida baja (II)",
+        "Context": "Así también ha sufrido mi pueblo."
+      },
+      {
+        "Title": "Vida baja (III)",
+        "Context": "El dolor... es una sensación familiar."
+      },
+      {
+        "Title": "Aliado con vida baja (I)",
+        "Context": "Sigue adelante."
+      },
+      {
+        "Title": "Aliado con vida baja (II)",
+        "Context": "No te esfuerces más... Yo me encargo."
+      },
+      {
+        "Title": "Derrotada (I)",
+        "Context": "Solo puedo... soñar con la paz..."
+      },
+      {
+        "Title": "Derrotada (II)",
+        "Context": "Perdónenme... todos..."
+      },
+      {
+        "Title": "Derrotada (III)",
+        "Context": "Mientras... la primavera perdure..."
+      },
+      {
+        "Title": "Recibiendo un ligero ataque (I)",
+        "Context": "Bien."
+      },
+      {
+        "Title": "Recibiendo un ligero ataque (II)",
+        "Context": "No importa."
+      },
+      {
+        "Title": "Recibiendo un fuerte ataque (I)",
+        "Context": "... ¿Ah, sí?"
+      },
+      {
+        "Title": "Recibiendo un fuerte ataque (II)",
+        "Context": "Es la carga que debo soportar."
+      },
+      {
+        "Title": "Unirse al equipo (I)",
+        "Context": "Vamos."
+      },
+      {
+        "Title": "Unirse al equipo (II)",
+        "Context": "Si lo consideras necesario..."
+      },
+      {
+        "Title": "Unirse al equipo (III)",
+        "Context": "Como prefieras."
+      }
+    ],
+    "FetterStories": [
+      {
+        "Title": "Detalles del personaje",
+        "Context": "“¿Por qué sigues cometiendo errores? Ya te he corregido muchísimas veces”. Aunque Dánica siempre había sido estricta en la gestión de las sirvientas de la corte, ante este problema en particular se mostró especialmente severa.\n“¿De verdad no se puede simplificar un poco? Recuerdo que incluso su majestad dijo que...”, preguntó la joven sirvienta, con voz temblorosa, la duda que llevaba tanto tiempo rondándole la cabeza.\n“No”, la interrumpió Dánica. En su tono no había irritación, sino una firmeza inquebrantable.\nTítulos tan insustanciales como “la Zarina” o “la Zarina de toda Snezhnaya” no bastaban en absoluto para sostener la gloria de la Zarina Anastasia. Eso pensaba la Oficina de Ceremonias, y Dánica siempre había estado completamente de acuerdo.\nAnastasia había asumido el control de la Corte de la Estrella Albina después del Zar Monómaco hacía apenas quinientos años. Al principio, la situación en las llanuras heladas era muy complicada, y el entorno, extremadamente hostil.\nFue su majestad la Zarina quien puso fin a la opresión de la antigua aristocracia feérica y les otorgó a los humanos el derecho a forjarse un lugar propio.\nAsumió toda la culpa, puso fin a la guerra civil mediante la fuerza e hizo que humanos y hadas juraran lealtad a la Corte de la Estrella Albina en igualdad de condiciones.\nConstruyó una red ferroviaria, impulsó la industria, aseguró los medios para que una tierra azotada por el frío pudiera sustentarse y dio cobijo a los desamparados que no tenían adonde ir.\nFundó los Fatui, forjó la lanza y el escudo de la nación con vistas a alzar el estandarte de la rebelión contra el Orden Celestial y prometió liberar a la gente de una destrucción predestinada.\nEn las tierras heladas, aquella era una gran hazaña que todo el mundo debía recordar y alabar.\nPor eso, Dánica estaba dispuesta a repetir una y otra vez esos títulos tan largos que incluso a la propia Zarina le resultaban engorrosos, con tal de que la gloria y la majestuosidad de su majestad se transmitieran de forma íntegra y sin omisiones.\n“Ante ustedes, la Zarina de toda Snezhnaya, gobernadora eterna de la Estrella Albina, protectora de todos los clanes de hadas y de los linajes de los hijos del Norte, santa de todos los inviernos, soberana de la clemencia y el perdón, gran señora de los duques de Snezhnogrado, Glupov, Kitezh y Belovodié, dominadora y conquistadora de todas las tierras heladas bajo la aurora, otorgadora de un infinito amor, su majestad, Anastasia Fiódorovna Snezhnaya”.\n“Mhm, así sí”, asintió Dánica ligeramente en señal de aprobación."
+      },
+      {
+        "Title": "Historia del personaje (1)",
+        "Context": "Cuando la Corte de la Estrella Albina se acababa de fundar en Kitezhgrado, el espíritu nacido de la escarcha le preguntó a Monómaco, el sucesor de la Estrella Albina:\n“Monómaco, este cuerpo que tienes ahora... no es tu aspecto original, ¿verdad?”.\nEl nuevo soberano sonrió, abrió los brazos y dio una vuelta sobre sí mismo, como si estuviera muy satisfecho con su propio aspecto.\n“Así es. En realidad, mi aspecto original es... eh... bastante más grande. Sin embargo, este cuerpo humano combina a la perfección fuerza y agilidad, y además encaja muy bien con mi sentido estético”.\nEl espíritu de la escarcha reflexionó brevemente y dijo: “¿Y si yo también adopto una forma humana? Parece que hay muchas cosas que serían más fáciles así”.\nAl escuchar su idea, Monómaco se lo explicó con paciencia.\nEn realidad, cada persona tiene una forma propia y única en lo más profundo de su alma: podría ser la forma de un hada, la de una bestia o incluso una que nadie pudiera imaginar.\nAdemás, esa forma tiene un profundo significado simbólico para cada uno. Representa el origen del alma, el misterio de su nacimiento e incluso... podría reflejar su propio destino.\n“Por eso, en vez de querer adoptar una forma humana, ¿por qué no intentas primero sentir tu verdadero yo?”.\nEl espíritu de la escarcha guardó silencio. El halo que lo rodeaba subía y bajaba a un ritmo constante, como si estuviera respirando, y el mundo ante sus ojos empezó a oscurecerse poco a poco.\nCuando recuperó la consciencia, movió por primera vez sus delicados dedos y sintió sus orejas puntiagudas rozar el cabello plateado de sus sienes. Entonces, Anastasia abrió lentamente los ojos.\nJusto en el instante en que su mirada se cruzó con la de Monómaco, el nuevo soberano de la Corte de la Estrella Albina tuvo la sensación de estar presenciando una ventisca eterna que jamás amainaría.\nMonómaco estuvo a punto de decir algo, pero se contuvo. Tras un instante de vacilación, se limitó a elogiar con un par de comentarios casuales el nuevo aspecto de su amiga.\nAnastasia, por su parte, descubrió que expresar emociones mediante gestos faciales era algo nuevo y, a la vez, complicado para ella.\nSin embargo, a excepción de eso, estaba bastante contenta con su nuevo aspecto."
+      },
+      {
+        "Title": "Historia del personaje (2)",
+        "Context": "Ni la propia Anastasia sabría decir cuándo empezó a tener esa sensación.\nEn Snezhnaya, el cielo del amanecer siempre era de un color gris plomizo. Ella se despertaba y, como de costumbre, lo dejaba todo en orden para comenzar su jornada como emisaria de la corte.\nSin embargo, poco a poco se fue dando cuenta de que cada vez se distraía con más frecuencia y durante más tiempo.\nEra como si hubiera olvidado algo importante, o como si le hubieran arrancado un pedazo de su alma.\nEra como si en lo más hondo de su corazón hubiera una voz que no dejaba de gritar, como si unas burbujas ascendieran sin cesar a la superficie del mar de la consciencia. No había duda de que eran reales, pero en cuanto llegaban a la superficie, se desvanecían al instante.\nQuizás, en alguno de los destinos posibles, Anastasia habría vivido en paz el resto de sus días, aunque con cierta sensación de desconcierto.\nSu vida de entonces era como un apacible sueño sobre tiempos pasados, pero al final acabó despertándose y ya nunca más pudo volver a soñar con ello.\nQuien la despertó fue Monómaco. En realidad, Anastasia se había dado cuenta hacía tiempo de que, cuando aquel soberano la miraba, en sus ojos había a veces una vacilación casi imperceptible.\nEsa noche, Anastasia llevó un obsequio y, por iniciativa propia, fue a ver a su amigo, que ocupaba el trono.\nMonómaco pareció debatirse durante un buen rato antes de hablar. Nunca había tenido la intención de eludir su responsabilidad, pero lo cierto era que aquello le resultaba doloroso.\nYa había destruido por error la “realidad” de una amiga, y ahora tendría que ser él mismo quien hiciera añicos su “sueño”.\nAl principio, Anastasia sintió como si estuviera escuchando la historia de otra persona. Incluso quiso defenderla de semejante injusticia y se compadeció de que existiera tanto sufrimiento en el mundo.\nNunca terminaba de sentirlo como algo real, pero la protagonista de aquellas crueles historias era ella misma.\n“¿Y si simplemente lo escuchara como si fuera la historia de otra persona? Tal vez así me resultaría más fácil”, llegó a dudar ella misma.\nSin embargo, muy pronto, Anastasia oyó claramente por primera vez aquella voz que no dejaba de gritar en el fondo de su corazón. Era su propia voz, que bramaba una y otra vez hasta quedarse sin aliento:\n“¡Recuérdalo! ¡Vamos, tienes que recordarlo! ¡No puedes olvidarlo!”.\nEntonces, se dio cuenta de que el Orden Celestial había alterado sus recuerdos y de que probablemente nunca podría recuperarlos. Sin embargo, en lo más profundo de su ser, su alma seguía luchando y resistiéndose mientras le decía que nunca jamás debía olvidar esos recuerdos.\nEn el momento en que su consciencia y su alma entraron en ese intenso conflicto, lo único que podía aliviar un poco aquel dolor insoportable era la ira.\nLa conversación se prolongó durante toda la noche hasta que, cuando la oscuridad dio paso una vez más al amanecer plomizo de Snezhnaya, Anastasia despertó de verdad."
+      },
+      {
+        "Title": "Historia del personaje (3)",
+        "Context": "Era el tercer año desde que Anastasia había ascendido al trono.\nMientras consolidaba su dominio del norte, las tropas de los Fatui, creadas por la Zarina, comenzaron a destacar y se convirtieron en el núcleo duro de su ejército.\nSin embargo, la guerra no podía avanzar tan favorablemente en todos los frentes, y un escuadrón de los Fatui cayó en una emboscada que le tendieron las tropas del gran duque feérico Dravogorje.\nEstas no optaron por aniquilar de inmediato al escuadrón, sino que se limitaron a enviar a un noble como emisario para negociar.\nTanto el emisario como los aristócratas feéricos a los que representaba opinaban que la decisión de la Zarina de no enviar a la Druzhna como fuerza principal, sino a los recién formados Fatui, había sido un claro error.\nLa Druzhna ya contaba con una larga historia y había servido a la Corte de la Estrella Albina desde la antigüedad, por lo que su poder de combate y su lealtad estaban fuera de duda. En cambio, los Fatui... Según la experiencia de la historia, era perfectamente posible reunir a tantos miembros en tan poco tiempo, pero no era tan fácil ganarse su lealtad, por lo que existía la posibilidad de que se rebelaran.\nFrente al líder de aquel escuadrón Fatui, que sostenía un cañón con expresión impasible, el emisario noble fue el primero en hablar, con un tono que aún dejaba entrever cierta arrogancia.\nEscogiendo cuidadosamente sus palabras, las cuales eran mitad verdad y mitad mentira, describió la clase de “tirana” que era Anastasia a ojos del pueblo de Snezhnaya, muy lejos de estar a la altura del benévolo Zar Belyi que la había precedido.\nEl soldado que lideraba el escuadrón lo miró con desdén y esperó a que terminara de hablar. Luego, se giró ligeramente para mostrar la impactante cicatriz que tenía bajo el cuello, y que le habían hecho con hierro candente: la señal de que había sido el esclavo de un aristócrata feérico.\n“Al menos, su majestad la Zarina no busca esclavizarnos, sino liberarnos”.\nEl emisario noble entrecerró los ojos y, al ver que sus palabras no surtían efecto, cambió de actitud. Le prometió a aquel antiguo esclavo la oportunidad de liberarse por completo de su pasado. Bastaba con que se uniera a su bando y sirviera de ejemplo para los Fatui, e incluso podría llegar a convertirse en aristócrata, algo excepcional para un humano.\nAl oír la palabra “aristócrata”, el líder del escuadrón no pudo evitar sonreír con expresión burlona. Resignado, negó con la cabeza y comenzó a relatar la primera vez que vio a la Zarina encabezar una campaña en persona y presentarse en el campo de batalla para combatir contra la élite de la antigua aristocracia:\n“Una sola mirada me bastó para saber con seguridad que ella odia aún más que yo toda esta podredumbre”.\nUna fría mirada destelló en los ojos del emisario noble. Era evidente que se estaban burlando de él, así que les dio un ultimátum en un intento de exigir que se rindieran.\nA los Fatui, rodeados por todos los costados y hartos de tanta palabrería, se les estaba empezando a agotar la paciencia.\nTodos ellos eran personas heridas a quienes el mundo había traicionado, así como las personas que más aborrecían la traición en el mundo.\n“Necios...”. Los aristócratas feéricos estaban muy equivocados: los Fatui jamás traicionarían a la Zarina.\nNadie dijo nada. Sin ningún tipo de aviso, estallaron los gritos y dio comienzo una batalla a muerte.\nSin embargo, en el instante en que los soldados Fatui se disponían a luchar hasta la muerte, varias flechas impregnadas de una densa escarcha gélida cayeron entre las filas enemigas e hicieron brotar enormes flores de hielo.\nBajo el mando de la Zarina, aquellas personas, que ya no anhelaban ser salvadas, por primera vez sintieron que el mundo no las había abandonado."
+      },
+      {
+        "Title": "Historia del personaje (4)",
+        "Context": "Para demostrar que los humanos y las hadas de Snezhnaya gozaban de la misma posición bajo el gobierno de la Zarina Anastasia, esta terminó aceptando la propuesta de que su sirviente personal debía ser un humano.\nCuando la primera sirvienta humana asumió ese puesto, la Zarina apenas le prestó atención.\nParecía que aquella sirvienta no era más que otra pieza que hacía funcionar el Palacio Zapoliarni, de manera que, cuando la Zarina estaba muy ocupada con los asuntos de Estado, llegaba incluso a olvidarse de su existencia.\nCada vez que reparaba en aquella mujer humana con la que convivía día y noche y se planteaba si debía intentar hablar más con ella para conocerla mejor, un pensamiento le surgía en la cabeza y le oprimía el corazón:\n“Si ni siquiera puedo confiar en mis propios recuerdos y emociones, debería evitar cualquier interacción social innecesaria”.\nAdemás, en comparación con la larga vida de la Zarina, la carrera de una sirvienta personal no duraba más de treinta o cuarenta años, como mucho.\nTemía que, al final, solo le quedara una larga sucesión de recuerdos tristes y, aún peor, que algún día olvidara incluso esos recuerdos.\nEn vista de la actitud de la Zarina, las sirvientas evitaban aún más que ella cualquier interacción con su majestad, y consideraban que su mayor virtud era cumplir con su trabajo de forma eficiente sin molestar a la Zarina. Sin embargo, siempre hay excepciones, al igual que hasta en los días más fríos del año en Snezhnaya aparece de vez en cuando algún rayo de sol que trae consigo algo de calidez.\nDesde que cierta joven sirvienta comenzó a servirla, la vitalidad juvenil que desbordaba en cada uno de sus gestos solía captar la atención de la Zarina. De vez en cuando, los estrictos horarios y normas acumulados por generaciones de sirvientas se relajaban un poco gracias a sus pequeñas ocurrencias.\nEsto se manifestaba en cosas como el tiempo extra que sobraba para “admirar la nieve” en las raras mañanas en las que no había una audiencia de la corte; en los apetitosos refrigerios que se servían durante las pausas entre los informes de los ministros; o en las delicadas figuras hechas con fundas de almohadas que la Zarina encontraba sobre su cama antes de dormir.\nHasta que un día, después de bañarse y cambiarse para irse a dormir, la Zarina notó que la cama estaba dispuesta de una forma inusualmente “apropiada”. Entonces, le preguntó a la sirvienta que aguardaba a cierta distancia: “¿Qué pasó con la sirvienta que había antes? ¿Se encuentra bien?”.\nLa sirvienta, que justo estaba en su primer día de trabajo, se quedó un buen rato sin saber cómo reaccionar: “¿S-se refiere a la Sra. Sévernaya? Está enferma con una fiebre muy alta... En realidad, hace tiempo que está en edad de jubilación...”.\nYa era medianoche cuando la Zarina llegó a la casa de Sévernaya. Aunque creía que aquello le iba a dar “recuerdos innecesarios”, se había cambiado de ropa y había ido hasta allí de todos modos.\n“Su majestad, ¿cómo es que ha venido en persona?”, surgió una voz anciana desde la cama de la enferma, la cual le resultó un tanto extraña a la Zarina. No lograba recordar exactamente en qué momento había envejecido aquella sirvienta tan llena de vitalidad, pero ni la vejez ni la enfermedad podían ocultar el brillo de sus ojos.\nSentada a un lado junto a la cama, la Zarina posó la mano suavemente sobre la frente de la anciana.\n“Su mano es fría y, a la vez, tan tierna... Cuando me muera, tienen que grabar esta frase en mi lápida: ‘Su majestad la Zarina en persona hizo que me bajara la fiebre’, jeje...”.\n“Te pondrás bien, Sévernaya”.\n“Gracias... Gracias, majestad... por acordarse de mi nombre...”.\nSévernaya recordó hasta el último momento de su vida la forma en que la Zarina la miró aquella noche.\nEra como si su mirada albergara la tristeza del mundo entero, pero, al mismo tiempo, parecía la misma de siempre."
+      },
+      {
+        "Title": "Historia del personaje (5)",
+        "Context": "Aquella experiencia con la muerte no solo hizo que su autoridad del amor evolucionara, sino que, por fin, permitió que Anastasia pudiera volver a enfrentarse a su propio corazón y sentimientos.\nTras la batalla final contra el Orden Celestial, visitó muchos lugares.\nFue en persona a tranquilizar a las familias afectadas por la catástrofe y a comprobar cómo avanzaba la restauración de la calefacción. Los niños de los pueblos, emocionados, gritaban por detrás de ella consignas en alabanza de la Estrella Albina y de la Zarina. Cuando ella se volteaba, en la comisura de sus labios se dibujaba una sonrisa tan leve que apenas se podía notar.\nTambién acudió a la Real Armería para determinar el rumbo de la investigación y el desarrollo tecnológico en esta nueva era: cuando el uso civil de la esencia primigenia diera sus primeros frutos, la Real Armería volvería a centrarse en la tecnología destinada a hacer frente al Abismo. En su última reunión con el gran duque Noy, este le prometió conseguir la ayuda de algunos “amigos de fuera de este mundo” para ello.\nAnastasia también volvió a visitar las ruinas de Khaenri'ah. La última vez que estuvo allí, tenía la cabeza llena de pensamientos confusos y enmarañados.\nAhora ya podía afrontarlo todo con serenidad. Depositó un ramo de flores frigifeéricas ante el “monumento” y guardó una tenue pena en lo más hondo de su corazón.\nFinalmente, Anastasia llegó a Natlan. En el trono sagrado de la cima de una montaña se sentaba el primero de Los Once de los Fatui, que también era su hijo.\nLa Zarina nunca se presentó en Snezhnaya como “la madre de Khaenri'ah”, y El Capitán y ella se veían únicamente como súbdito y soberana.\nEn el presente, El Capitán ya había cumplido con su misión, y Anastasia no solo había hecho realidad el ideal que le prometió a todos los seres, sino que también había recuperado los recuerdos que le faltaban.\nAhora, le daría a Thráin su “última despedida” en calidad de “madre”.\nComo una madre que le sacude con delicadeza el polvo a su hijo, Anastasia eliminó los restos de la maldición inmunda que aún quedaban en el cuerpo de Thráin, y después los sustituyó por el poder del elemento Cryo, cuyo estatus ahora había trascendido. Así se aseguró de que el cuerpo de Thráin no se descompusiera y de que la Señora de la Noche tampoco tuviera que seguir dependiendo de una maldición para subsistir.\nAsí, el noble y valeroso Capitán finalmente logró salir por completo del limbo entre la vida y la muerte, y pudo descansar verdaderamente en paz junto a las almas de los soldados de Khaenri'ah a los que había salvado.\n“Estoy orgullosa de ti, Thráin”."
+      },
+      {
+        "Title": "Mistilteinn",
+        "Context": "#El Plan Mistilteinn es un proyecto que Snezhnaya había concebido hace mucho tiempo, pero no se puso en marcha hasta hace poco.\nNo es difícil deducir en qué momento se inició, ya que, como mínimo, tuvo que ser después de que {F#la}{M#el} viajer{F#a}{M#o} de cabello dorado fuera a Liyue y se firmara el “contrato final”.\nLa Zarina Anastasia visitó en persona la Real Armería para hablar con El Bufón y discutir los detalles del Plan Mistilteinn.\n“Entonces, queda decidido que el arma para la batalla final contra Celestia será una lanza. En cuanto a su diseño... replicaremos la Lanza Bendita: Dolgomernoye”.\nEl Bufón anotó minuciosamente cada una de las peticiones de la Zarina y, luego, ambos comenzaron a hablar sobre el Plan Stuzha.\nDedicaron mucho tiempo a pensar en cómo minimizar su impacto en la vida de la población.\nEl Bufón se dio cuenta de que, cada vez que hablaban sobre asuntos de Estado que concernían al pueblo, en la voz de la Zarina se colaba cierta “racionalidad deliberada”.\nPero él ya estaba acostumbrado, pues conocía más o menos el pasado de su majestad. Quien ocupa el lugar de un dios no puede dejar que los sentimientos influyan demasiado en su juicio, y menos aún cuando el origen de esos sentimientos no es digno de confianza.\nCuando lo que está en juego es la supervivencia de la civilización, la razón es lo único que puede servir para tomar la decisión más acertada y para aceptar la posibilidad de realizar algunos “sacrificios necesarios”.\nAl terminar la discusión, El Bufón ya tenía una idea concreta para llevar adelante el plan. Sin embargo, aún le quedaba una duda que no consideraba demasiado importante, así que esperó hasta el final para planteársela a la Zarina:\n“Su Majestad, si el Mistilteinn es la flecha con la que planea atravesar Celestia, ¿por qué quiere darle la forma de una lanza?”.\nLa Zarina se lo explicó como si se tratara de una obviedad: “Ya conoces los términos de nuestro contrato con Liyue. Una lanza será la mejor opción para Morax”.\nEl Bufón no esperaba que la Zarina fuera a responder de esa manera. Siempre había creído que Snezhnaya era la parte que saldría ganando con el contrato que habían firmado con Liyue.\nEn cuanto a la segunda parte del contrato, la que estipulaba la entrega de las Gnosis tras el sacrificio de la Zarina, él la consideraba una simple “cláusula de seguridad”, habitual en todo tipo de contratos y que existía únicamente por si acaso algo salía mal.\nNo obstante... Como Patrono de los contratos, era muy poco probable que un contrato firmado por Morax favoreciera en exceso a una de las partes implicadas.\nAnastasia percibió lo que estaba pensando El Bufón y se limitó a decir con tranquilidad: “Esos ‘sacrificios necesarios’... también podrían incluirme a mí, claro está”.\nSin embargo, el director de los Fatui no percibió ni el más mínimo atisbo de “racionalidad deliberada” en esas palabras."
+      },
+      {
+        "Title": "Gnosis",
+        "Context": "En la batalla final contra el Orden Celestial, las siete Gnosis se hicieron añicos, incluida la Gnosis Cryo de la propia Anastasia.\nPero si las Gnosis son amplificadores del poder elemental y no objetos consumibles, ¿cómo es posible que todas se destruyeran con un solo ataque?\nAntes de responder a esa pregunta, tal vez convenga pensar en otra:\n“¿Por qué las Gnosis tienen forma de piezas de ajedrez?”.\nDesde luego, no pudo haber sido por decisión del Tercer Descendido. Fue el Orden Celestial quien talló deliberadamente las Gnosis, el símbolo de la autoridad de Los Siete, con la forma de piezas de ajedrez, algo que refleja a la perfección su arrogancia.\nEl mundo entero se encuentra sobre el tablero del Orden Celestial, y tanto los seres vivos como Los Siete deben actuar según las reglas de dicho tablero.\nTras obtener el estatus de Descendida, Anastasia se dio cuenta de que siempre había entendido las cosas desde la perspectiva equivocada.\nAntes, pasaba día y noche preguntándose cómo podía ganar la partida, pero olvidó que hasta ella misma era otra pieza más del tablero, y que el derecho a mover las piezas nunca había estado en sus manos.\nEl amor terminaría trascendiendo las reglas, pero no se trataba de las reglas del tablero...\nSino de las reglas que estipulaban qué es una pieza y quién las mueve.\nEnfrentarse al Orden Celestial en esta partida nunca fue lo que Anastasia buscaba. Tras obtener el estatus de Descendida y alcanzar la trascendencia, eligió rechazar el tablero en su totalidad.\nEl amor permitió a todos los seres vivos salir del tablero y librarse de la destrucción que les había predestinado quien movía las piezas.\nLlegado ese momento, las piezas se convertirían en el símbolo del viejo mundo. De hecho, el tablero desapareció por fin en el instante en que la Zarina disparó aquella flecha con todas sus fuerzas.\nAnastasia pronunció una palabra con una voz tan suave como un susurro: “Adiós”.\nEl viejo mundo, junto con aquel amor suyo que había sido mancillado, estalló a su alrededor en fuegos artificiales de siete colores."
+      }
+    ]
+  },
+  "Costumes": [
+    {
+      "Id": 214900,
+      "Name": "Lamento del gélido invierno",
+      "Description": "Modelo de vestimenta de Anastasia. Un atuendo que parece forjado con nieve y escarcha, acompañado de una corona que simboliza el poder absoluto de la Corte de la Estrella Albina. El lazo negro de su cabello, cargado de tantas penas, es el silencioso relato de todo lo que perdió Anastasia.",
+      "IsDefault": true
+    }
+  ],
+  "CultivationItems": [
+    104164,
+    113093,
+    101273,
+    112151,
+    104367,
+    113095
+  ],
+  "NameCard": {
+    "Icon": "UI_NameCardIcon_Anastasya",
+    "PicturePrefix": "UI_NameCardPic_Anastasya",
+    "Name": "Anastasia - Milagro",
+    "Description": "Diseño de tarjeta de presentación.\nSu nombre es un milagro de partidas y regresos. Pero, así como la bendición y la maldición son dos caras de la misma moneda, un milagro no es más que otra forma de decir “quebrantar las reglas”."
+  }
+}

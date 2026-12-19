@@ -580,6 +580,51 @@
     "Description": "Il fedele cane da caccia e compagno di Alyosha, che può essere richiamato in campo tramite il Tripudio elementale <color=#FFD780FF>Avanzata del cacciatore</color>.\nSi avvicina periodicamente a un avversario per azzannarlo e attiva i <color=#FFD780FF>Marchi del cacciatore</color> presenti."
   },
   {
+    "Id": 11490001,
+    "Name": "Benedizione",
+    "Description": "#Quando Anastasya usa la sua abilità elementale <color=#FFD780FF>Giudizio divino dell'Astro polare</color>, sprigiona il suo potere in modi diversi e ottiene una Benedizione in base alla pressione dell'abilità.\n· <color=#FFD780FF>{LAYOUT_MOBILE#Tocco}{LAYOUT_PC#Pressione}{LAYOUT_PS#Pressione}</color>: ottiene la Benedizione dell'<color=#FFD780FF>Amore</color>.\n· <color=#FFD780FF>Pressione prolungata</color>: ottiene la Benedizione dell'<color=#FFD780FF>Onore</color>.\n\nOgni Benedizione permette ad Anastasya di usare un Tripudio elementale diverso e di esercitare il potere del <color=#FFD780FF>Sigillo</color> in modo differente.\nSe Anastasya non possiede la Benedizione dell'<color=#FFD780FF>Onore</color>, ha sempre quella dell'<color=#FFD780FF>Amore</color>."
+  },
+  {
+    "Id": 11490002,
+    "Name": "Sigillo",
+    "Description": "Uno stato speciale applicato ai personaggi quando Anastasya usa il suo Tripudio elementale. Quando i personaggi hanno il Sigillo applicato non possono entrare in campo.\nLa durata iniziale del suddetto stato corrisponde alla durata del Tripudio elementale in questione. Il tempo rimanente può essere ridotto in modi specifici.\n\nLa <color=#FFD780FF>Benedizione</color> di Anastasya determina quale Tripudio elementale utilizza e come usa il potere del Sigillo.\n· <color=#FFD780FF>Amore</color>: Anastasya applica il Sigillo su sé stessa quando esce dal campo. I DAN inflitti da qualsiasi membro del gruppo nelle vicinanze tramite la reazione di Barlume astrale possono ridurre la durata rimanente del suo Sigillo. Per un breve periodo di tempo, dopo la fine del Sigillo, far entrare Anastasya in campo attiva l'abilità elementale speciale di rimozione del Sigillo <color=#FFD780FF>Editto della Candida Stella: Trionfo</color>.\n· <color=#FFD780FF>Onore</color>: Anastasya applica il Sigillo su un massimo di 3 altri membri del gruppo, e può ridurre la durata rimanente di tale stato usando gli attacchi normali. Per un breve periodo di tempo, selezionare un altro personaggio per la prima volta dopo che il suo Sigillo è terminato attiva l'abilità elementale speciale di rimozione del Sigillo <color=#FFD780FF>Editto della Candida Stella: Rovina</color> invece di farlo entrare in campo."
+  },
+  {
+    "Id": 11490003,
+    "Name": "Editto della Candida Stella: Trionfo",
+    "Description": "Un'abilità elementale speciale che si attiva quando Anastasya entra in campo al termine del suo Sigillo. Infligge <color=#99FFFFFF>DAN da Cryo ad area</color> agli avversari vicini, considerati DAN da reazione di Astroconduzione.\nNello stato di <color=#FFD780FF>Splendore: Barlume astrale</color>, i DAN sopracitati vengono invece inflitti come <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN della reazione di Barlume astrale corrispondente."
+  },
+  {
+    "Id": 11490004,
+    "Name": "Editto della Candida Stella: Rovina",
+    "Description": "Per un periodo limitato di tempo dopo la fine del Sigillo di un altro membro del gruppo, selezionando per la prima volta quel personaggio si attiva questa abilità elementale speciale invece di farlo entrare in campo.\n<color=#FFD780FF>Editto della Candida Stella: Rovina</color> presenta 3 fasi, eseguite in sequenza selezionando per la prima volta i personaggi corrispondenti o premendo il pulsante dell'abilità elementale.\n· Fase 1: esegue una serie di fendenti con la <color=#FFD780FF>Lancia benedetta: Dolgomernoye</color>, infliggendo più iterazioni di <color=#99FFFFFF>DAN da Cryo ad area</color> non influenzabili da altre infusioni elementali e considerati DAN da abilità elementale, seguite da un'ultima iterazione di <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Astroconduzione.\n· Fase 2: esegue un fendente, infliggendo <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Astroconduzione.\n· Fase 3: scaglia la <color=#FFD780FF>Lancia benedetta</color> come una freccia, infliggendo ingenti <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN da reazione di Astroconduzione, e ponendo fine all'effetto di congelamento temporaneo del personaggio benedetto.\n\nNello stato di <color=#FFD780FF>Splendore: Barlume astrale</color>, i DAN da reazione di Astroconduzione sopracitati vengono invece inflitti come <color=#99FFFFFF>DAN da Cryo ad area</color> considerati DAN della reazione di Barlume astrale corrispondente."
+  },
+  {
+    "Id": 11490005,
+    "Name": "Congelamento",
+    "Description": "Una meccanica speciale. Mette in pausa la durata di un effetto, impedendo che il tempo residuo proceda fino al termine dell'effetto che ha attivato il congelamento."
+  },
+  {
+    "Id": 11470001,
+    "Name": "Volontà purificatrice",
+    "Description": "#Quando l'<color=#FFD780FF>Ancora tempestosa</color> è presente, Danica accumula <color=#FFD780FF>Volontà purificatrice</color> nei seguenti modi:\n· quando è fuori dal campo, Danica ottiene 50 punti di Volontà purificatrice quando gli attacchi di <color=#FFACFFFF>Electro</color> o di <color=#99FFFFFF>Cryo</color> del membro attivo del gruppo colpiscono un avversario. Quest'effetto può attivarsi una volta ogni 0,1{NON_BREAK_SPACE}s;\n· quando è in campo, Danica ottiene 25 punti di Volontà purificatrice quando i suoi attacchi normali che utilizzano l'<color=#FFD780FF>Ancora tempestosa</color> colpiscono un avversario. Ogni attacco della sua sequenza di attacchi normali può conferire Volontà purificatrice in questo modo una sola volta.\n\nInoltre, nella modalità <color=#FFD780FF>Cameriera: Guardia reale</color>, Danica può ottenere Volontà purificatrice solo quando gli attacchi di <color=#FFACFFFF>Electro</color> o di <color=#99FFFFFF>Cryo</color> dei tuoi personaggi attivi (esclusa Danica) colpiscono un avversario. Nella modalità <color=#FFD780FF>Cameriera: Epuratrice</color>, può ottenere Volontà purificatrice solo colpendo gli avversari con gli attacchi normali che utilizzano l'<color=#FFD780FF>Ancora tempestosa</color>.\n\nQuando la sua Volontà purificatrice raggiunge il massimo di 100 punti, Danica può consumarla tutta per utilizzare un'abilità elementale speciale ed entrare nella <color=#FFD780FF>modalità Cameriera</color> corrispondente. L'abilità e la modalità dipendono dalla sua presenza o meno in campo."
+  },
+  {
+    "Id": 11470002,
+    "Name": "Volontà protettrice",
+    "Description": "Un'abilità elementale speciale utilizzata quando Danica entra in campo con la <color=#FFD780FF>Volontà purificatrice</color> al massimo.\nInfligge <color=#FFACFFFF>DAN da Electro ad area</color> considerati DAN da reazione di Astroconduzione, reimposta la durata dell'<color=#FFD780FF>Ancora tempestosa</color> e crea un'Egida reale. L'assorbimento DAN dello scudo si basa sull'ATT di Danica e possiede un 250% di efficienza contro i <color=#FFACFFFF>DAN da Electro</color>. L'Egida reale dura finché Danica non abbandona la forma <color=#FFD780FF>Cameriera: Guardia reale</color>."
+  },
+  {
+    "Id": 11470003,
+    "Name": "Volontà annientatrice",
+    "Description": "Un'abilità elementale speciale che Danica può utilizzare quando è in campo e ha la <color=#FFD780FF>Volontà purificatrice</color> al massimo.\nInfligge <color=#FFACFFFF>DAN da Electro ad area</color>, considerati DAN da reazione di Astroconduzione."
+  },
+  {
+    "Id": 11470004,
+    "Name": "Modalità Cameriera",
+    "Description": "Danica entra nella modalità speciale corrispondente dopo aver usato un'abilità elementale speciale con la <color=#FFD780FF>Volontà purificatrice</color> al massimo.\nDanica entra nella modalità <color=#FFD780FF>Cameriera: Guardia reale</color> dopo aver usato l'abilità elementale speciale <color=#FFD780FF>Volontà protettrice</color> quando entra in campo.\nDanica entra nella modalità <color=#FFD780FF>Cameriera: Epuratrice</color> dopo aver usato l'abilità elementale speciale <color=#FFD780FF>Volontà annientatrice</color> mentre è in campo.\nMentre si trova in una delle <color=#FFD780FF>modalità Cameriera</color>, Danica non può entrare nell'altra <color=#FFD780FF>modalità</color> finché l'attuale <color=#FFD780FF>Ancora tempestosa</color> è attiva.\n\n<color=#FFD780FF>Cameriera: Guardia reale</color>: ripristina la durata dell'<color=#FFD780FF>Ancora tempestosa</color> quando entra in questa modalità.\n<color=#FFD780FF>Cameriera: Epuratrice</color>: ogni volta che usa l'abilità elementale speciale <color=#FFD780FF>Volontà annientatrice</color> in questa modalità, Danica salta 1 attacco nella sequenza dei suoi attacchi normali con l'<color=#FFD780FF>Ancora tempestosa</color>, fino ai primi 3 attacchi della sequenza. Dopo aver usato 5 volte l'abilità elementale speciale <color=#FFD780FF>Volontà annientatrice</color>, l'<color=#FFD780FF>Ancora tempestosa</color> viene distrutta e Danica esce da questa modalità."
+  },
+  {
     "Id": 11370001,
     "Name": "Mortaio a tiro diretto: Bombardamento ravvicinato",
     "Description": "#L'attacco caricato speciale di Valeriy. Utilizzando un attacco caricato quando dispone di almeno 40 punti di <color=#FFD780FF>Slancio d'impatto</color>, consuma tutti i punti a disposizione <color=#FFD780FF></color>per scatenare questo attacco caricato speciale, infliggendo <color=#FFACFFFF>DAN da Electro ad area</color> di fronte a sé e ottenendo 15 accumuli di <color=#FFD780FF>Direttiva d'assalto</color>.\nQuando l'attacco caricato speciale viene utilizzato di nuovo, gli accumuli di <color=#FFD780FF>Direttiva d'assalto</color> vengono ripristinati.\nEntro 0,8{NON_BREAK_SPACE}s dall'utilizzo dell'abilità elementale <color=#FFD780FF>Difesa attiva: Baluardo d'attacco</color> o del Tripudio elementale <color=#FFD780FF>Fuoco concentrato: Raffica fulminante</color>, se Valeriy possiede almeno 40 punti di <color=#FFD780FF>Slancio d'impatto</color>, il suo attacco normale successivo viene convertito nell'attacco caricato speciale <color=#FFD780FF>Mortaio a tiro diretto: Bombardamento ravvicinato</color>."

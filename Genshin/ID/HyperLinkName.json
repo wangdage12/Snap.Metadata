@@ -507,7 +507,7 @@
   {
     "Id": 11360001,
     "Name": "Gradient Beacon",
-    "Description": "Saat Mitya berada dalam party, memicu reaksi Stellar-Conduct tidak akan menciptakan <color=#FFD780FF>Starlight Prism</color>. Melainkan, akan tercipta <color=#FFD780FF>Gradient Beacon</color> yang bertahan selama 6 detik. Mitya dapat mengonsumsi <color=#FFD780FF>Gradient Beacon</color> untuk memicu berbagai efek.\n<color=#FFD780FF>Gradient Beacon</color> akan mengikuti Karakter aktif dan saat <color=#FFD780FF>Gradient Beacon</color> tercipta, area di sekitarnya yang lebih luas akan berubah menjadi <color=#FFD780FF>Polestar Field</color>. Mitya dapat membawa beberapa <color=#FFD780FF>Gradient Beacon</color>, dengan batas awalnya sebesar 4 buah. Saat <color=#FFD780FF>Gradient Beacon</color> terbentuk, durasi seluruh <color=#FFD780FF>Gradient Beacon</color> akan direset."
+    "Description": "Saat Mitya berada dalam party, memicu reaksi Stellar-Conduct tidak akan menciptakan <color=#FFD780FF>Starlight Prism</color>. Melainkan, akan tercipta <color=#FFD780FF>Gradient Beacon</color> yang bertahan selama 6 detik. Mitya dapat mengonsumsi <color=#FFD780FF>Gradient Beacon</color> untuk memicu berbagai efek.\n<color=#FFD780FF>Gradient Beacon</color> akan mengikuti Karakter aktif, dan saat <color=#FFD780FF>Gradient Beacon</color> tercipta, area di sekitarnya yang lebih luas akan berubah menjadi <color=#FFD780FF>Polestar Field</color>. Mitya dapat membawa beberapa <color=#FFD780FF>Gradient Beacon</color>, dengan batas awalnya sebanyak 4 buah. Saat <color=#FFD780FF>Gradient Beacon</color> terbentuk, durasi seluruh <color=#FFD780FF>Gradient Beacon</color> akan direset."
   },
   {
     "Id": 11360002,
@@ -578,6 +578,51 @@
     "Id": 11480002,
     "Name": "Tugarin",
     "Description": "Rekan anjing pemburu yang sangat dipercaya oleh Alyosha. Dapat dipanggil ke medan pertempuran dengan cara melancarkan Elemental Burst <color=#FFD780FF>Hunter's Advance</color>. Tugarin akan bergerak cepat untuk mendekati salah satu musuh dan menggigitnya secara berkala, serta mengaktifkan <color=#FFD780FF>Hunter's Mark</color> yang sudah ada."
+  },
+  {
+    "Id": 11490001,
+    "Name": "Blessing",
+    "Description": "Saat melancarkan Elemental Skill <color=#FFD780FF>Polestar's Divine Judgment</color>, Anastasya akan melepaskan kekuatannya dengan cara yang berbeda, dan memperoleh Blessing yang berbeda juga berdasarkan Mode Tekan atau Mode Tahan\n·<color=#FFD780FF>Mode Tekan</color>: memberikan Blessing of <color=#FFD780FF>Love</color>.\n·<color=#FFD780FF>Mode Tahan</color>: memberikan Blessing of <color=#FFD780FF>Honor</color>.\n\nSaat memiliki salah satu dari Blessing di atas, Anastasya dapat melancarkan Elemental Burst yang sesuai dengan Blessing-nya dan dapat menggunakan kekuatan <color=#FFD780FF>Sealing</color>-nya dengan cara yang berbeda.\nAnastasya selalu terhitung sedang memiliki Blessing of <color=#FFD780FF>Love</color> saat tidak sedang memiliki Blessing of <color=#FFD780FF>Honor</color>."
+  },
+  {
+    "Id": 11490002,
+    "Name": "Sealing",
+    "Description": "Status khusus yang diberikan kepada Karakter saat Anastasya melancarkan Elemental Burst. Karakter yang berada dalam status Sealed tidak dapat diganti ke medan pertempuran olehmu sendiri.\nDurasi awal status Sealed sama dengan durasi Elemental Burst yang terkait. Sisa durasi status Sealed dapat dikurangi dengan cara-cara tertentu.\n\nAnastasya akan melancarkan Elemental Burst berbeda berdasarkan jenis <color=#FFD780FF>Blessing</color> yang dimilikinya, dan ia juga dapat memanfaatkan kekuatan Sealing-nya dengan cara yang berbeda. Jika Blessing yang dimiliki Anastasya adalah:\n·<color=#FFD780FF>Love</color>: Saat Anastasya meninggalkan medan pertempuran, ia sendiri akan memasuki status Sealed. Sisa durasi status Sealed ini akan berkurang saat Karakter sekitar di dalam party mengakibatkan DMG reaksi Stellar Glimmer. Selama beberapa saat setelah status Sealed-nya berakhir, berganti Karakter aktif ke Anastasya akan membuatnya melancarkan Unsealing Elemental Skill khusus <color=#FFD780FF>Palestar Edict: Triumph</color> saat ia masuk ke medan pertempuran.\n·<color=#FFD780FF>Honor</color>: Anastasya akan melakukan Sealing pada maksimum tiga Karakter lain dalam party. Saat Anastasya melakukan Normal Attack, sisa durasi status Sealed-nya akan berkurang. Selama beberapa saat setelah status Sealed berakhir, berganti ke Karakter tersebut untuk pertama kalinya tidak akan membuatnya memasuki medan pertempuran, melainkan akan melancarkan Unsealing Elemental Skill khusus <color=#FFD780FF>Palestar Edict: Doom</color>."
+  },
+  {
+    "Id": 11490003,
+    "Name": "Palestar Edict: Triumph",
+    "Description": "Skill ini adalah Elemental Skill khusus yang dipicu saat Anastasya diganti memasuki medan pertempuran setelah status Sealed-nya berakhir. Mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> terhadap musuh di sekitar, dan DMG ini dianggap sebagai DMG reaksi Stellar-Conduct.\n<color=#FFD780FF>Radiance: Stellar Glimmer</color>: DMG di atas diubah menjadi <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar Glimmer."
+  },
+  {
+    "Id": 11490004,
+    "Name": "Palestar Edict: Doom",
+    "Description": "Selama beberapa saat setelah status Sealed Karakter lain dalam party berakhir, menekan Karakter yang bersangkutan untuk pertama kalinya tidak akan menukarnya masuk ke medan pertempuran, melainkan akan melancarkan Elemental Skill Khusus ini.\n<color=#FFD780FF>Palestar Edict: Doom</color> terdiri dari tiga tahap. Menekan Karakter yang bersangkutan untuk pertama kalinya atau menekan Elemental Skill berikutnya akan melancarkan tiga tahap serangan secara berurutan.\n·Tahap Pertama: Melancarkan serangkaian tebasan dengan <color=#FFD780FF>Blessed Spear: Dolgomernoye</color>, mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> beberapa kali yang tidak bisa ditimpa Elemental Infusion lainnya dan dihitung sebagai DMG Elemental Skill. Serangan terakhirnya juga mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar-Conduct.\n·Tahap Kedua: Menebas satu kali dan mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar-Conduct.\n·Tahap Ketiga: Menembakkan <color=#FFD780FF>Blessed Spear</color> sebagai anak panah untuk mengakibatkan <color=#99FFFFFF>Cryo DMG Area</color> yang lebih kuat dan dianggap sebagai DMG reaksi Stellar-Conduct. Efek penghentian durasi Blessing juga akan berakhir.\n\n<color=#FFD780FF>Radiance: Stellar Glimmer</color>: Semua DMG reaksi Stellar-Conduct di atas berubah menjadi <color=#99FFFFFF>Cryo DMG Area</color> yang dianggap sebagai DMG reaksi Stellar Glimmer terkait."
+  },
+  {
+    "Id": 11490005,
+    "Name": "Freeze",
+    "Description": "Mekanisme khusus. Durasi efek yang terkena Freeze tidak akan berkurang lagi sampai efek yang memicu pembekuannya berakhir."
+  },
+  {
+    "Id": 11470001,
+    "Name": "Will to Cleanse",
+    "Description": "Selama <color=#FFD780FF>Storm Anchor</color> aktif, Danica akan mengakumulasi <color=#FFD780FF>Will to Cleanse</color>. Will to Cleanse dapat diperoleh dengan cara berikut:\n·Saat Danica berada di luar medan pertempuran, ia akan memperoleh 50 poin Will to Cleanse ketika serangan <color=#FFACFFFF>Electro</color> atau <color=#99FFFFFF>Cryo</color> milik Karakter aktif dalam party mengenai musuh. Cara ini hanya dapat terpicu sekali setiap 0,1 detik.\n·Saat Danica berada di medan pertempuran, menggunakan <color=#FFD780FF>Storm Anchor</color> untuk melancarkan Normal Attack dan mengenai musuh akan memberikan 25 poin Will to Cleanse. Setiap serangan dalam satu rangkaian Normal Attack hanya dapat memberikan Will to Cleanse satu kali dengan cara ini.\n\nSelain itu, saat Danica berada dalam wujud <color=#FFD780FF>Maid: Royal Guard</color>, dia hanya dapat memperoleh Will to Cleanse melalui serangan <color=#FFACFFFF>Electro</color> atau <color=#99FFFFFF>Cryo</color> dari Karakter aktif lain dalam party yang mengenai musuh. Saat berada dalam wujud <color=#FFD780FF>Maid: Cleaner</color>, dia hanya dapat memperoleh Will to Cleanse melalui Normal Attack menggunakan <color=#FFD780FF>Storm Anchor</color> yang mengenai musuh.\n\nSaat Will to Cleanse mencapai batas maksimum 100 poin, Danica dapat mengonsumsi seluruh Will to Cleanse untuk melancarkan Elemental Skill Khusus yang sesuai, tergantung apakah dirinya sedang berada di medan pertempuran atau tidak, lalu memasuki wujud <color=#FFD780FF>Attendant Form</color> yang sesuai."
+  },
+  {
+    "Id": 11470002,
+    "Name": "Will to Protect",
+    "Description": "Elemental Skill Khusus yang dilancarkan ketika berganti Karakter aktif ke Danica saat jumlah <color=#FFD780FF>Will to Cleanse</color> telah dikumpulkan hingga maksimum.\nSkill ini akan mengakibatkan <color=#FFACFFFF>Electro DMG Area</color> yang dianggap sebagai DMG reaksi Stellar-Conduct, mengulang durasi <color=#FFD780FF>Storm Anchor</color>, dan menciptakan Royal Aegis. Jumlah DMG yang dapat ditahan oleh Royal Aegis didasarkan pada ATK Danica. Perisai ini memiliki 250% ketahanan terhadap <color=#FFACFFFF>Electro DMG</color> dan aktif hingga Danica keluar dari wujud <color=#FFD780FF>Maid: Royal Guard</color>."
+  },
+  {
+    "Id": 11470003,
+    "Name": "Will to Purge",
+    "Description": "Elemental Skill Khusus yang dapat dilancarkan saat Danica berada di medan pertempuran jika <color=#FFD780FF>Will to Cleanse</color> sudah dikumpulkan hingga batas maksimum.\nSkill ini mengakibatkan <color=#FFACFFFF>Electro DMG Area</color> yang dianggap sebagai DMG reaksi Stellar-Conduct."
+  },
+  {
+    "Id": 11470004,
+    "Name": "Attendant Form",
+    "Description": "Danica akan memasuki wujud khusus yang sesuai setelah melancarkan Elemental Skill Khusus dengan jumlah <color=#FFD780FF>Will to Cleanse</color> yang diakumulasi hingga batas maksimum.\nDanica akan memasuki wujud <color=#FFD780FF>Maid: Royal Guard</color> setelah melancarkan Elemental Skill Khusus <color=#FFD780FF>Will to Protect</color> saat berganti Karakter aktif ke Danica.\nDanica akan memasuki wujud <color=#FFD780FF>Maid: Cleaner</color> setelah melancarkan Elemental Skill Khusus <color=#FFD780FF>Will to Purge</color> saat sedang berada di medan pertempuran.\nSaat dalam wujud<color=#FFD780FF>Attendant Form</color>, tidak akan bisa memasuki wujud <color=#FFD780FF>Attendant Form</color> yang lain lagi selama durasi <color=#FFD780FF>Storm Anchor</color> kali ini.\n\n<color=#FFD780FF>Maid: Royal Guard</color>: Saat memasuki wujud ini, durasi <color=#FFD780FF>Storm Anchor</color> akan diulang.\n<color=#FFD780FF>Maid: Cleaner</color>: Saat berada dalam wujud ini, setiap kali melancarkan Elemental Skill Khusus <color=#FFD780FF>Will to Purge</color>, maka Normal Attack yang dilancarkan dengan mengayunkan <color=#FFD780FF>Storm Anchor</color> akan melewati satu tahap serangan, hingga maksimum tiga tahap serangan pertama. Setelah melancarkan Elemental Skill Khusus <color=#FFD780FF>Will to Purge</color> sebanyak 5 kali, maka <color=#FFD780FF>Storm Anchor</color> akan hancur dan Danica akan keluar dari wujud ini."
   },
   {
     "Id": 11370001,
