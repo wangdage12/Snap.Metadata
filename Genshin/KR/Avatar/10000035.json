@@ -36,12 +36,12 @@
         "GroupId": 3531,
         "Proud": {
           "Descriptions": [
-            "1단 공격 피해|{param1:P}",
-            "2단 공격 피해|{param2:P}",
+            "1단 공격 피해|{param1:F1P}",
+            "2단 공격 피해|{param2:F1P}",
             "3단 공격 피해|{param3:F1P}+{param3:F1P}",
             "4단 공격 피해|{param4:F1P}+{param4:F1P}",
-            "5단 공격 피해|{param5:P}",
-            "강공격 피해|{param6:P}+{param6:P}",
+            "5단 공격 피해|{param5:F1P}",
+            "강공격 피해|{param6:F1P}+{param6:F1P}",
             "강공격 스태미나 소모|{param7:F1}pt",
             "낙하 기간 피해|{param8:F1P}",
             "저공/고공 추락 충격 피해|{param9:P}/{param10:P}"
@@ -626,7 +626,7 @@
       "Proud": {
         "Descriptions": [
           "스킬 피해|{param3:P}",
-          "치유량|공격력의 {param1:P}+{param2:I}",
+          "치유량|공격력의 {param1:F1P}+{param2:I}",
           "지속 시간|{param4:F1}초",
           "재사용 대기시간|{param5:F1}초",
           "원소 에너지|{param6:I}",
